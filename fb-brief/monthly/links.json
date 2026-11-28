@@ -1,31 +1,4 @@
 {
-  "c8a1418add": {
-    "url": "https://www.foodnavigator.com/Article/2026/10/07/grocery-shoppers-seek-deals-at-clubs-and-mass-merch-retailers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "High grocery prices push shoppers to spread spending across store formats",
-    "summary": "NIQ research finds food prices are the top consumer concern heading into 2027, with 34% of shoppers citing them as a key worry, driving trade-down behavior and spending across club and mass-merch retailers.",
-    "category": "macro",
-    "story_key": "niq-grocery-price-concern-2027",
-    "month": "2026-09",
-    "image": "https://www.foodnavigator.com/resizer/v2/K4LUZG3GZ5DBTL7JI4PF4XDRPY.jpg?auth=5937e49054510f8e178283e6edf647930a045155556c6d7af79fb788da97a5a2&width=1200&height=630&smart=true"
-  },
-  "df0a5ef08c": {
-    "url": "https://www.foodnavigator.com/Article/2026/10/08/mccormick-unilever-deal-clears-us-antitrust-hurdle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "McCormick-Unilever deal clears US antitrust hurdle as UK review deadline looms",
-    "summary": "McCormick's $44.8bn deal to buy Unilever's food business has cleared a US antitrust hurdle, while the UK CMA review continues and Senator Elizabeth Warren calls for scrutiny.",
-    "category": "mna",
-    "story_key": "mccormick-unilever-food-deal-antitrust",
-    "month": "2026-09",
-    "image": "https://www.foodnavigator.com/resizer/v2/Q45G2XM4LNJMXD4RE3JOEIJAOU.jpg?auth=bdfe28f1d533b395910dcc00bb2cd09caac9081c33acd75aedfe3b6847c9d55e&width=1200&height=630&smart=true"
-  },
-  "1eb6d4adf1": {
-    "url": "https://www.fooddive.com/news/PepsiCo-snacking-north-america-inflation-beverages/832484/",
-    "title": "PepsiCo plans cost cuts as North American struggles persist",
-    "summary": "PepsiCo CEO Ramon Laguarta said the company plans to raise prices on select offerings and evaluate every cost with aggressive scrutiny amid continued struggles in North American snacking and beverages.",
-    "category": "market",
-    "story_key": "pepsico-cost-cuts-north-america-2026",
-    "month": "2026-09",
-    "image": "https://imgproxy.divecdn.com/Gf0UTrKMG4Trv_kigFOumhcb3_OilHcHBY-Yr-kLDnM/g:nowe:0:673/c:2944:1663/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDU1MC1mb3Rvci0yMDI1MTIwOTk1MjE4LmpwZw==.webp"
-  },
   "87e00e86e4": {
     "url": "https://www.fooddive.com/news/keurig-dr-pepper-liquid-espress-concentrate-cpg-cold-brew/832502/",
     "title": "Keurig Dr Pepper bets on iced coffee with espresso concentrate",
@@ -2593,5 +2566,32 @@
     "category": "market",
     "story_key": "strauss-3q-coffee-international-earnings",
     "month": "2026-10"
+  },
+  "ef903645bf": {
+    "url": "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "GLP-1s could reshape the global food system",
+    "summary": "GLP-1 use could cut global deaths, reduce food demand and return millions of hectares of agricultural land to nature by 2050.",
+    "category": "tech",
+    "story_key": "glp1-reshape-global-food-system",
+    "month": "2026-10",
+    "image": "https://www.foodnavigator.com/resizer/v2/66SAB6KYQ5EW3J5NZJRMODSWMM.jpg?auth=e494840589499269c8ea92a7797c47e146cd6dd929da6448a8db500980d63a43&width=1200&height=630&smart=true"
+  },
+  "14e7630086": {
+    "url": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Nestlé tests wearable tech to power personalised nutrition",
+    "summary": "Nestlé is trialling wearable devices and biosensors to power personalised nutrition, while investing in AI, digital twins and advanced technology to transform product development and manufacturing.",
+    "category": "tech",
+    "story_key": "nestle-wearable-personalised-nutrition",
+    "month": "2026-10",
+    "image": "https://www.foodnavigator.com/resizer/v2/ULN2RCPUOZGDDMIDI6EHOHSJJQ.jpg?auth=e51befc868ad5ba4273621398cd1c8d943e33efdf356575950db59a59db8d318&width=1200&height=630&smart=true"
+  },
+  "5d4acf7bdf": {
+    "url": "https://www.themarker.com/consumer/2026-11-28/ty-article/.highlight/000001a2-2173-d809-adef-6bff5ebb0000",
+    "title": "2.7 מיליון שקל על KFC ישראל: הצעת רכישה לרשת שמפסידה מיליון שקל בחודש",
+    "summary": "ר.א.א שיווק מזון שבבעלות אמיר חמיאס הגישה לנאמני זכיינית KFC בישראל הצעה לרכישת הרשת שצברה חובות של כ-50 מיליון שקל, בכפוף לאישור בית המשפט.",
+    "category": "mna",
+    "story_key": "kfc-israel-acquisition-chamias",
+    "month": "2026-10",
+    "image": "https://img.haarets.co.il/bs/000001a2-2173-d809-adef-6bff5ebb0000/74/34/8ceb46d449e5a78dbb29ddf173cb/968603.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod"
   }
 }

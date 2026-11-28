@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://www.foodnavigator.com/Article/2026/11/13/kraft-heinz-targets-return-to-growth-in-second-half-of-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "kraft-heinz-700m-turnaround-plan",
-    "title": "Kraft Heinz details $700 million turnaround plan",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/11/13/once-upon-a-farm-lowers-2026-guidance-after-voluntary-tractor-wheels-recall/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "once-upon-a-farm-tractor-wheels-recall",
-    "title": "Once Upon a Farm maintains 2027 growth plans amid Tractor Wheels recall",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://www.fooddive.com/news/conagra-brands-closing-missouri-plant-jobs-losses/874504/",
-    "story_key": "conagra-missouri-plant-closure",
-    "title": "Conagra Brands to close Missouri ingredients plant",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://www.fooddive.com/news/cisa-cybersecurity-grocery-refrigeration-attacks/874514/",
-    "story_key": "cisa-refrigeration-cyberattack-warning",
-    "title": "US government aims to prevent cyberattacks on refrigeration systems",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWF9reEl5UWl2SkhsTU9tZGhoczN0blRsYUxxaDlYOXpGZlRuLU5EdXV2amlQV1c1ZGtvbmlLOW4wZ0tpVl94T1FLNkxRWU1pempEbHNxNlE4bTlrbVpYcnpwQk5DMFZJbDVEUkMyeWtYd3M2REpuN3JfZ0Q2cks2dFozdlNxdUFsLXhZ?oc=5",
-    "story_key": "sambazon-pitaya-foods-acquisition",
-    "title": "Sambazon acquires fellow 'superfruit' brand Pitaya Foods",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://en.globes.co.il/en/article-1001563306#utm_source=RSS",
-    "story_key": "arkia-investor-consortium-takeover",
-    "title": "Investor consortium buys controlling stake in Arkia",
-    "sent_at": "2026-11-13T17:29:14.809819+00:00"
-  },
-  {
-    "url": "https://www.foodmanufacture.co.uk/Article/2026/11/12/nestle-sells-uk-meal-kit-firm-simplycook/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "nestle-simplycook-sale-jardox",
-    "title": "Nestlé offloads British meal-kit firm SimplyCook",
-    "sent_at": "2026-11-13T21:08:01.814288+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZPNExoNjdrQmZZSld4eFlhNzQtSDJ5TnNxaWtld1hZUUROc0NsYlI1TGJPVGVhN2RNX2xSS3ZXdEpUQlA5YTRLWXI2dVJUUzE2U1pwZzNZS2VUdHFKVWxUVjVodzVrbVVCdWJiMFlzRGlwd1l6dmc4Yms3M0hNdW5Jb2RKTDcwN3hJ?oc=5",
-    "story_key": "danone-made-group-acquisition",
-    "title": "Danone completes acquisition of Australia's Made Group",
-    "sent_at": "2026-11-13T21:08:01.814288+00:00"
-  },
-  {
     "url": "https://www.ynet.co.il/economy/article/sqm15han4",
     "story_key": "israel-october-cpi-inflation-drop-1-1pct",
     "title": "מדד אוקטובר הפתיע והאינפלציה השנתית צנחה ל-1.1%; ירידה גם במחירי הדירות",
@@ -550,5 +502,23 @@
     "story_key": "strauss-3q-coffee-international-earnings",
     "title": "Strauss Group reports 3Q net Income of NIS 212 million, Coffee International EBIT slightly down - Comunicaffe International",
     "sent_at": "2026-11-27T15:57:34.451736+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "glp1-reshape-global-food-system",
+    "title": "GLP-1s could reshape the global food system",
+    "sent_at": "2026-11-28T14:54:27.769489+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "nestle-wearable-personalised-nutrition",
+    "title": "Nestlé tests wearable tech to power personalised nutrition",
+    "sent_at": "2026-11-28T14:54:27.769489+00:00"
+  },
+  {
+    "url": "https://www.themarker.com/consumer/2026-11-28/ty-article/.highlight/000001a2-2173-d809-adef-6bff5ebb0000",
+    "story_key": "kfc-israel-acquisition-chamias",
+    "title": "2.7 מיליון שקל על KFC ישראל: הצעת רכישה לרשת שמפסידה מיליון שקל בחודש",
+    "sent_at": "2026-11-28T14:54:27.769489+00:00"
   }
 ]
