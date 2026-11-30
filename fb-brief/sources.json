@@ -50,7 +50,7 @@
   {
     "name": "Mercado&Consumo (Brazil retail & consumer)",
     "url": "https://news.google.com/rss/search?q=site%3Amercadoeconsumo.com.br%20%28supermercado%20OR%20supermercados%20OR%20atacarejo%20OR%20alimentos%20OR%20bebidas%20OR%20%22varejo%20alimentar%22%20OR%20consumidor%20OR%20%22marcas%20pr%C3%B3prias%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-    "max": 8
+    "max": 6
   },
   {
     "name": "Brazil Journal + NeoFeed (Brazil deals, food)",
@@ -60,7 +60,7 @@
   {
     "name": "Exame Negócios (Brazil food business)",
     "url": "https://news.google.com/rss/search?q=site%3Aexame.com%20%28supermercado%20OR%20atacarejo%20OR%20alimentos%20OR%20bebidas%20OR%20chocolate%20OR%20%22ind%C3%BAstria%20de%20alimentos%22%20OR%20%22pre%C3%A7o%20do%20caf%C3%A9%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-    "max": 8
+    "max": 5
   },
   {
     "name": "Coffee Brazil (Portuguese, via Google News)",
