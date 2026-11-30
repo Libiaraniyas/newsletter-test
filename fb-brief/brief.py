@@ -209,8 +209,8 @@ _CATEGORY_PROP = {
     "description": "One category key (which newsletter section this belongs to)",
 }
 _ITEM_PROPS = {
-    "title": {"type": "string", "description": "Headline in the article's own language"},
-    "summary": {"type": "string", "description": "Factual summary, at most two sentences, in the article's language. No strategic analysis, no mention of Strauss."},
+    "title": {"type": "string", "description": "Headline: in Hebrew if the article is Hebrew, otherwise in English (translate Portuguese/Polish/Romanian etc. into English)"},
+    "summary": {"type": "string", "description": "Factual summary, at most two sentences: in Hebrew if the article is Hebrew, otherwise in English (translate other languages into English). No strategic analysis, no mention of Strauss."},
     "url": {"type": "string", "description": "The exact source URL, copied from the candidate"},
     "story_key": {"type": "string", "description": "Short stable English/ASCII slug for the underlying story"},
 }
@@ -363,7 +363,9 @@ def _extract_result(data):
             payload = json.loads(payload)
         except (ValueError, TypeError):
             return None
-    if not isinstance(payload, dict):
+    if not isinstance(payload, dict) or "selected" not in payload:
+        # An empty tool call ({}) is a glitch, not a real "nothing qualified"
+        # answer (that would be {"selected": []}) — retry instead of accepting it.
         return None
     selected = _clean_items(payload.get("selected", []), want_category=True)
     if selected is None:
