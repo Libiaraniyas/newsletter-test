@@ -1,0 +1,29 @@
+name: Backtest new sources (read-only)
+
+# One-off, test branch only. Sends nothing, writes nothing back to the repo.
+on:
+  push:
+    branches: [claude/web-actions-setup-egzs7d]
+    paths:
+      - fb-brief/backtest_new_sources.py
+      - .github/workflows/backtest-new-sources.yml
+
+permissions:
+  contents: read
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r fb-brief/requirements.txt
+      - name: Run backtest (November 2026)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
+          BT_START: "2026-11-01"
+          BT_END: "2026-12-01"
+        run: python fb-brief/backtest_new_sources.py
