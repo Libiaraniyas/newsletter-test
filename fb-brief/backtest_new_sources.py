@@ -42,6 +42,19 @@ def fetch(name, url):
                     "url": e.get("link", "")})
     return out
 
+def debug_call(cands, picked, key):
+    prompt = (brief.RULES + brief.taste_block() + "\n\nALREADY_SENT (do not repeat these stories):\n"
+              + json.dumps(picked, ensure_ascii=False) + "\n\nCANDIDATES (choose from these only; copy URLs exactly):\n"
+              + json.dumps(cands, ensure_ascii=False, indent=2))
+    body = {"model": brief.CLAUDE_MODEL, "max_tokens": 5000, "tools": [brief.SUBMIT_TOOL],
+            "tool_choice": {"type": "tool", "name": "submit_selection"},
+            "messages": [{"role": "user", "content": prompt}]}
+    r = requests.post("https://api.anthropic.com/v1/messages", json=body, timeout=180,
+                      headers={"x-api-key": key, "anthropic-version": brief.ANTHROPIC_VERSION, "content-type": "application/json"})
+    d = r.json()
+    return json.dumps({"status": r.status_code, "stop": d.get("stop_reason"), "usage": d.get("usage"),
+                       "content": d.get("content")}, ensure_ascii=False)[:3000]
+
 def main():
     key = os.environ["ANTHROPIC_API_KEY"]
     sources = [s for s in json.loads((Path(__file__).parent / "sources.json").read_text(encoding="utf-8"))
@@ -63,6 +76,13 @@ def main():
             print(f"  {s['name']}: {len(items)}")
             cands += items
         total_cands += len(cands)
+        for kw in ("abka", "Napolact", "Maguary", "Carlsberg", "Couche", "kofein", "Britvic", "Dino", "Assa"):
+            hits = [c["title"][:100] for c in cands if kw.lower() in c["title"].lower()]
+            if hits:
+                print(f"  [diag] '{kw}' in candidates: {hits[:3]}")
+        if os.environ.get("BT_DEBUG"):
+            raw = debug_call(cands, picked, key)
+            print("  [diag] raw:", raw)
         res = brief.judge(cands, picked, key) if cands else {"selected": []}
         sel = res.get("selected", [])
         src_by_url = {c["url"]: c["source"] for c in cands}
