@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.fooddive.com/news/oobli-acquired-amyris-sweet-proteins-sugar-clean-label/874765/",
-    "story_key": "amyris-oobli-sweet-protein-acquisition",
-    "title": "Sugar replacement maker Oobli acquired by biotech firm Amyris",
-    "sent_at": "2026-11-16T19:59:15.918210+00:00"
-  },
-  {
-    "url": "https://www.themarker.com/consumer/2026-11-16/ty-article/.premium/000001a1-e4e9-dd09-a3a9-feed6a8e0000",
-    "story_key": "strauss-tnuva-cream-labeling-lawsuit",
-    "title": "שמנת מפוקחת אינה לבישול? תביעה ייצוגית אושרה נגד שטראוס ותנובה",
-    "sent_at": "2026-11-16T19:59:15.918210+00:00"
-  },
-  {
     "url": "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "new-culture-precision-fermentation-mozzarella-approval",
     "title": "New Culture lands California approval for precision fermentation-derived mozzarella",
@@ -508,5 +496,35 @@
     "story_key": "couche-tard-froo-romania-expansion",
     "title": "Couche-Tard Sees Potential for 8,000 Froo Stores in Romania",
     "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/11/30/baby-food-market-hit-by-falling-birth-rates/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "baby-food-birth-rate-decline",
+    "title": "Could Falling Birth Rates Spell Doom For Baby Food?",
+    "sent_at": "2026-11-30T23:06:30.240208+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/11/30/gb-dairy-farms-face-winter-margin-squeeze-as-costs-rise-and-milk-prices-fall/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "gb-dairy-farm-margin-squeeze",
+    "title": "GB Dairy Farms Face Winter Margin Squeeze As Costs Rise And Milk Prices Fall",
+    "sent_at": "2026-11-30T23:06:30.240208+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/11/30/irish-dairy-farm-incomes-to-plunge-48-in-2026-as-milk-prices-fall/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "irish-dairy-farm-income-plunge",
+    "title": "Irish Dairy Farm Incomes To Plunge 48% In 2026 As Milk Prices Fall",
+    "sent_at": "2026-11-30T23:06:30.240208+00:00"
+  },
+  {
+    "url": "https://www.themarker.com/markets/2026-11-30/ty-article/.premium/000001a2-2d36-d445-a3ab-efbf50710000",
+    "story_key": "israel-grocery-retail-rami-levy-vs-shufersal",
+    "title": "\"כוכבי הקמעונות\": כך עקפו רמי לוי ואיתן יוחננוף את האחים אמיר ושופרסל",
+    "sent_at": "2026-11-30T23:06:30.240208+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRVVtX0RRR2tHUVpNZlNnb0hFamI4ZkZQTU41a1R1WVNMMkNfY2FLbVJtcTJoSGx6d2JiU210ak14Y1FydG1yb1dUMlNwWWVSWVA4SXY5RjNoRVN5MG5xczFOblFaTER5QmxiRmR5Y0FxczFmeHFQWjcxci05a0ZYSzRLQWtSeUpwOEdncklSMkFyc2xGYURRTzdsNF9wOGN4akRuSUxwQUM5bmNLRVlYQ2FUS0V4M01XQllBYktHbEg1bFN6WVE?oc=5",
+    "story_key": "altria-imperial-brands-acquisition-jt-bid",
+    "title": "Altria Wants To Acquire Imperial Brands As Japan Tobacco Enters The Race",
+    "sent_at": "2026-11-30T23:06:30.240208+00:00"
   }
 ]
