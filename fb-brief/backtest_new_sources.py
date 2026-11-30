@@ -83,8 +83,9 @@ def main():
         if os.environ.get("BT_DEBUG"):
             raw = debug_call(cands, picked, key)
             print("  [diag] raw:", raw)
+        cands = brief.number_candidates(cands)
         res = brief.judge(cands, picked, key) if cands else {"selected": []}
-        sel = res.get("selected", [])
+        sel = brief.resolve_ids(res.get("selected", []), cands)
         src_by_url = {c["url"]: c["source"] for c in cands}
         print(f"\n=== {a} → {b}: {len(cands)} candidates, {len(sel)} selected ===")
         for it in sel:

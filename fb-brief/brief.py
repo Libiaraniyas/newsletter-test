@@ -212,7 +212,7 @@ _CATEGORY_PROP = {
 _ITEM_PROPS = {
     "title": {"type": "string", "description": "Headline: in Hebrew if the article is Hebrew, otherwise in English (translate Portuguese/Polish/Romanian etc. into English)"},
     "summary": {"type": "string", "description": "Factual summary, at most two sentences: in Hebrew if the article is Hebrew, otherwise in English (translate other languages into English). No strategic analysis, no mention of Strauss."},
-    "url": {"type": "string", "description": "The exact source URL, copied from the candidate"},
+    "id": {"type": "integer", "description": "The candidate's id number, exactly as given in CANDIDATES (the link is attached from it)"},
     "story_key": {"type": "string", "description": "Short stable English/ASCII slug for the underlying story"},
 }
 
@@ -228,7 +228,7 @@ SUBMIT_TOOL = {
                 "items": {
                     "type": "object",
                     "properties": dict(_ITEM_PROPS, category=_CATEGORY_PROP),
-                    "required": ["title", "summary", "url", "story_key", "category"],
+                    "required": ["id", "title", "summary", "story_key", "category"],
                 },
             },
         },
@@ -336,9 +336,10 @@ def _clean_items(raw, want_category=False):
             continue
         title = str(item.get("title", "")).strip()
         url = str(item.get("url", "")).strip()
-        if not title or not url:
+        if not title or (not url and not want_category):
             continue
         rec = {
+            "id": item.get("id"),
             "title": title,
             "url": url,
             "summary": str(item.get("summary", "")).strip(),
@@ -372,6 +373,33 @@ def _extract_result(data):
     if selected is None:
         return None
     return {"selected": selected}
+
+
+def number_candidates(candidates):
+    """Give each candidate a stable 1-based id. The model returns ids; links are
+    re-attached from these records, never copied by the model."""
+    return [dict(c, id=i + 1) for i, c in enumerate(candidates)]
+
+
+def resolve_ids(selected, candidates):
+    """Attach the ORIGINAL candidate URL to each pick by its id. Picks whose id
+    is unknown are dropped (logged), so a link can never point at a different
+    article than the one that was summarized."""
+    by_id = {c["id"]: c for c in candidates if "id" in c}
+    out = []
+    for it in selected:
+        try:
+            cid = int(it.get("id"))
+        except (TypeError, ValueError):
+            cid = None
+        cand = by_id.get(cid)
+        if cand is None:
+            log(f"  ⚠️  dropped a pick with unknown id {it.get('id')!r}: {it.get('title', '')[:80]}")
+            continue
+        it = dict(it, url=cand["url"])
+        it.pop("id", None)
+        out.append(it)
+    return out
 
 
 def taste_block(limit=45):
@@ -410,7 +438,7 @@ def judge(candidates, sent, api_key, attempts=3):
         + taste_block()
         + "\n\nALREADY_SENT (do not repeat these stories):\n"
         + json.dumps(already_sent, ensure_ascii=False, indent=2)
-        + "\n\nCANDIDATES (choose from these only; copy URLs exactly):\n"
+        + "\n\nCANDIDATES (choose from these only; identify each pick by its \"id\" — do not copy URLs):\n"
         + json.dumps(candidates, ensure_ascii=False, indent=2)
     )
     body = {
@@ -741,6 +769,7 @@ def main():
     log("① Collecting candidates from feeds...")
     candidates = collect_candidates(sources)
     candidates = drop_known_urls(candidates, sent)
+    candidates = number_candidates(candidates)
     log(f"   → {len(candidates)} candidate article(s) after URL dedup\n")
 
     if DRY_RUN:
@@ -786,7 +815,7 @@ def main():
         log("② Asking Claude to select the strategic articles (single filter)...")
         result = judge(candidates, sent, api_key)
 
-    selected = result["selected"]
+    selected = resolve_ids(result["selected"], candidates)
     selected, deduped = dedupe_selected(selected, sent)
     if deduped:
         log(f"   ⊘ dropped {len(deduped)} duplicate(s) (same story / already sent):")
