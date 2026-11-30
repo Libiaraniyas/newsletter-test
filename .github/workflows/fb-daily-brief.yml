@@ -48,6 +48,7 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
           TEST_MODE: ${{ inputs.test_mode }}
           DRY_RUN: ${{ inputs.dry_run }}
+          NO_SEND: "true"   # TEMP (test branch only): pick articles, send nothing
         run: python fb-brief/brief.py
 
       - name: Persist memory + monthly pool
