@@ -50,6 +50,7 @@ STATE_FILE = MONTHLY_DIR / "state.json"
 # ----- tunables ------------------------------------------------------------
 LOOKBACK_HOURS = 48          # only consider articles newer than this
 MAX_PER_FEED = 15            # cap candidates per feed (protect against huge feeds)
+JUDGE_MAX_TOKENS = 16000     # selection output budget (long Google News URLs add up)
 GN_PAUSE = 2               # seconds between Google News requests
 GN_RETRY_WAIT = 15         # wait before one retry after HTTP 429
 FEED_TIMEOUT = 20            # seconds per feed — a hung host can't stall the run
@@ -180,16 +181,17 @@ The Strauss perspective above is ONLY for deciding WHICH articles to select.
 It must NOT appear in the summary text.
 
 OUTPUT for every selected item (short and factual — NO analysis):
-  - LANGUAGE — match the source article: write BOTH the title and the summary in
-    the SAME language the article is written in. Hebrew article -> Hebrew title and
-    Hebrew summary; English article -> English title and English summary. Do NOT
-    translate. (Use Title Case only for English titles.) EXCEPTION: an article in
-    ANY OTHER language (Portuguese, Polish, Romanian, ...) -> write BOTH the title
-    and the summary in clear ENGLISH.
-  - title = the article's own headline, in its original language (English
-    translation for the other languages above).
+  - LANGUAGE (strict, two cases only):
+      * Hebrew article -> Hebrew title and Hebrew summary.
+      * ANY other language (English, Portuguese, Polish, Romanian, ...) -> title
+        and summary in ENGLISH. For a non-English article, TRANSLATE the
+        headline into English — never copy a Portuguese/Polish/Romanian
+        headline or write the summary in that language.
+    (Use Title Case only for English titles.)
+  - title = the article's own headline (translated into English per the rule
+    above when the article is not Hebrew or English).
   - summary = a short, factual summary of what the article itself reports, at most
-    two sentences (~2 lines), in the article's language. Do NOT add strategic
+    two sentences (~2 lines), in the language set by the rule above. Do NOT add strategic
     implications, do NOT mention Strauss, do NOT write "what this means for us".
   - story_key = a short stable slug in English/ASCII for the underlying story
     (e.g. "tnuva-vitamins-entry") — an internal key, always English, used to avoid
@@ -208,9 +210,9 @@ _CATEGORY_PROP = {
     "description": "One category key (which newsletter section this belongs to)",
 }
 _ITEM_PROPS = {
-    "title": {"type": "string", "description": "Headline in the article's own language"},
-    "summary": {"type": "string", "description": "Factual summary, at most two sentences, in the article's language. No strategic analysis, no mention of Strauss."},
-    "url": {"type": "string", "description": "The exact source URL, copied from the candidate"},
+    "title": {"type": "string", "description": "Headline: in Hebrew if the article is Hebrew, otherwise in English (translate Portuguese/Polish/Romanian etc. into English)"},
+    "summary": {"type": "string", "description": "Factual summary, at most two sentences: in Hebrew if the article is Hebrew, otherwise in English (translate other languages into English). No strategic analysis, no mention of Strauss."},
+    "id": {"type": "integer", "description": "The candidate's id number, exactly as given in CANDIDATES (the link is attached from it)"},
     "story_key": {"type": "string", "description": "Short stable English/ASCII slug for the underlying story"},
 }
 
@@ -226,7 +228,7 @@ SUBMIT_TOOL = {
                 "items": {
                     "type": "object",
                     "properties": dict(_ITEM_PROPS, category=_CATEGORY_PROP),
-                    "required": ["title", "summary", "url", "story_key", "category"],
+                    "required": ["id", "title", "summary", "story_key", "category"],
                 },
             },
         },
@@ -334,9 +336,10 @@ def _clean_items(raw, want_category=False):
             continue
         title = str(item.get("title", "")).strip()
         url = str(item.get("url", "")).strip()
-        if not title or not url:
+        if not title or (not url and not want_category):
             continue
         rec = {
+            "id": item.get("id"),
             "title": title,
             "url": url,
             "summary": str(item.get("summary", "")).strip(),
@@ -362,12 +365,41 @@ def _extract_result(data):
             payload = json.loads(payload)
         except (ValueError, TypeError):
             return None
-    if not isinstance(payload, dict):
+    if not isinstance(payload, dict) or "selected" not in payload:
+        # An empty tool call ({}) is a glitch, not a real "nothing qualified"
+        # answer (that would be {"selected": []}) — retry instead of accepting it.
         return None
     selected = _clean_items(payload.get("selected", []), want_category=True)
     if selected is None:
         return None
     return {"selected": selected}
+
+
+def number_candidates(candidates):
+    """Give each candidate a stable 1-based id. The model returns ids; links are
+    re-attached from these records, never copied by the model."""
+    return [dict(c, id=i + 1) for i, c in enumerate(candidates)]
+
+
+def resolve_ids(selected, candidates):
+    """Attach the ORIGINAL candidate URL to each pick by its id. Picks whose id
+    is unknown are dropped (logged), so a link can never point at a different
+    article than the one that was summarized."""
+    by_id = {c["id"]: c for c in candidates if "id" in c}
+    out = []
+    for it in selected:
+        try:
+            cid = int(it.get("id"))
+        except (TypeError, ValueError):
+            cid = None
+        cand = by_id.get(cid)
+        if cand is None:
+            log(f"  ⚠️  dropped a pick with unknown id {it.get('id')!r}: {it.get('title', '')[:80]}")
+            continue
+        it = dict(it, url=cand["url"])
+        it.pop("id", None)
+        out.append(it)
+    return out
 
 
 def taste_block(limit=45):
@@ -406,12 +438,12 @@ def judge(candidates, sent, api_key, attempts=3):
         + taste_block()
         + "\n\nALREADY_SENT (do not repeat these stories):\n"
         + json.dumps(already_sent, ensure_ascii=False, indent=2)
-        + "\n\nCANDIDATES (choose from these only; copy URLs exactly):\n"
+        + "\n\nCANDIDATES (choose from these only; identify each pick by its \"id\" — do not copy URLs):\n"
         + json.dumps(candidates, ensure_ascii=False, indent=2)
     )
     body = {
         "model": CLAUDE_MODEL,
-        "max_tokens": 5000,
+        "max_tokens": JUDGE_MAX_TOKENS,
         "tools": [SUBMIT_TOOL],
         "tool_choice": {"type": "tool", "name": "submit_selection"},
         "messages": [{"role": "user", "content": prompt}],
@@ -425,13 +457,18 @@ def judge(candidates, sent, api_key, attempts=3):
                 "content-type": "application/json",
             },
             json=body,
-            timeout=120,
+            timeout=300,
         )
         if resp.status_code != 200:
             log(f"  ✗ Anthropic API error {resp.status_code}: {resp.text[:500]}")
             resp.raise_for_status()
 
-        result = _extract_result(resp.json())
+        data = resp.json()
+        if data.get("stop_reason") == "max_tokens":
+            # A truncated tool call arrives as an empty/partial input and would
+            # silently read as "0 selected" — make it loud instead.
+            log(f"  ⚠️  model output hit max_tokens ({JUDGE_MAX_TOKENS}) — selection may be incomplete")
+        result = _extract_result(data)
         if result is not None:
             return result
         log(f"  ⚠️  malformed model response (attempt {attempt}/{attempts})"
@@ -732,6 +769,7 @@ def main():
     log("① Collecting candidates from feeds...")
     candidates = collect_candidates(sources)
     candidates = drop_known_urls(candidates, sent)
+    candidates = number_candidates(candidates)
     log(f"   → {len(candidates)} candidate article(s) after URL dedup\n")
 
     if DRY_RUN:
@@ -777,7 +815,7 @@ def main():
         log("② Asking Claude to select the strategic articles (single filter)...")
         result = judge(candidates, sent, api_key)
 
-    selected = result["selected"]
+    selected = resolve_ids(result["selected"], candidates)
     selected, deduped = dedupe_selected(selected, sent)
     if deduped:
         log(f"   ⊘ dropped {len(deduped)} duplicate(s) (same story / already sent):")
