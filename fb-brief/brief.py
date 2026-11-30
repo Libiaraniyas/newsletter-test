@@ -50,6 +50,8 @@ STATE_FILE = MONTHLY_DIR / "state.json"
 # ----- tunables ------------------------------------------------------------
 LOOKBACK_HOURS = 48          # only consider articles newer than this
 MAX_PER_FEED = 15            # cap candidates per feed (protect against huge feeds)
+GN_PAUSE = 2               # seconds between Google News requests
+GN_RETRY_WAIT = 15         # wait before one retry after HTTP 429
 FEED_TIMEOUT = 20            # seconds per feed — a hung host can't stall the run
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
@@ -258,7 +260,15 @@ def collect_candidates(sources):
         name, url = src["name"], src["url"]
         cap = int(src.get("max", MAX_PER_FEED))   # optional per-source cap
         try:
+            # Google News rate-limits bursts (HTTP 429): space its requests out
+            # and retry once after a pause, so one feed can't knock out others.
+            is_gn = "news.google.com" in url
+            if is_gn:
+                time.sleep(GN_PAUSE)
             resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
+            if is_gn and resp.status_code == 429:
+                time.sleep(GN_RETRY_WAIT)
+                resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
         except Exception as e:  # noqa: BLE001
