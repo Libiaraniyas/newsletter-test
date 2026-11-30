@@ -49,27 +49,27 @@
   },
   {
     "name": "Mercado&Consumo (Brazil retail & consumer)",
-    "url": "https://news.google.com/rss/search?q=site%3Amercadoeconsumo.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "url": "https://news.google.com/rss/search?q=site%3Amercadoeconsumo.com.br%20%28supermercado%20OR%20supermercados%20OR%20atacarejo%20OR%20alimentos%20OR%20bebidas%20OR%20%22varejo%20alimentar%22%20OR%20consumidor%20OR%20%22marcas%20pr%C3%B3prias%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "max": 8
   },
   {
     "name": "Brazil Journal + NeoFeed (Brazil deals, food)",
-    "url": "https://news.google.com/rss/search?q=%28site%3Abraziljournal.com%20OR%20site%3Aneofeed.com.br%29%20%28alimentos%20OR%20bebidas%20OR%20varejo%20OR%20supermercado%20OR%20caf%C3%A9%20OR%20aquisi%C3%A7%C3%A3o%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "url": "https://news.google.com/rss/search?q=%28site%3Abraziljournal.com%20OR%20site%3Aneofeed.com.br%29%20%28aquisi%C3%A7%C3%A3o%20OR%20compra%20OR%20fus%C3%A3o%20OR%20adquire%20OR%20vende%29%20%28alimentos%20OR%20bebidas%20OR%20supermercados%20OR%20atacarejo%20OR%20chocolate%20OR%20%22caf%C3%A9%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "max": 8
   },
   {
     "name": "Exame Negócios (Brazil food business)",
-    "url": "https://news.google.com/rss/search?q=site%3Aexame.com%20%28alimentos%20OR%20bebidas%20OR%20supermercado%20OR%20varejo%20OR%20caf%C3%A9%20OR%20atacarejo%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "url": "https://news.google.com/rss/search?q=site%3Aexame.com%20%28supermercado%20OR%20atacarejo%20OR%20alimentos%20OR%20bebidas%20OR%20chocolate%20OR%20%22ind%C3%BAstria%20de%20alimentos%22%20OR%20%22pre%C3%A7o%20do%20caf%C3%A9%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "max": 8
   },
   {
     "name": "Coffee Brazil (Portuguese, via Google News)",
-    "url": "https://news.google.com/rss/search?q=caf%C3%A9%20%28pre%C3%A7o%20OR%20exporta%C3%A7%C3%A3o%20OR%20torrefa%C3%A7%C3%A3o%20OR%20ABIC%20OR%20safra%20OR%20ind%C3%BAstria%29%20Brasil&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "url": "https://news.google.com/rss/search?q=%28%22pre%C3%A7o%20do%20caf%C3%A9%22%20OR%20%22exporta%C3%A7%C3%B5es%20de%20caf%C3%A9%22%20OR%20cafeicultura%20OR%20torrefa%C3%A7%C3%A3o%20OR%20ABIC%20OR%20%22safra%20de%20caf%C3%A9%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     "max": 8
   },
   {
     "name": "portalspozywczy.pl (Poland food industry)",
-    "url": "https://news.google.com/rss/search?q=site%3Aportalspozywczy.pl&hl=pl&gl=PL&ceid=PL:pl",
+    "url": "https://news.google.com/rss/search?q=site%3Aportalspozywczy.pl%20%28sie%C4%87%20OR%20przej%C4%99cie%20OR%20ceny%20OR%20rynek%20OR%20sprzeda%C5%BC%20OR%20inflacja%20OR%20producent%20OR%20kawa%20OR%20UOKiK%29&hl=pl&gl=PL&ceid=PL:pl",
     "max": 8
   },
   {
