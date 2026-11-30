@@ -50,6 +50,7 @@ STATE_FILE = MONTHLY_DIR / "state.json"
 # ----- tunables ------------------------------------------------------------
 LOOKBACK_HOURS = 48          # only consider articles newer than this
 MAX_PER_FEED = 15            # cap candidates per feed (protect against huge feeds)
+JUDGE_MAX_TOKENS = 16000     # selection output budget (long Google News URLs add up)
 GN_PAUSE = 2               # seconds between Google News requests
 GN_RETRY_WAIT = 15         # wait before one retry after HTTP 429
 FEED_TIMEOUT = 20            # seconds per feed — a hung host can't stall the run
@@ -411,7 +412,7 @@ def judge(candidates, sent, api_key, attempts=3):
     )
     body = {
         "model": CLAUDE_MODEL,
-        "max_tokens": 5000,
+        "max_tokens": JUDGE_MAX_TOKENS,
         "tools": [SUBMIT_TOOL],
         "tool_choice": {"type": "tool", "name": "submit_selection"},
         "messages": [{"role": "user", "content": prompt}],
@@ -425,13 +426,18 @@ def judge(candidates, sent, api_key, attempts=3):
                 "content-type": "application/json",
             },
             json=body,
-            timeout=120,
+            timeout=300,
         )
         if resp.status_code != 200:
             log(f"  ✗ Anthropic API error {resp.status_code}: {resp.text[:500]}")
             resp.raise_for_status()
 
-        result = _extract_result(resp.json())
+        data = resp.json()
+        if data.get("stop_reason") == "max_tokens":
+            # A truncated tool call arrives as an empty/partial input and would
+            # silently read as "0 selected" — make it loud instead.
+            log(f"  ⚠️  model output hit max_tokens ({JUDGE_MAX_TOKENS}) — selection may be incomplete")
+        result = _extract_result(data)
         if result is not None:
             return result
         log(f"  ⚠️  malformed model response (attempt {attempt}/{attempts})"

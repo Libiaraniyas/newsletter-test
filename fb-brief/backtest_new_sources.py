@@ -18,7 +18,7 @@ import feedparser, requests  # noqa: E402
 
 START = date.fromisoformat(os.environ.get("BT_START", "2026-11-01"))
 END = date.fromisoformat(os.environ.get("BT_END", "2026-12-01"))   # exclusive
-PER_SOURCE_WEEK = int(os.environ.get("BT_CAP", "25"))
+PER_SOURCE_WEEK = int(os.environ.get("BT_CAP", "8"))   # same cap as production
 NEW_PREFIXES = ("Mercado&Consumo", "Brazil Journal", "Exame", "Coffee Brazil",
                 "portalspozywczy", "Wiadomości Handlowe", "Ziarul Financiar", "Magazinul Progresiv")
 
@@ -63,7 +63,7 @@ def main():
     picked, total_cands = [], 0
     a = START
     while a < END:
-        b = min(a + timedelta(days=7), END)
+        b = min(a + timedelta(days=int(os.environ.get("BT_DAYS", "2"))), END)   # ~production window
         cands, seen = [], set()
         for s in sources:
             try:
@@ -86,7 +86,7 @@ def main():
         res = brief.judge(cands, picked, key) if cands else {"selected": []}
         sel = res.get("selected", [])
         src_by_url = {c["url"]: c["source"] for c in cands}
-        print(f"\n=== Week {a} → {b}: {len(cands)} candidates, {len(sel)} selected ===")
+        print(f"\n=== {a} → {b}: {len(cands)} candidates, {len(sel)} selected ===")
         for it in sel:
             print(f"  • [{it.get('category','')}] {it.get('title','')}\n"
                   f"    {it.get('summary','')}\n    ({src_by_url.get(it.get('url'), '?')})")
