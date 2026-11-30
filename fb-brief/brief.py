@@ -118,12 +118,23 @@ WHAT QUALIFIES — six strategic angles:
    (early signals count). Significant OPERATIONAL events at competitors — a
    notable FAILURE *or* SUCCESS (systems/supply-chain breakdown, cyberattack,
    shutdown, or a major operational win). Meaningful market-share shifts (with
-   data); private-label milestones.
+   data); private-label milestones. A large company that keeps BUYING other food
+   companies and expanding (a roll-up / consolidation play). Signs of intense
+   COMPETITION in a food market (price wars, aggressive discounters, a strong new
+   entrant squeezing incumbents).
 
 3) MACRO & COMMODITIES affecting F&B
    Food inflation, grocery volumes, tariffs / trade policy, the economies of key
    markets (e.g. China; Eastern Europe consumption / CPI), and commodity-price
-   moves (coffee, cocoa, sugar, dairy) that hit margins or inputs.
+   moves (coffee, cocoa, sugar, dairy) that hit margins or inputs. Damage to
+   LOCAL AGRICULTURE (cheap imports, crop/harvest losses, farmer protests, input
+   costs) when it affects food supply or prices.
+
+   FOCUS MARKETS — BRAZIL, POLAND, ROMANIA: their food market and their CONSUMER
+   (food prices, food retail sales, consumer confidence, trade-down / private
+   label, retailer and brand moves, food regulation such as sugar taxes or margin
+   caps) qualify on the same strategic bar. Local-language sources (Portuguese,
+   Polish, Romanian) are included for these markets.
 
 4) COFFEE (core — high priority)
    Global coffee moves, with special attention to EASTERN EUROPE and BRAZIL
@@ -170,8 +181,11 @@ OUTPUT for every selected item (short and factual — NO analysis):
   - LANGUAGE — match the source article: write BOTH the title and the summary in
     the SAME language the article is written in. Hebrew article -> Hebrew title and
     Hebrew summary; English article -> English title and English summary. Do NOT
-    translate. (Use Title Case only for English titles.)
-  - title = the article's own headline, in its original language.
+    translate. (Use Title Case only for English titles.) EXCEPTION: an article in
+    ANY OTHER language (Portuguese, Polish, Romanian, ...) -> write BOTH the title
+    and the summary in clear ENGLISH.
+  - title = the article's own headline, in its original language (English
+    translation for the other languages above).
   - summary = a short, factual summary of what the article itself reports, at most
     two sentences (~2 lines), in the article's language. Do NOT add strategic
     implications, do NOT mention Strauss, do NOT write "what this means for us".
@@ -242,6 +256,7 @@ def collect_candidates(sources):
     candidates = []
     for src in sources:
         name, url = src["name"], src["url"]
+        cap = int(src.get("max", MAX_PER_FEED))   # optional per-source cap
         try:
             resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
             resp.raise_for_status()
@@ -255,7 +270,7 @@ def collect_candidates(sources):
 
         taken = 0
         for entry in feed.entries:
-            if taken >= MAX_PER_FEED:
+            if taken >= cap:
                 break
             published = entry.get("published_parsed") or entry.get("updated_parsed")
             if published:

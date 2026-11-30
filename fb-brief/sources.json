@@ -46,5 +46,45 @@
   {
     "name": "ice (Israel general/business, Hebrew)",
     "url": "https://www.ice.co.il/rss"
+  },
+  {
+    "name": "Mercado&Consumo (Brazil retail & consumer)",
+    "url": "https://news.google.com/rss/search?q=site%3Amercadoeconsumo.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "max": 8
+  },
+  {
+    "name": "Brazil Journal + NeoFeed (Brazil deals, food)",
+    "url": "https://news.google.com/rss/search?q=%28site%3Abraziljournal.com%20OR%20site%3Aneofeed.com.br%29%20%28alimentos%20OR%20bebidas%20OR%20varejo%20OR%20supermercado%20OR%20caf%C3%A9%20OR%20aquisi%C3%A7%C3%A3o%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "max": 8
+  },
+  {
+    "name": "Exame Negócios (Brazil food business)",
+    "url": "https://news.google.com/rss/search?q=site%3Aexame.com%20%28alimentos%20OR%20bebidas%20OR%20supermercado%20OR%20varejo%20OR%20caf%C3%A9%20OR%20atacarejo%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "max": 8
+  },
+  {
+    "name": "Coffee Brazil (Portuguese, via Google News)",
+    "url": "https://news.google.com/rss/search?q=caf%C3%A9%20%28pre%C3%A7o%20OR%20exporta%C3%A7%C3%A3o%20OR%20torrefa%C3%A7%C3%A3o%20OR%20ABIC%20OR%20safra%20OR%20ind%C3%BAstria%29%20Brasil&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "max": 8
+  },
+  {
+    "name": "portalspozywczy.pl (Poland food industry)",
+    "url": "https://news.google.com/rss/search?q=site%3Aportalspozywczy.pl&hl=pl&gl=PL&ceid=PL:pl",
+    "max": 8
+  },
+  {
+    "name": "Wiadomości Handlowe (Poland retail & consumer)",
+    "url": "https://news.google.com/rss/search?q=site%3Awiadomoscihandlowe.pl&hl=pl&gl=PL&ceid=PL:pl",
+    "max": 8
+  },
+  {
+    "name": "Ziarul Financiar (Romania retail & agribusiness)",
+    "url": "https://news.google.com/rss/search?q=site%3Azf.ro%20%28retail%20OR%20alimente%20OR%20agricultura%20OR%20lactate%20OR%20cafea%20OR%20magazine%20OR%20achizi%C8%9Bie%29&hl=ro&gl=RO&ceid=RO:ro",
+    "max": 8
+  },
+  {
+    "name": "Magazinul Progresiv (Romania FMCG)",
+    "url": "https://news.google.com/rss/search?q=site%3Amagazinulprogresiv.ro%20OR%20site%3Arevistaprogresiv.ro&hl=ro&gl=RO&ceid=RO:ro",
+    "max": 8
   }
 ]
