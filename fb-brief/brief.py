@@ -181,16 +181,17 @@ The Strauss perspective above is ONLY for deciding WHICH articles to select.
 It must NOT appear in the summary text.
 
 OUTPUT for every selected item (short and factual — NO analysis):
-  - LANGUAGE — match the source article: write BOTH the title and the summary in
-    the SAME language the article is written in. Hebrew article -> Hebrew title and
-    Hebrew summary; English article -> English title and English summary. Do NOT
-    translate. (Use Title Case only for English titles.) EXCEPTION: an article in
-    ANY OTHER language (Portuguese, Polish, Romanian, ...) -> write BOTH the title
-    and the summary in clear ENGLISH.
-  - title = the article's own headline, in its original language (English
-    translation for the other languages above).
+  - LANGUAGE (strict, two cases only):
+      * Hebrew article -> Hebrew title and Hebrew summary.
+      * ANY other language (English, Portuguese, Polish, Romanian, ...) -> title
+        and summary in ENGLISH. For a non-English article, TRANSLATE the
+        headline into English — never copy a Portuguese/Polish/Romanian
+        headline or write the summary in that language.
+    (Use Title Case only for English titles.)
+  - title = the article's own headline (translated into English per the rule
+    above when the article is not Hebrew or English).
   - summary = a short, factual summary of what the article itself reports, at most
-    two sentences (~2 lines), in the article's language. Do NOT add strategic
+    two sentences (~2 lines), in the language set by the rule above. Do NOT add strategic
     implications, do NOT mention Strauss, do NOT write "what this means for us".
   - story_key = a short stable slug in English/ASCII for the underlying story
     (e.g. "tnuva-vitamins-entry") — an internal key, always English, used to avoid
