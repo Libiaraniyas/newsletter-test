@@ -24,8 +24,9 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
-          BT_START: "2026-11-01"
-          BT_END: "2026-12-01"
+          BT_START: "2026-11-11"
+          BT_END: "2026-11-13"
           BT_DAYS: "2"
+          BT_DEBUG: "1"
         run: python fb-brief/backtest_new_sources.py
         timeout-minutes: 50
