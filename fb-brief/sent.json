@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://www.ynet.co.il/economy/article/sqm15han4",
-    "story_key": "israel-october-cpi-inflation-drop-1-1pct",
-    "title": "מדד אוקטובר הפתיע והאינפלציה השנתית צנחה ל-1.1%; ירידה גם במחירי הדירות",
-    "sent_at": "2026-11-15T16:46:45.421507+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/11/16/private-label-sales-2026-store-brands-gain-unit-share/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "private-label-unit-share-gain-2026",
-    "title": "Private-label unit sales edge up as national brands decline",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/11/16/leprino-quadruples-microparticulated-whey-protein-capacity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "leprino-whey-protein-expansion",
-    "title": "High-protein boom fuels Leprino's $35 million whey expansion",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://www.dairyreporter.com/Article/2026/11/16/us-dairy-exports-set-to-top-10bn-in-2026-as-global-demand-drives-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "us-dairy-exports-10bn-2026",
-    "title": "US dairy exports set to top $10bn in 2026 as global demand drives growth",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTXBwVjE2bzhsQlZvWnE1SU94ZWVGOEVDMXZmUk9rM05qaXVfcU5reHFGaXFOOG5WLWViemRTU0ZIdkp1Z2J6UkVvZ0gxcWhQa0pnWjdFRXhlV0V1M21JUW14X1VWbGZxMlBmbjM2a2YybUNZbkhXZEdXSUM3NmVFOUxzaFBld2V3RlNHRVNxUjVPUV9jdkJpN1g2ajY?oc=5",
-    "story_key": "danish-crown-ceo-exit-restructuring",
-    "title": "Danish Crown CEO Niels Ulrich Duedahl steps down amid restructuring",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://en.globes.co.il/en/article-1001563573#utm_source=RSS",
-    "story_key": "israel-gdp-q3-2026-growth",
-    "title": "Israel's economy grew at 8% in Q3",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://en.globes.co.il/en/article-1001563431#utm_source=RSS",
-    "story_key": "ofra-strauss-topgum-board-join",
-    "title": "Ofra Strauss joins TopGum's board of directors",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
-    "url": "https://www.themarker.com/consumer/2026-11-16/ty-article/000001a1-e39f-ddb1-afa5-ebdfb3f10000",
-    "story_key": "osem-nestle-food-division-ceo-change",
-    "title": "משה מרי מונה למנכ\"ל חטיבת המזון של אסם־נסטלה",
-    "sent_at": "2026-11-16T14:31:13.446555+00:00"
-  },
-  {
     "url": "https://www.fooddive.com/news/oobli-acquired-amyris-sweet-proteins-sugar-clean-label/874765/",
     "story_key": "amyris-oobli-sweet-protein-acquisition",
     "title": "Sugar replacement maker Oobli acquired by biotech firm Amyris",
@@ -520,5 +472,41 @@
     "story_key": "kfc-israel-acquisition-chamias",
     "title": "2.7 מיליון שקל על KFC ישראל: הצעת רכישה לרשת שמפסידה מיליון שקל בחודש",
     "sent_at": "2026-11-28T14:54:27.769489+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "coca-cola-hbc-africa-acquisition-complete",
+    "title": "Coca-Cola HBC completes $2.6bn acquisition of Coca-Cola Beverages Africa",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001565538#utm_source=RSS",
+    "story_key": "rappaport-mcdonalds-israel-franchise",
+    "title": "Assaf Rappaport Set to Buy McDonald's Israel Franchise",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001565469#utm_source=RSS",
+    "story_key": "carrefour-israel-ipo-postponed",
+    "title": "Carrefour Israel's TASE IPO Postponed",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRDZzMGpMZUpWdkVJTlNZTlRKcVp6YUJXNUIxSENOOXVCTGZlYjJPUVdtRzExZVVKdElmaVFidjVZUXVRLXh2engtdHF5QlpJYnB2bTBibHoweXRDclJTal9wcV9SRDJzUk5NYXJPVzR4enNKZUdkZTc0WjRyWEZEUmRyZ0hrak8xbExPVHV0bGp1Ty02Z3JhdnZwMUxaTXo2dXpHemM1VGh6X3hFVjJUcmJ3ckZ1YXVNWGN3UWtjS3ZmMXBXaEl3R1Y3SXZ6UWw0SS1UWjZTcFl3QnBuengweEZvamF0Z0w5TUgtUWZVTG5sMFB5bmFLaE5ySC1FZlZaemVFY0pPenVtcWRDWHc?oc=5",
+    "story_key": "dealz-poland-store-closures-restructuring",
+    "title": "Dealz Closes Stores Across Poland Amid Restructuring",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0hwRFMyVE9RYk05Y3VjZmNURkVreUVFME55cjk5RnVYSWh5dGkzRWV1dkM3ZXoyVWxZWHJYdjdoc2paMUsyWVVaXy16bWNNdU1YOGQwc2NWZXQzdExQV1JIUUdDM19kaWkxNThqQW43WHl2MTdlNVJUektwc0M0eThMQ2t0Rmk1b2lHRHl6Z3A1dzZzSWlJQ3B0bGxweVZ6OERxZ3ptVDdfZkZPMDJEb2xiZUpEUkRLRmtXN29PMFFOU2wtNVh2WnE0NE9QN09I?oc=5",
+    "story_key": "schwarz-group-poland-plant-acquisition",
+    "title": "Schwarz Group Acquires New Plant to Strengthen Kaufland and Lidl",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDkzMHVuVlBzRldaOFctVUNiX1N6Vld1QXNOWVhWRjJ1bnQzUnZsVGRaOXBublVacjRyQVhVVGE1Q01RSDdUZ2xuOVBjSkJhUjROVDR6UlpyYl9OVzNfX1FrS3RfODZaaUV0MjA1Ynp2S09TMzZyOVdORkZfOGUxb2xWclZCdVlULUthT3lVc25nMzIydEZBa01xTWNVYlBVX2lSWmR0OXEyMkI2alE?oc=5",
+    "story_key": "couche-tard-froo-romania-expansion",
+    "title": "Couche-Tard Sees Potential for 8,000 Froo Stores in Romania",
+    "sent_at": "2026-11-30T18:02:41.217564+00:00"
   }
 ]
