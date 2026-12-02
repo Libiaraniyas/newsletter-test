@@ -55,12 +55,32 @@ def debug_call(cands, picked, key):
     return json.dumps({"status": r.status_code, "stop": d.get("stop_reason"), "usage": d.get("usage"),
                        "content": d.get("content")}, ensure_ascii=False)[:3000]
 
+SOFT = """
+
+CALIBRATION FOR THE FOCUS MARKETS (Brazil, Poland, Romania):
+  For these three markets the bar is: "would a strategist who covers this
+  country's food market want to know this today?" A concrete LOCAL story
+  qualifies even if it is not global-scale:
+  - a deal / acquisition / divestment of any meaningful size in food, drinks or
+    food retail;
+  - a leading retailer's or food/drink brand's results, store expansion or
+    closures, price cuts, or strategy shift;
+  - official food-price, food-retail-sales or consumer-confidence data;
+  - food regulation (sugar / "sin" taxes, levies, margin caps, deposit systems);
+  - signs of intense competition, or damage to local agriculture;
+  - coffee harvest, export or price news for Brazil.
+  Still REJECT for these markets: routine product launches, PR, lifestyle,
+  health / diet tips, opinion columns, and non-food retail (fashion,
+  electronics, malls, real estate).
+"""
+
 def main():
     key = os.environ["ANTHROPIC_API_KEY"]
     sources = [s for s in json.loads((Path(__file__).parent / "sources.json").read_text(encoding="utf-8"))
                if s["name"].startswith(NEW_PREFIXES)]
     print(f"Backtest {START} → {END} on {len(sources)} new sources\n")
     picked, total_cands = [], 0
+    picked_soft, soft_total = [], [0]
     a = START
     while a < END:
         b = min(a + timedelta(days=int(os.environ.get("BT_DAYS", "2"))), END)   # ~production window
@@ -83,9 +103,26 @@ def main():
         if os.environ.get("BT_DEBUG"):
             raw = debug_call(cands, picked, key)
             print("  [diag] raw:", raw)
+        src_by_url_pre = {c["url"]: c["source"] for c in cands}
         cands = brief.number_candidates(cands)
+        base_rules = brief.RULES
         res = brief.judge(cands, picked, key) if cands else {"selected": []}
         sel = brief.resolve_ids(res.get("selected", []), cands)
+        brief.RULES = base_rules + SOFT
+        res2 = brief.judge(cands, picked_soft, key) if cands else {"selected": []}
+        brief.RULES = base_rules
+        sel2 = brief.resolve_ids(res2.get("selected", []), cands)
+        base_urls = {i["url"] for i in sel}
+        extra = [i for i in sel2 if i["url"] not in base_urls]
+        lost = [i for i in sel if i["url"] not in {j["url"] for j in sel2}]
+        soft_total[0] += len(sel2)
+        picked_soft += [{"story_key": i.get("story_key", ""), "title": i.get("title", "")} for i in sel2]
+        print(f"  SOFT: {len(sel2)} selected (+{len(extra)} new, -{len(lost)} dropped vs base)")
+        for it in extra:
+            print(f"  + SOFT-ONLY [{it.get('category','')}] {it.get('title','')}\n"
+                  f"      {it.get('summary','')}\n      ({src_by_url_pre.get(it['url'], '?')})")
+        for it in lost:
+            print(f"  - BASE-ONLY {it.get('title','')}")
         src_by_url = {c["url"]: c["source"] for c in cands}
         print(f"\n=== {a} → {b}: {len(cands)} candidates, {len(sel)} selected ===")
         for it in sel:
@@ -94,7 +131,7 @@ def main():
         picked += [{"story_key": i.get("story_key", ""), "title": i.get("title", "")} for i in sel]
         print()
         a = b
-    print(f"TOTAL: {total_cands} candidates → {len(picked)} selected")
+    print(f"TOTAL: {total_cands} candidates → base {len(picked)} selected, soft {soft_total[0]} selected")
 
 if __name__ == "__main__":
     main()
