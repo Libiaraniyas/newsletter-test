@@ -86,5 +86,15 @@
     "name": "Magazinul Progresiv (Romania FMCG)",
     "url": "https://news.google.com/rss/search?q=site%3Amagazinulprogresiv.ro%20OR%20site%3Arevistaprogresiv.ro&hl=ro&gl=RO&ceid=RO:ro",
     "max": 8
+  },
+  {
+    "name": "Priority companies: Bel, Hain Celestial, Culligan, Xiaomi/Haier water & coffee appliances (Google News)",
+    "url": "https://news.google.com/rss/search?q=%22Bel%20Group%22%20OR%20%22Hain%20Celestial%22%20OR%20Culligan%20OR%20%22Xiaomi%20water%20purifier%22%20OR%20%22Xiaomi%20coffee%22%20OR%20%22Haier%20water%20purifier%22%20OR%20%22Haier%20water%20dispenser%22&hl=en-US&gl=US&ceid=US:en",
+    "max": 6
+  },
+  {
+    "name": "SharkNinja — coffee, drinks, kitchen, deals (Google News)",
+    "url": "https://news.google.com/rss/search?q=SharkNinja%20%28coffee%20OR%20espresso%20OR%20beverage%20OR%20drinks%20OR%20kitchen%20OR%20acquisition%20OR%20acquire%29&hl=en-US&gl=US&ceid=US:en",
+    "max": 4
   }
 ]
