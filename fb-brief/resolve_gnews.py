@@ -18,7 +18,7 @@ for a in sel.get("added", []):
     if "news.google.com" in old:
         try:
             r = gnewsdecoder(old, interval=1)
-            if not (r.get("status") and r.get("decoded_url")):
+            if not ((r.get("status") or r.get("success")) and r.get("decoded_url")):
                 print("   decoder:", str(r)[:200])
                 # fallback: a JS-rendering reader follows the redirect; take its URL Source
                 t = requests.get("https://r.jina.ai/" + old, timeout=60,
@@ -27,7 +27,7 @@ for a in sel.get("added", []):
                 print("   jina:", (m.group(1) if m else t[:150]).replace("\n", " ")[:150])
                 if m and "google.com" not in m.group(1):
                     r = {"status": True, "decoded_url": m.group(1)}
-            if r.get("status") and r.get("decoded_url"):
+            if (r.get("status") or r.get("success")) and r.get("decoded_url"):
                 a["url"] = r["decoded_url"]
                 sel["starred"] = [a["url"] if u == old else u for u in sel.get("starred", [])]
                 for k in list(sel.get("category_overrides", {})):
