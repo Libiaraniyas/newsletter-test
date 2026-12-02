@@ -2,521 +2,239 @@
   "month": "2026-11",
   "added": [
     {
-      "url": "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/",
-      "title": "Sin Tax Will Have Rates of Up to 66.7% for Cigarettes and Beverages; See Products",
-      "summary": "Brazil's new 'sin tax' will impose rates of up to 66.7% on cigarettes and certain beverages, according to newly released details. The tax targets products including alcoholic and sugary drinks.",
-      "category": "macro",
-      "story_key": "brazil-sin-tax-2027-rules",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/08/womans-hand-with-cigarette-street.jpg?ims=750x/filters:quality(85",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/germany-approves-sugar-tax-on-drinks-from-2028",
-      "title": "Germany Approves Sugar Tax on Drinks From 2028",
-      "summary": "Germany has approved a sugar tax on soft drinks that will take effect from 2028, affecting beverage manufacturers.",
-      "category": "macro",
-      "story_key": "germany-sugar-tax-2028",
-      "image": "https://static.wixstatic.com/media/nsplsh_7a5a630ecd084b4b9f55870572ca8673~mv2.jpg/v1/fill/w_6016,h_4000,al_c,q_90/nsplsh_7a5a630ecd084b4b9f55870572ca8673~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
       "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
-      "title": "Brazil Coffee Exports Hit Record in October 2026, with 5.3 Million Bags and $1.78 Billion Revenue",
-      "summary": "Brazil's coffee exports reached a record 5.3 million bags in October 2026, generating revenue of $1.78 billion.",
+      "title": "Brazil's Coffee Exports Hit Record In October 2026 With 5.3 Million Bags And $1.78 Billion Revenue",
+      "summary": "Brazil's coffee sector achieved unprecedented export volumes and revenues in October 2026, strengthening its dominant global market position and signaling robust commodity pricing dynamics. This record performance underscores the strategic importance of Brazil's agricultural exports to its economy and global supply chain stability.",
       "category": "macro",
       "story_key": "brazil-coffee-exports-record-oct2026",
       "image": "https://www.portaldoagronegocio.com.br/storage/images/notices/6af5cf24e251d.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/",
-      "title": "Citi Forecasts Sharp Coffee Price Drop as Brazil and Vietnam Supply Increases",
-      "summary": "Citi predicts a significant decline in coffee prices due to increased supply from Brazil and Vietnam. The forecast points to easing pressure on coffee commodity costs.",
-      "category": "macro",
-      "story_key": "citi-coffee-price-drop-brazil-vietnam",
-      "image": "https://www.bloomberglinea.com/resizer/v2/T4U3HCBRZJGJ5N6FRFCYIERORQ.jpg?auth=1f1c3d668984391960409d9aa8f70a38b95999de0136f4fb2f2d52b07eb9e988&width=1200&height=630&quality=80&smart=true",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.zf.ro/companii/retail-agrobusiness/de-la-un-proiect-pe-trei-luni-la-patru-ani-plafonarea-adaosului-comercial-la-alimentele-de-baza-prelungita-pana-la-30-iunie-2027-23290421",
-      "title": "From a Three-Month Project to Four Years: Price Cap on Basic Food Items Extended Again in Romania",
-      "summary": "Romania's government proposes extending the cap on retail margins for basic food products until mid-2027, a measure originally meant to be temporary.",
-      "category": "macro",
-      "story_key": "romania-food-margin-cap-extension",
-      "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23290421/1/ali.jpg",
+      "month": "2026-11",
       "added_at": "2026-12-02T14:40:38.133398+00:00"
     },
     {
       "url": "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
-      "title": "Polish Dairy Industry Under Pressure: Milk Oversupply, Low Prices and High Production Costs",
-      "summary": "Poland's dairy sector is facing an oversupply of milk combined with low prices and rising production costs, squeezing producer margins. Industry representatives warn of worsening conditions for dairy farmers.",
+      "title": "Poland's Dairy Industry Under Pressure From Milk Oversupply, Low Prices And High Production Costs",
+      "summary": "Poland's dairy sector faces severe margin compression driven by structural oversupply and elevated input costs, creating strategic challenges for producer profitability and market consolidation. The crisis threatens sector viability and may reshape competitive dynamics across Central European dairy markets.",
       "category": "macro",
       "story_key": "poland-dairy-oversupply-pressure",
       "image": "https://pliki.portalspozywczy.pl/i/20/62/09/206209_r2_940.jpg",
+      "month": "2026-11",
       "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/zabka-juz-prawie-w-rekach-circle-k-uokik-dal-zgode-na-przejecie-sieci-13-tys-sklepow-2539420",
-      "title": "Circle K to Acquire Żabka! Polish Antitrust Authority Approves Purchase of 13,000-Store Chain",
-      "summary": "Poland's antitrust authority (UOKiK) approved Circle K's acquisition of Żabka, a convenience store chain with roughly 13,000 locations. The approval clears the way for the deal to close.",
-      "category": "mna",
-      "story_key": "circlek-zabka-acquisition",
-      "image": "https://static.wiadomoscihandlowe.pl/images/2026/11/16/10819486.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/carlsberg-agrees-80m-sale-of-britvic-brazil-to-grupo-jav",
-      "title": "Carlsberg agrees €80m sale of Britvic Brazil to Grupo JAV",
-      "summary": "Carlsberg has agreed to sell Britvic Brazil to Grupo JAV for €80 million. The deal marks Carlsberg's exit from the Brazilian soft drinks business.",
-      "category": "mna",
-      "story_key": "carlsberg-britvic-brazil-sale",
-      "image": "https://static.wixstatic.com/media/8f1abd_745faef0fd8b4736a7b34480939397dd~mv2.jpg/v1/fill/w_1220,h_760,al_c,q_85/8f1abd_745faef0fd8b4736a7b34480939397dd~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.economica.net/anuntul-frieslandcampina-proprietarul-napolact-dupa-ce-a-esuat-tranzactia-cu-bonapart-cel-mai-important-producator-agricol-si-de-alimente-din-ungaria_999024.html",
-      "title": "Deal Fails: Napolact Stays with FrieslandCampina After Over a Year of Negotiations",
-      "summary": "A planned transaction for the Napolact dairy brand fell through after more than a year of negotiations, with the business remaining under FrieslandCampina ownership.",
-      "category": "mna",
-      "story_key": "napolact-frieslandcampina-deal-fails",
-      "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23285687/1/napolact-magazin.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.wiadomoscihandlowe.pl/najwieksze-hurtownie-fmcg/specjal/specjal-kupil-juz-50-firm-krzysztof-tokarz-negocjuje-3-kolejne-duze-przejecia-2539388",
-      "title": "Specjał Has Already Bought 50 Companies, Krzysztof Tokarz Negotiating 3 More Major Acquisitions",
-      "summary": "Polish food group Specjał has acquired 50 companies to date and is currently negotiating three more large acquisitions as part of its consolidation strategy.",
-      "category": "mna",
-      "story_key": "poland-specjal-rollup",
-      "image": "https://static.wiadomoscihandlowe.pl/images/2026/11/13/815822.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree",
-      "title": "General Mills weighs potential separation of Häagen-Dazs business outside North America",
-      "summary": "The Wall Street Journal reports General Mills is exploring a possible separation or sale of its Häagen-Dazs ice cream business outside North America. The move would be part of a broader portfolio review by the company.",
-      "category": "mna",
-      "story_key": "general-mills-haagen-dazs-separation",
-      "image": "https://static.wixstatic.com/media/8f1abd_0d87653f5aec41f0b22080aa5d2b87dc~mv2.jpg/v1/fill/w_817,h_509,al_c,q_85/8f1abd_0d87653f5aec41f0b22080aa5d2b87dc~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/princes-group-agrees-deal-to-acquire-four-french-food-brands-from-mondel%C4%93z",
-      "title": "Princes Group Agrees Deal To Acquire Four French Food Brands From Mondelez",
-      "summary": "Princes Group has agreed to acquire four French food brands divested by Mondelez.",
-      "category": "mna",
-      "story_key": "princes-mondelez-french-brands",
-      "image": "https://static.wixstatic.com/media/ddab84_0c5c68be61284b61879259b13a4e297d~mv2.jpg/v1/fill/w_1200,h_675,al_c,q_85/ddab84_0c5c68be61284b61879259b13a4e297d~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.gcrmag.com/julius-meinl-completes-largest-acquisition-in-company-history/",
-      "title": "Julius Meinl Completes Largest Acquisition in Company History",
-      "summary": "Coffee roaster Julius Meinl has completed the largest acquisition in its history, expanding its coffee business.",
-      "category": "mna",
-      "story_key": "julius-meinl-largest-acquisition",
-      "image": "https://www.gcrmag.com/wp-content/uploads/2026/11/AdobeStock_543847617_Editorial_Use_Only.jpeg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/danone-completes-acquisition-of-australia-s-made-group",
-      "title": "Danone Completes Acquisition of Australia's Made Group",
-      "summary": "Danone has finalized its acquisition of Australian company Made Group.",
-      "category": "mna",
-      "story_key": "danone-made-group-acquisition",
-      "image": "https://static.wixstatic.com/media/8a42ce_98744b10eeec4ba8aa8fa7a0faa9581b~mv2.jpg/v1/fill/w_507,h_285,al_c,q_80/8a42ce_98744b10eeec4ba8aa8fa7a0faa9581b~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://mercadoeconsumo.com.br/09/11/2026/noticias-varejo/fim-das-bets-e-bolsa-familia-varejo-alimentar-tem-melhor-resultado-do-ano-em-outubro/",
-      "title": "End of Betting Apps and Bolsa Família Boost: Food Retail Has Best Result of the Year in October",
-      "summary": "Brazilian food retail posted its best monthly result of the year in October, aided by the end of certain betting app promotions and the Bolsa Família social program disbursement. The data signals a notable uptick in consumer food spending.",
-      "category": "market",
-      "story_key": "brazil-food-retail-october-surge",
-      "image": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/11/homem-supermercado-envato.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
-      "title": "Private Labels Advance in Basic Categories, Growing 36% in Supermarkets",
-      "summary": "Private label brands grew 36% in basic categories in Brazilian supermarkets, continuing to gain share against established brands. The growth reflects consumers' increasing preference for store brands amid economic pressure.",
-      "category": "market",
-      "story_key": "brazil-private-label-growth-36pct",
-      "image": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/11/marca-propria5-envato.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.wiadomoscihandlowe.pl/najwieksze-sieci-handlowe/dino-walczy-o-klientow-deflacja-uderza-w-wyniki-siec-stawia-na-wolumeny-2539279",
-      "title": "Dino Fights for Customers: Deflation Hits Results, Chain Focuses on Volumes",
-      "summary": "Polish retail chain Dino is battling price deflation that is hurting its financial results, prompting a strategic shift toward driving sales volumes. The deflationary pressure reflects broader competitive dynamics in Polish grocery retail.",
-      "category": "market",
-      "story_key": "dino-poland-deflation-volumes",
-      "image": "https://static.wiadomoscihandlowe.pl/images/2026/11/09/10817185.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.portalspozywczy.pl/handel/wiadomosci/eurocash-traci-1-56-mld-zl-przychodow-tnie-kolejna-siec-sklepow,295542.html",
-      "title": "Eurocash Loses 1.56 Billion Zloty in Revenue, Cuts Another Store Chain",
-      "summary": "Polish wholesale and retail group Eurocash reported a revenue decline of 1.56 billion zloty and is closing another store network as part of restructuring.",
-      "category": "market",
-      "story_key": "eurocash-revenue-decline-store-cuts",
-      "image": "https://pliki.portalspozywczy.pl/i/20/59/24/205924_r2_940.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://ca.finance.yahoo.com/news/nespresso-quietly-cuts-coffee-pods-130000646.html",
-      "title": "Nespresso Quietly Cuts Coffee in Pods by Up to 14% While Keeping Prices the Same",
-      "summary": "Nespresso has reduced the coffee content in its pods by as much as 14% without lowering prices, prompting customer complaints described as a shrinkflation move.",
-      "category": "market",
-      "story_key": "nespresso-pod-shrinkflation",
-      "image": "https://s.yimg.com/lo/mysterio/api/d9f8753790a1ba185cde4c0b2df0d7babd52c337ff13ff6f0d74b2e1064742ce/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoney_ca_594%2Fbe87ccd51b62e830ac5acbf63352c3e9.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
-      "title": "Hain Celestial Flags 'Going Concern' Risk Unless Debt Agreement Secured",
-      "summary": "Hain Celestial has warned of a 'going concern' risk to its business unless it secures a new debt agreement with lenders. The company is under significant financial pressure.",
-      "category": "market",
-      "story_key": "hain-celestial-going-concern",
-      "image": "https://www.just-food.com/wp-content/uploads/sites/28/2021/04/JF.png",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023",
-      "title": "99% vs 7% After Pasteurization: The Probiotic Opening New Possibilities for Beverages and Food",
-      "summary": "A newly developed probiotic retains 99% viability after pasteurization compared to just 7% for conventional probiotics, opening new potential applications in functional beverages and food products.",
-      "category": "tech",
-      "story_key": "probiotic-pasteurization-survival",
-      "image": "https://storage0.dms.mpinteractiv.ro/media/401/781/10387/23268023/2/prosilience-poza-principala.png",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/amyris-to-acquire-sweet-protein-producer-oobli",
-      "title": "Amyris To Acquire Sweet Protein Producer Oobli",
-      "summary": "Amyris announced plans to acquire Oobli, a company that produces sweet proteins as sugar alternatives. The deal expands Amyris's portfolio in alternative sweetener technology.",
-      "category": "tech",
-      "story_key": "amyris-oobli-acquisition",
-      "image": "https://static.wixstatic.com/media/8a42ce_9eed3369ec37452e9f9ba8908eefde3f~mv2.jpg/v1/fill/w_1140,h_760,al_c,q_85/8a42ce_9eed3369ec37452e9f9ba8908eefde3f~mv2.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/lala-launches-shelf-stable-ultra-filtered-milk-with-50-more-protein",
-      "title": "Lala Launches Shelf-Stable Ultra-Filtered Milk With 50% More Protein",
-      "summary": "Mexican dairy company Lala launched a shelf-stable ultra-filtered milk product containing 50% more protein than regular milk. The product targets the growing demand for high-protein dairy options.",
-      "category": "tech",
-      "story_key": "lala-ultrafiltered-protein-milk",
-      "image": "https://static.wixstatic.com/media/ddab84_6d64673e3d7346d6ad7e31e05ae3e56c~mv2.png/v1/fill/w_1536,h_1024,al_c/ddab84_6d64673e3d7346d6ad7e31e05ae3e56c~mv2.png",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://revistaprogresiv.ro/stiri/retail/sezamo-vanzarile-de-produse-fara-zahar-si-cu-continut-redus-de-zahar-crestere-de-30-in-acest-an/",
-      "title": "Sezamo: Sales of sugar-free and reduced-sugar products up 30% this year",
-      "summary": "Romanian retailer/platform Sezamo reports that sales of sugar-free and reduced-sugar products have grown 30% this year.",
-      "category": "tech",
-      "story_key": "romania-sugar-free-growth",
-      "image": "https://static.revistaprogresiv.ro/uploads/2026/11/AI-image_Sezamo-High-Protein-Feast-002.webp",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.ynet.co.il/economy/article/sqm15han4",
-      "title": "מדד אוקטובר הפתיע והאינפלציה השנתית צנחה ל-1.1%; ירידה גם במחירי הדירות",
-      "summary": "מדד המחירים לצרכן של חודש אוקטובר ירד ב-0.1%, בניגוד לתחזיות שצפו עלייה. קצב האינפלציה השנתי נקבע על 1.1%, הנמוך ביותר מאז אפריל 2021.",
-      "category": "macro",
-      "story_key": "israel-october-cpi-inflation-drop-1-1pct",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/08/15/rJus3ydR5/rJus3ydR5_0_0_850_479_0_large.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://www.ynet.co.il/economy/article/sjf00vcycfl",
-      "title": "תחרות לקוקה קולה: קולה מירדן נמכרת ב-2.5-1.5 שקל לפחית",
-      "summary": "יבואן שבעבר ייבא קוקה קולה מאוקראינה ומגיאורגיה החל למכור ברשתות השיווק פחיות של מותג חדש בשם ColamaX, מתוצרת ירדן, בטעמי קולה, תפוזים וליים מוגז, במחירים נמוכים משמעותית ממותגי המקור.",
-      "category": "market",
-      "story_key": "colamax-jordan-cola-israel-low-price-entry",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/17/BklGIAFAzg/BklGIAFAzg_0_128_1600_901_0_large.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://en.globes.co.il/en/article-1001565538",
-      "title": "Assaf Rappaport Set to Buy McDonald's Israel Franchise",
-      "summary": "An investor group led by Wiz cofounder Assaf Rappaport will sign a deal this week to acquire the franchise to operate McDonald's in Israel for 20 years.",
-      "category": "mna",
-      "story_key": "rappaport-mcdonalds-israel-franchise",
-      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1778745175/direct/%D7%AA%D7%9E%D7%95%D7%A0%D7%94-%D7%90%D7%A1%D7%A3-%D7%A8%D7%A4%D7%A4%D7%95%D7%A8%D7%98---%D7%A6%D7%99%D7%9C%D7%95%D7%9D-%D7%A2%D7%95%D7%9E%D7%A8-%D7%94%D7%9B%D7%94%D7%9F_so5enx.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://www.ynet.co.il/economy/article/s1va0gjagl",
-      "title": "תחרות ל-Mutti ופגיעה בחקלאות מקומית: תנובה שוקלת לייבא שימורי עגבניות",
-      "summary": "תנובה בוחנת ייבוא שימורי עגבניות מאירופה וסין במחירים נמוכים, מה שעלול לפגוע בייצור המקומי שכבר נשחק משמעותית בשנים האחרונות. תעשיינים מזהירים כי יותר מחצי מהגידול התעשייתי בישראל נמחק בשלוש השנים האחרונות.",
-      "category": "market",
-      "story_key": "tnuva-tomato-cans-import-consideration",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/18/H10o7QoCfg/H10o7QoCfg_0_375_2000_1126_0_large.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://www.ynet.co.il/economy/article/b1ua99eafg",
-      "title": "מנה חמה בריאה יותר? המהלך של אסם: מוסיפה סיבים וחלבון לעשרות מוצרים",
-      "summary": "אסם-נסטלה תשיק סדרה של מוצרים תחת המיתוג PRO FIBER, שיימכרו לצד המוצרים הרגילים - בין היתר פתיבר, פסטה, במבה, סלטי צבר וטבעול, עם תוספת חלבון וסיבים. חלק מהאריזות יהיו קטנות יותר והמחיר כבר גבוה יותר.",
-      "category": "tech",
-      "story_key": "osem-nestle-pro-fiber-protein-launch",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/10/rkoZuqgRGg/rkoZuqgRGg_0_0_3000_1929_0_large.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://en.globes.co.il/en/article-1001563431",
-      "title": "Ofra Strauss joins TopGum's board of directors",
-      "summary": "Global nutritional additives company TopGum has appointed Strauss Group chairperson Ofra Strauss to its board of directors.",
-      "category": "mna",
-      "story_key": "ofra-strauss-topgum-board-join",
-      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1751207492/one%20time%20use%20only/%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1%20%D7%90%D7%99%D7%9C%20%D7%99%D7%A6%D7%94%D7%A8/EIZ_5053_pvhx5e.jpg",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
-    },
-    {
-      "url": "https://www.zf.ro/companii/retail-agrobusiness/tranzactie-picata-napolact-ramane-frieslandcampina-dupa-bine-an-dosarul-trecut-concurenta-ceisd-csat-ungurii-bonafarm-renunta-tranzactie-75-milioane-euro-s-opus-statul-roman-23285687",
-      "title": "Deal Fails: Napolact Stays with FrieslandCampina After Over a Year of Negotiations",
-      "summary": "A planned transaction for the Napolact dairy brand fell through after more than a year of negotiations, with the business remaining under FrieslandCampina ownership.",
-      "category": "mna",
-      "story_key": "napolact-frieslandcampina-deal-fails",
-      "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23285687/1/napolact-magazin.jpg",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
-    },
-    {
-      "url": "https://www.fooddive.com/news/nestle-grows-artificial-intelligence-robotics-innovation/875604/",
-      "title": "Nestlé turns to AI and robotics to stoke growth",
-      "summary": "Nestlé said a new deep tech center will help it develop and test ideas faster, maintain consistent quality and improve manufacturing efficiency.",
-      "category": "tech",
-      "story_key": "nestle-deep-tech-center-ai-robotics",
-      "image": "https://imgproxy.divecdn.com/jug0x8w3V5OfTyTq9R71BpyVfhPnFgS_UdBvmwJGRCo/g:nowe:0:0/c:850:480/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjQtMDMtMTNfMTI1MjQwLmpwZw==.webp",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
-      "title": "New Culture lands California approval for precision fermentation-derived mozzarella",
-      "summary": "New Culture received approval from California regulators for its precision fermentation-derived animal-free mozzarella, described as a world-first for the state. The approval paves the way for commercial production of the dairy-identical cheese alternative.",
-      "category": "tech",
-      "story_key": "new-culture-precision-fermentation-mozzarella-approval",
-      "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally/",
-      "title": "GLP-1s could reshape the global food system",
-      "summary": "GLP-1 use could cut global deaths, reduce food demand and return millions of hectares of agricultural land to nature by 2050.",
-      "category": "tech",
-      "story_key": "glp1-reshape-global-food-system",
-      "image": "https://www.foodnavigator.com/resizer/v2/66SAB6KYQ5EW3J5NZJRMODSWMM.jpg?auth=e494840589499269c8ea92a7797c47e146cd6dd929da6448a8db500980d63a43&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/02/the-race-to-replace-artificial-colours-is-on/",
-      "title": "The race to replace artificial colours intensifies",
-      "summary": "Major manufacturers including Nestlé and Mars are reformulating products with natural colours, though matching the performance of synthetic dyes remains a challenge.",
-      "category": "tech",
-      "story_key": "natural-colours-reformulation-race",
-      "image": "https://www.foodnavigator.com/resizer/v2/WJSO2WNPBNECTGWIS6MIPCHU4U.jpg?auth=e801750d711383ac27448a5719b62d3604f7e5c14e29f251761ed1e7b0c38095&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodbev.com/news/planet-a-foods-tackles-cocoa-supply-instability-and-fibre-demand-with-new-cocoa-booster-solution",
-      "title": "Planet A Foods tackles cocoa supply instability and fibre demand with new Cocoa Booster solution",
-      "summary": "Planet A Foods has launched a new Cocoa Booster solution designed to address cocoa supply instability while meeting rising fibre demand among consumers.",
-      "category": "tech",
-      "story_key": "planet-a-foods-cocoa-booster",
-      "image": "https://static.wixstatic.com/media/75b9b9_8cc695ec02474310a305c4c7d5797394~mv2.jpg/v1/fill/w_2400,h_1600,al_c,q_90/75b9b9_8cc695ec02474310a305c4c7d5797394~mv2.jpg",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.beveragedaily.com/Article/2026/11/24/beyond-the-gym-creatines-move-into-everyday-drinks/",
-      "title": "Beyond the gym: Why creatine is finding its way into everyday beverages",
-      "summary": "Creatine is moving beyond the gym and into functional coffee and soft drinks, presenting new formulation opportunities and challenges for beverage brands.",
-      "category": "tech",
-      "story_key": "creatine-functional-beverages-trend",
-      "image": "https://www.beveragedaily.com/resizer/v2/FR356VPORJCBPDZMLGKGIBK2FY.jpg?auth=742b41b0d5be8304c6a12a1992872002d1d203579522a68e671d03c2cfea1984&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
-      "title": "Coca-Cola HBC completes $2.6bn acquisition of Coca-Cola Beverages Africa",
-      "summary": "Coca-Cola HBC has completed its $2.6bn acquisition of Coca-Cola Beverages Africa, becoming the world's second-largest Coca-Cola bottler by volume.",
-      "category": "mna",
-      "story_key": "coca-cola-hbc-africa-acquisition-complete",
-      "image": "https://www.foodnavigator.com/resizer/v2/GJVWMBTMOZDBFJAZRL7GJITMII.jpg?auth=ba50747a3953e5a88fe1e4111eb140b324848c4f73f810e11d51ba09929badfa&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.brusselstimes.com/eu-affairs/2424960/eu-clears-coffee-giant-lavazzas-vending-machine-acquisition",
-      "title": "EU clears coffee giant Lavazza's vending machine acquisition",
-      "summary": "The European Union has cleared Lavazza's acquisition of a vending machine business, allowing the coffee giant to expand its footprint in the vending channel.",
-      "category": "mna",
-      "story_key": "lavazza-vending-machine-acquisition-eu",
-      "image": "https://www.brusselstimes.com/assets/img/cover-xs.jpg?v=winter_2026_2027",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.dairyreporter.com/Article/2026/11/02/perrigo-exits-infant-formula-sector-with-sale-to-meridianmade-worth-up-to-175m/",
-      "title": "Perrigo exits infant formula sector with sale to MeridianMade worth up to $175m",
-      "summary": "Perrigo is selling its infant formula business to MeridianMade for up to $175 million, exiting the category entirely.",
-      "category": "mna",
-      "story_key": "perrigo-infant-formula-sale-meridianmade",
-      "image": "https://www.dairyreporter.com/resizer/v2/R7C43E4QJBFOBD4XWXKW5SA4QU.jpg?auth=7673c0931639a52209382c631b45179092840c6a3311a9d952f0dad7c791b923&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.dairyreporter.com/Article/2026/11/23/arla-foods-explores-sale-of-dmk-ice-cream-business-following-merger-completion/",
-      "title": "Arla Foods explores sale of DMK ice cream business following merger completion",
-      "summary": "Arla Foods is reportedly exploring strategic options, including a possible sale, for the ice cream business acquired through its recent merger with DMK.",
-      "category": "mna",
-      "story_key": "arla-dmk-icecream-sale-exploration",
-      "image": "https://www.dairyreporter.com/resizer/v2/4BMPMKC2SZHYLDGTAQ6NUXCCKI.jpg?auth=eeba1dc4705e57282317c62d1bed5c1a2123a8e3f764aff832312701338b26c5&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.fooddive.com/news/utz-ceo-merger-snacking/874104/",
-      "title": "Utz names new CEO ahead of $2.9B go-private deal",
-      "summary": "John Lindeman will become CEO of Utz, replacing Howard Friedman, who plans to step down after the pretzel and potato chip maker is acquired in a $2.9B go-private deal.",
-      "category": "mna",
-      "story_key": "utz-go-private-ceo-change",
-      "image": "https://imgproxy.divecdn.com/nodJK2MZHAhR2SDKkingG-oC7oqaymNLnAi8hGHSVA4/g:nowe:0:28/c:2855:1613/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjc3MC5qcGVn.webp",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/09/mondelez-growth-strategy-revealed-as-market-share-gains-accelerate/",
-      "title": "Mondelēz shifts strategy to drive growth",
-      "summary": "Mondelēz is driving growth through market share gains, emerging market expansion, affordability-focused innovation and strategic distribution in confectionery.",
-      "category": "market",
-      "story_key": "mondelez-growth-strategy-market-share",
-      "image": "https://www.foodnavigator.com/resizer/v2/ADROHOX2AZGHXB3CM5RKG3ONBM.jpg?auth=d070f0cd1ad547f965281bd6b75c6ab70ce80c81a2f869458e8ae35226c45e5b&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
-      "title": "PepsiCo to cut 1,000 jobs as North America woes continue",
-      "summary": "PepsiCo is cutting around 1,000 jobs in North America as part of a restructuring effort amid ongoing struggles in the region.",
-      "category": "market",
-      "story_key": "pepsico-na-layoffs-1000-restructuring",
-      "image": "https://www.foodmanufacture.co.uk/resizer/v2/DDVNQWCP5NA6NCTORTXJWOV2QM.jpg?auth=e9739e023da72cc0ee552da632ded698f862d82ff8231d062f33f74a6a9d89d8&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
-      "title": "Keurig Dr Pepper flags slower fourth-quarter coffee profits as shoppers trade down",
-      "summary": "Keurig Dr Pepper warned of slower fourth-quarter coffee profits as consumers trade down to cheaper options, even as its JDE Peet's coffee business boosted overall Q3 profitability.",
-      "category": "market",
-      "story_key": "keurig-dr-pepper-q4-coffee-trade-down",
-      "image": "",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/16/private-label-sales-2026-store-brands-gain-unit-share/",
-      "title": "Private-label unit sales edge up as national brands decline",
-      "summary": "Store-brand unit sales rose 0.1% through Nov. 1, while national brands fell 0.9%. PLMA reports private label captured 23.7% of units sold.",
-      "category": "market",
-      "story_key": "private-label-unit-share-gain-2026",
-      "image": "https://www.foodnavigator.com/resizer/v2/5WESPRY5CZBQJNRWOEROTRSGIY.jpg?auth=7071cdd755d350aada6d63350699927a02d8ba03c0bef36eed30fadeb1a0782e&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/02/coca-cola-pepsi-lose-brand-value-as-nongfu-spring-surges/",
-      "title": "Coca-Cola, Pepsi lose brand value as Nongfu Spring surges",
-      "summary": "Coca-Cola and Pepsi retain the top beverage brand value spots globally, but China's Nongfu Spring is rapidly gaining brand value and closing the gap.",
-      "category": "market",
-      "story_key": "nongfu-spring-brand-value-surge",
-      "image": "https://www.foodnavigator.com/resizer/v2/7RKMLZBFAJBR7KHR44LKGRCOLQ.jpg?auth=562d75710719ad1a9f7c11a4f9269e08f299394d0b556127bdce063698b3b7ff&width=1200&height=630&smart=true",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
     {
       "url": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
-      "title": "Grocery prices jump in October as food affordability remains political flashpoint",
-      "summary": "US grocery prices rose in October, keeping food affordability a politically sensitive issue as inflation pressures continue to weigh on consumers.",
+      "title": "Grocery Prices Jump In October As Food Affordability Remains Political Flashpoint",
+      "summary": "Sustained price inflation in grocery channels continues to amplify consumer purchasing power erosion and food affordability discourse, creating political and retail pressure on pricing strategies. This macro dynamic compounds competitive intensity and forces retailers and brands to balance margin protection with volume retention.",
       "category": "macro",
       "story_key": "us-cpi-october-rate-hike-expectations",
       "image": "https://www.foodnavigator.com/resizer/v2/A3GYHCHRUBH7PMVVKQ5YNFRUP4.png?auth=2f3397e947fb28f762dd0650614f03bbb2baf9da7d8586d5925f4f58b9287183&width=1200&height=630&smart=true",
+      "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
     {
       "url": "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
-      "title": "Rice crisis: Kellogg's changes recipes of iconic cereals",
-      "summary": "Kellogg's has reformulated Rice Krispies and Coco Pops in the UK as climate-related pressures affect rice quality and supply, illustrating how extreme weather is forcing food brands to adapt recipes and sourcing strategies.",
+      "title": "Rice Crisis: Kellogg's Changes Recipes Of Iconic Cereals",
+      "summary": "Kellogg's reformulation response to rice supply constraints reflects commodity input volatility's impact on established product formulas and highlights supply chain vulnerability in grain-dependent categories. This strategic adaptation underscores the tension between cost management and brand equity preservation during commodity disruptions.",
       "category": "macro",
       "story_key": "kelloggs-rice-crisis-reformulation",
       "image": "https://www.foodnavigator.com/resizer/v2/P27C7FCFZJCNFOLNOFJCOZMGLA.jpg?auth=b2837ade85d5dfd5977cf0217c36aab9ed4c5ec3db3dfb6f6b380ad8f94876bf&width=1200&height=630&smart=true",
+      "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
     {
-      "url": "https://www.thegrocer.co.uk/news/coffee-prices-unlikely-to-return-to-pre-spike-levels-warns-lavazza-uk-boss/726315.article",
-      "title": "Coffee prices unlikely to return to pre-spike levels, warns Lavazza UK boss",
-      "summary": "Lavazza's UK boss warns that coffee prices are unlikely to return to levels seen before the recent price spike, as the market adjusts to structurally higher costs.",
-      "category": "macro",
-      "story_key": "coffee-prices-structural-high-lavazza",
-      "image": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/1024x536/4/0/6/412406_lavazzastore1_560200.jpg",
+      "url": "https://en.globes.co.il/en/article-1001563431",
+      "title": "Ofra Strauss Joins TopGum's Board Of Directors",
+      "summary": "The appointment of prominent business leader Ofra Strauss to TopGum's board signals potential strategic repositioning and access to capital or operational expertise within the confectionery sector. This move may indicate expansion or restructuring initiatives within the gum market.",
+      "category": "mna",
+      "story_key": "ofra-strauss-topgum-board-join",
+      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1751207492/one%20time%20use%20only/%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1%20%D7%90%D7%99%D7%9C%20%D7%99%D7%A6%D7%94%D7%A8/EIZ_5053_pvhx5e.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001565538",
+      "title": "Assaf Rappaport Set To Buy McDonald's Israel Franchise",
+      "summary": "The anticipated acquisition represents a significant franchisee transition in Israel's quick-service restaurant market and may signal operational or strategic shifts in McDonald's regional presence. This deal underscores the value of established QSR franchise networks in key Middle Eastern markets.",
+      "category": "mna",
+      "story_key": "rappaport-mcdonalds-israel-franchise",
+      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1778745175/direct/%D7%AA%D7%9E%D7%95%D7%A0%D7%94-%D7%90%D7%A1%D7%A3-%D7%A8%D7%A4%D7%A4%D7%95%D7%A8%D7%98---%D7%A6%D7%99%D7%9C%D7%95%D7%9D-%D7%A2%D7%95%D7%9E%D7%A8-%D7%94%D7%9B%D7%94%D7%9F_so5enx.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree",
+      "title": "General Mills Weighs Potential Separation Of Häagen-Dazs Business Outside North America",
+      "summary": "General Mills' evaluation of Häagen-Dazs spinoff reflects portfolio optimization strategies and recognition of distinct growth trajectories between premium ice cream and core packaged foods. This move could unlock value in international premium segments and streamline portfolio focus.",
+      "category": "mna",
+      "story_key": "general-mills-haagen-dazs-separation",
+      "image": "https://static.wixstatic.com/media/8f1abd_0d87653f5aec41f0b22080aa5d2b87dc~mv2.jpg/v1/fill/w_817,h_509,al_c,q_85/8f1abd_0d87653f5aec41f0b22080aa5d2b87dc~mv2.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T14:40:38.133398+00:00"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
+      "title": "Coca-Cola HBC Completes $2.6bn Acquisition Of Coca-Cola Beverages Africa",
+      "summary": "The major consolidation transaction strengthens Coca-Cola HBC's African market position and signals accelerated M&A activity within African beverage distribution and production infrastructure. This strategic integration addresses scale requirements in emerging African markets and centralizes Coca-Cola's regional bottling operations.",
+      "category": "mna",
+      "story_key": "coca-cola-hbc-africa-acquisition-complete",
+      "image": "https://www.foodnavigator.com/resizer/v2/GJVWMBTMOZDBFJAZRL7GJITMII.jpg?auth=ba50747a3953e5a88fe1e4111eb140b324848c4f73f810e11d51ba09929badfa&width=1200&height=630&smart=true",
+      "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/s1va0gjagl",
+      "title": "Competition From Mutti And Local Agricultural Impact: Tnuva Considers Importing Tomato Preserves",
+      "summary": "Tnuva's potential import strategy reflects intensifying competitive pressure from established European brands in Israel's tomato products market and suggests structural challenges in domestic agricultural economics. This strategic shift may signal changing sourcing paradigms and margin pressures in the local processing industry.",
+      "category": "market",
+      "story_key": "tnuva-tomato-cans-import-consideration",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/18/H10o7QoCfg/H10o7QoCfg_0_375_2000_1126_0_large.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
+      "title": "Brazil: Private Labels Advance In Basic Categories, Growing 36% In Supermarkets",
+      "summary": "Accelerating private label penetration in fundamental grocery categories reflects evolving consumer price sensitivity and retailer margin strategies in Brazil's competitive supermarket landscape. This trend signals structural market share redistribution from branded to retail-owned products.",
+      "category": "market",
+      "story_key": "brazil-private-label-growth-36pct",
+      "image": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/11/marca-propria5-envato.webp",
+      "month": "2026-11",
+      "added_at": "2026-12-02T14:40:38.133398+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/sjf00vcycfl",
+      "title": "Competition To Coca-Cola: Jordan Cola Sold At 1.5-2.5 Shekels Per Can",
+      "summary": "Entry-level cola alternatives priced significantly below Coca-Cola indicate intensifying price-based competition in Israel's soft drink market and rising consumer receptivity to alternative brands. This competitive pressure may force category reassessment around pricing elasticity and value positioning.",
+      "category": "market",
+      "story_key": "colamax-jordan-cola-israel-low-price-entry",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/17/BklGIAFAzg/BklGIAFAzg_0_128_1600_901_0_large.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/11/09/mondelez-growth-strategy-revealed-as-market-share-gains-accelerate/",
+      "title": "Mondelēz Shifts Strategy To Drive Growth",
+      "summary": "Mondelēz's strategic repositioning reflects portfolio and operational adjustments aimed at rekindling growth momentum in competitive confectionery and snacking markets. This realignment may encompass category focus, geographic prioritization, or innovation pipeline restructuring.",
+      "category": "market",
+      "story_key": "mondelez-growth-strategy-market-share",
+      "image": "https://www.foodnavigator.com/resizer/v2/ADROHOX2AZGHXB3CM5RKG3ONBM.jpg?auth=d070f0cd1ad547f965281bd6b75c6ab70ce80c81a2f869458e8ae35226c45e5b&width=1200&height=630&smart=true",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
+      "title": "PepsiCo To Cut 1,000 Jobs As North America Woes Continue",
+      "summary": "PepsiCo's workforce reduction underscores persistent profitability headwinds in North America's beverage and snacking segments amid consumer demand softness and competitive intensity. This cost-reduction initiative signals management's acknowledgment of structural market challenges and margin recovery imperatives.",
+      "category": "market",
+      "story_key": "pepsico-na-layoffs-1000-restructuring",
+      "image": "https://www.foodmanufacture.co.uk/resizer/v2/DDVNQWCP5NA6NCTORTXJWOV2QM.jpg?auth=e9739e023da72cc0ee552da632ded698f862d82ff8231d062f33f74a6a9d89d8&width=1200&height=630&smart=true",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
+      "title": "Keurig Dr Pepper Flags Slower Fourth-Quarter Coffee Profits As Shoppers Trade Down",
+      "summary": "KDP's profit guidance reduction reflects accelerating consumer downtrading behavior in coffee categories during inflationary periods, pressuring premium and mid-tier brand economics. This market dynamic signals vulnerability of non-essential premium positioning and intensifying value-segment competition.",
+      "category": "market",
+      "story_key": "keurig-dr-pepper-q4-coffee-trade-down",
+      "image": "",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
+      "title": "Hain Celestial Flags 'Going Concern' Risk Unless Debt Agreement Secured",
+      "summary": "Hain Celestial's disclosure of going concern warnings indicates acute financial distress and refinancing risks within the organic and natural foods sector. This solvency threat underscores challenged profitability in specialty food categories and potential debt restructuring or strategic asset dispositions.",
+      "category": "market",
+      "story_key": "hain-celestial-going-concern",
+      "image": "https://www.just-food.com/wp-content/uploads/sites/28/2021/04/JF.png",
+      "month": "2026-11",
+      "added_at": "2026-12-02T14:40:38.133398+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/b1ua99eafg",
+      "title": "Healthier Hot Meal? Osem's Strategy: Adding Fiber And Protein To Dozens Of Products",
+      "summary": "Osem's reformulation initiative across its portfolio reflects market-wide health-driven reformulation trends and responds to consumer demand for functional nutrition in convenience food formats. This strategy positions the brand for premiumization and differentiation in maturing ready-to-eat segments.",
+      "category": "tech",
+      "story_key": "osem-nestle-pro-fiber-protein-launch",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/10/rkoZuqgRGg/rkoZuqgRGg_0_0_3000_1929_0_large.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
     },
     {
       "url": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-      "title": "Nestlé tests wearable tech to power personalised nutrition",
-      "summary": "Nestlé is trialling wearable devices and biosensors to power personalised nutrition, while investing in AI, digital twins and advanced technology to transform product development and manufacturing.",
+      "title": "Nestlé Tests Wearable Tech To Power Personalised Nutrition",
+      "summary": "Nestlé's exploration of wearable-integrated personalized nutrition represents frontier innovation in precision health and consumer data monetization within the food industry. This strategic initiative signals the sector's convergence with health technology and direct-to-consumer engagement models.",
       "category": "tech",
       "story_key": "nestle-wearable-personalised-nutrition",
       "image": "https://www.foodnavigator.com/resizer/v2/ULN2RCPUOZGDDMIDI6EHOHSJJQ.jpg?auth=e51befc868ad5ba4273621398cd1c8d943e33efdf356575950db59a59db8d318&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:58:50.480Z"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+      "title": "New Culture Lands California Approval For Precision Fermentation-Derived Mozzarella",
+      "summary": "Regulatory approval of precision fermentation mozzarella establishes commercial viability for biotech-derived dairy alternatives and validates emerging production paradigms in cheese manufacturing. This milestone accelerates the market entry of food-tech solutions within traditionally commodity dairy categories.",
+      "category": "tech",
+      "story_key": "new-culture-precision-fermentation-mozzarella-approval",
+      "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023",
+      "title": "99% Vs 7% After Pasteurization: The Probiotic Opening New Possibilities For Beverages And Food",
+      "summary": "Post-pasteurization probiotic stability advancement unlocks product development opportunities in shelf-stable functional beverages and processed foods, addressing longstanding formulation constraints. This technological innovation expands addressable markets for probiotic-fortified products beyond refrigerated channels.",
+      "category": "tech",
+      "story_key": "probiotic-pasteurization-survival",
+      "image": "https://storage0.dms.mpinteractiv.ro/media/401/781/10387/23268023/2/prosilience-poza-principala.png",
+      "month": "2026-11",
+      "added_at": "2026-12-02T14:40:38.133398+00:00"
     }
   ],
   "starred": [
     "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
     "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
-    "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree",
-    "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
-    "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
-    "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023",
-    "https://www.ynet.co.il/economy/article/sjf00vcycfl",
-    "https://en.globes.co.il/en/article-1001565538",
-    "https://www.ynet.co.il/economy/article/s1va0gjagl",
-    "https://www.ynet.co.il/economy/article/b1ua99eafg",
+    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
+    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
     "https://en.globes.co.il/en/article-1001563431",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+    "https://en.globes.co.il/en/article-1001565538",
+    "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree",
     "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
+    "https://www.ynet.co.il/economy/article/s1va0gjagl",
+    "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
+    "https://www.ynet.co.il/economy/article/sjf00vcycfl",
     "https://www.foodnavigator.com/Article/2026/11/09/mondelez-growth-strategy-revealed-as-market-share-gains-accelerate/",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
     "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
-    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
-    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
-    "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
+    "https://www.ynet.co.il/economy/article/b1ua99eafg",
+    "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+    "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023"
   ],
   "category_names": {},
-  "category_overrides": {},
-  "hidden": [
-    "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/",
-    "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/",
-    "https://www.ynet.co.il/economy/article/sqm15han4",
-    "https://www.wiadomoscihandlowe.pl/najwieksze-hurtownie-fmcg/specjal/specjal-kupil-juz-50-firm-krzysztof-tokarz-negocjuje-3-kolejne-duze-przejecia-2539388",
-    "https://www.foodbev.com/news/princes-group-agrees-deal-to-acquire-four-french-food-brands-from-mondel%C4%93z",
-    "https://www.foodbev.com/news/danone-completes-acquisition-of-australia-s-made-group",
-    "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/zabka-juz-prawie-w-rekach-circle-k-uokik-dal-zgode-na-przejecie-sieci-13-tys-sklepow-2539420",
-    "https://www.wiadomoscihandlowe.pl/najwieksze-sieci-handlowe/dino-walczy-o-klientow-deflacja-uderza-w-wyniki-siec-stawia-na-wolumeny-2539279",
-    "https://www.portalspozywczy.pl/handel/wiadomosci/eurocash-traci-1-56-mld-zl-przychodow-tnie-kolejna-siec-sklepow,295542.html",
-    "https://www.gcrmag.com/julius-meinl-completes-largest-acquisition-in-company-history/",
-    "https://www.foodbev.com/news/amyris-to-acquire-sweet-protein-producer-oobli",
-    "https://www.foodbev.com/news/lala-launches-shelf-stable-ultra-filtered-milk-with-50-more-protein",
-    "https://revistaprogresiv.ro/stiri/retail/sezamo-vanzarile-de-produse-fara-zahar-si-cu-continut-redus-de-zahar-crestere-de-30-in-acest-an/",
-    "https://www.thegrocer.co.uk/news/coffee-prices-unlikely-to-return-to-pre-spike-levels-warns-lavazza-uk-boss/726315.article",
-    "https://www.zf.ro/companii/retail-agrobusiness/de-la-un-proiect-pe-trei-luni-la-patru-ani-plafonarea-adaosului-comercial-la-alimentele-de-baza-prelungita-pana-la-30-iunie-2027-23290421",
-    "https://www.foodbev.com/news/germany-approves-sugar-tax-on-drinks-from-2028",
-    "https://www.brusselstimes.com/eu-affairs/2424960/eu-clears-coffee-giant-lavazzas-vending-machine-acquisition",
-    "https://www.dairyreporter.com/Article/2026/11/02/perrigo-exits-infant-formula-sector-with-sale-to-meridianmade-worth-up-to-175m/",
-    "https://www.fooddive.com/news/utz-ceo-merger-snacking/874104/",
-    "https://www.zf.ro/companii/retail-agrobusiness/tranzactie-picata-napolact-ramane-frieslandcampina-dupa-bine-an-dosarul-trecut-concurenta-ceisd-csat-ungurii-bonafarm-renunta-tranzactie-75-milioane-euro-s-opus-statul-roman-23285687",
-    "https://www.dairyreporter.com/Article/2026/11/23/arla-foods-explores-sale-of-dmk-ice-cream-business-following-merger-completion/",
-    "https://www.foodnavigator.com/Article/2026/11/16/private-label-sales-2026-store-brands-gain-unit-share/",
-    "https://www.foodnavigator.com/Article/2026/11/02/coca-cola-pepsi-lose-brand-value-as-nongfu-spring-surges/",
-    "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally/",
-    "https://www.foodbev.com/news/planet-a-foods-tackles-cocoa-supply-instability-and-fibre-demand-with-new-cocoa-booster-solution",
-    "https://www.fooddive.com/news/nestle-grows-artificial-intelligence-robotics-innovation/875604/",
-    "https://www.beveragedaily.com/Article/2026/11/24/beyond-the-gym-creatines-move-into-everyday-drinks/",
-    "https://www.foodnavigator.com/Article/2026/11/02/the-race-to-replace-artificial-colours-is-on/",
-    "https://www.foodbev.com/news/carlsberg-agrees-80m-sale-of-britvic-brazil-to-grupo-jav",
-    "https://ca.finance.yahoo.com/news/nespresso-quietly-cuts-coffee-pods-130000646.html",
-    "https://mercadoeconsumo.com.br/09/11/2026/noticias-varejo/fim-das-bets-e-bolsa-familia-varejo-alimentar-tem-melhor-resultado-do-ano-em-outubro/"
-  ],
-  "updated_at": "2026-12-02T16:04:45.320Z"
+  "category_overrides": {
+    "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao": "Macro Environment",
+    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html": "Macro Environment",
+    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
+    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/": "Macro Environment",
+    "https://en.globes.co.il/en/article-1001563431": "M&A and Divestitures",
+    "https://en.globes.co.il/en/article-1001565538": "M&A and Divestitures",
+    "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree": "M&A and Divestitures",
+    "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/": "M&A and Divestitures",
+    "https://www.ynet.co.il/economy/article/s1va0gjagl": "Market Dynamics",
+    "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/": "Market Dynamics",
+    "https://www.ynet.co.il/economy/article/sjf00vcycfl": "Market Dynamics",
+    "https://www.foodnavigator.com/Article/2026/11/09/mondelez-growth-strategy-revealed-as-market-share-gains-accelerate/": "Market Dynamics",
+    "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/": "Market Dynamics",
+    "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/": "Market Dynamics",
+    "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/": "Market Dynamics",
+    "https://www.ynet.co.il/economy/article/b1ua99eafg": "Tech & Innovation",
+    "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation",
+    "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023": "Tech & Innovation"
+  },
+  "hidden": [],
+  "updated_at": "2026-12-02T16:08:45.306Z"
 }
