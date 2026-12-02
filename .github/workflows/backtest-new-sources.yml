@@ -6,6 +6,7 @@ on:
     branches: [claude/web-actions-setup-egzs7d]
     paths:
       - fb-brief/backtest_new_sources.py
+      - fb-brief/backtest_split.py
       - .github/workflows/backtest-new-sources.yml
 
 permissions:
@@ -20,12 +21,12 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r fb-brief/requirements.txt
-      - name: Run backtest (November 2026)
+      - name: Run split-vs-single experiment (November 2026)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
           BT_START: "2026-11-01"
           BT_END: "2026-12-01"
           BT_DAYS: "2"
-        run: python fb-brief/backtest_new_sources.py
-        timeout-minutes: 50
+        run: python fb-brief/backtest_split.py
+        timeout-minutes: 90
