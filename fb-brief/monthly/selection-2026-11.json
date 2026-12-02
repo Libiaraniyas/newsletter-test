@@ -450,6 +450,16 @@
       "story_key": "coffee-prices-structural-high-lavazza",
       "image": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/1024x536/4/0/6/412406_lavazzastore1_560200.jpg",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "title": "Nestlé tests wearable tech to power personalised nutrition",
+      "summary": "Nestlé is trialling wearable devices and biosensors to power personalised nutrition, while investing in AI, digital twins and advanced technology to transform product development and manufacturing.",
+      "category": "tech",
+      "story_key": "nestle-wearable-personalised-nutrition",
+      "image": "https://www.foodnavigator.com/resizer/v2/ULN2RCPUOZGDDMIDI6EHOHSJJQ.jpg?auth=e51befc868ad5ba4273621398cd1c8d943e33efdf356575950db59a59db8d318&width=1200&height=630&smart=true",
+      "month": "2026-11",
+      "added_at": "2026-12-02T15:58:50.480Z"
     }
   ],
   "starred": [
@@ -476,7 +486,8 @@
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
     "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
-    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/"
+    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
+    "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
   ],
   "category_names": {},
   "category_overrides": {},
