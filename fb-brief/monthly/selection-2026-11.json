@@ -216,6 +216,60 @@
       "story_key": "romania-sugar-free-growth",
       "image": "https://static.revistaprogresiv.ro/uploads/2026/11/AI-image_Sezamo-High-Protein-Feast-002.webp",
       "added_at": "2026-12-02T14:40:38.133398+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/sqm15han4",
+      "title": "מדד אוקטובר הפתיע והאינפלציה השנתית צנחה ל-1.1%; ירידה גם במחירי הדירות",
+      "summary": "מדד המחירים לצרכן של חודש אוקטובר ירד ב-0.1%, בניגוד לתחזיות שצפו עלייה. קצב האינפלציה השנתי נקבע על 1.1%, הנמוך ביותר מאז אפריל 2021.",
+      "category": "macro",
+      "story_key": "israel-october-cpi-inflation-drop-1-1pct",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/sjf00vcycfl",
+      "title": "תחרות לקוקה קולה: קולה מירדן נמכרת ב-2.5-1.5 שקל לפחית",
+      "summary": "יבואן שבעבר ייבא קוקה קולה מאוקראינה ומגיאורגיה החל למכור ברשתות השיווק פחיות של מותג חדש בשם ColamaX, מתוצרת ירדן, בטעמי קולה, תפוזים וליים מוגז, במחירים נמוכים משמעותית ממותגי המקור.",
+      "category": "market",
+      "story_key": "colamax-jordan-cola-israel-low-price-entry",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001565538",
+      "title": "Assaf Rappaport Set to Buy McDonald's Israel Franchise",
+      "summary": "An investor group led by Wiz cofounder Assaf Rappaport will sign a deal this week to acquire the franchise to operate McDonald's in Israel for 20 years.",
+      "category": "mna",
+      "story_key": "rappaport-mcdonalds-israel-franchise",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/s1va0gjagl",
+      "title": "תחרות ל-Mutti ופגיעה בחקלאות מקומית: תנובה שוקלת לייבא שימורי עגבניות",
+      "summary": "תנובה בוחנת ייבוא שימורי עגבניות מאירופה וסין במחירים נמוכים, מה שעלול לפגוע בייצור המקומי שכבר נשחק משמעותית בשנים האחרונות. תעשיינים מזהירים כי יותר מחצי מהגידול התעשייתי בישראל נמחק בשלוש השנים האחרונות.",
+      "category": "market",
+      "story_key": "tnuva-tomato-cans-import-consideration",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/b1ua99eafg",
+      "title": "מנה חמה בריאה יותר? המהלך של אסם: מוסיפה סיבים וחלבון לעשרות מוצרים",
+      "summary": "אסם-נסטלה תשיק סדרה של מוצרים תחת המיתוג PRO FIBER, שיימכרו לצד המוצרים הרגילים - בין היתר פתיבר, פסטה, במבה, סלטי צבר וטבעול, עם תוספת חלבון וסיבים. חלק מהאריזות יהיו קטנות יותר והמחיר כבר גבוה יותר.",
+      "category": "tech",
+      "story_key": "osem-nestle-pro-fiber-protein-launch",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001563431",
+      "title": "Ofra Strauss joins TopGum's board of directors",
+      "summary": "Global nutritional additives company TopGum has appointed Strauss Group chairperson Ofra Strauss to its board of directors.",
+      "category": "mna",
+      "story_key": "ofra-strauss-topgum-board-join",
+      "image": "",
+      "added_at": "2026-12-02T15:00:36.332855+00:00"
     }
   ],
   "starred": [
@@ -241,12 +295,18 @@
     "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023",
     "https://www.foodbev.com/news/amyris-to-acquire-sweet-protein-producer-oobli",
     "https://www.foodbev.com/news/lala-launches-shelf-stable-ultra-filtered-milk-with-50-more-protein",
-    "https://revistaprogresiv.ro/stiri/retail/sezamo-vanzarile-de-produse-fara-zahar-si-cu-continut-redus-de-zahar-crestere-de-30-in-acest-an/"
+    "https://revistaprogresiv.ro/stiri/retail/sezamo-vanzarile-de-produse-fara-zahar-si-cu-continut-redus-de-zahar-crestere-de-30-in-acest-an/",
+    "https://www.ynet.co.il/economy/article/sqm15han4",
+    "https://www.ynet.co.il/economy/article/sjf00vcycfl",
+    "https://en.globes.co.il/en/article-1001565538",
+    "https://www.ynet.co.il/economy/article/s1va0gjagl",
+    "https://www.ynet.co.il/economy/article/b1ua99eafg",
+    "https://en.globes.co.il/en/article-1001563431"
   ],
   "category_names": {},
   "category_overrides": {},
   "hidden": [
     "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/"
   ],
-  "updated_at": "2026-12-02T14:50:48.236Z"
+  "updated_at": "2026-12-02T15:00:36.332855+00:00"
 }
