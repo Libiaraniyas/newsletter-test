@@ -53,3 +53,4 @@ for a in sel.get("added", []):
 p.write_text(json.dumps(sel, ensure_ascii=False, indent=2), encoding="utf-8")
 print(f"done: {fixed} links resolved, {imgs} images filled, "
       f"{sum(1 for a in sel['added'] if a.get('image'))}/{len(sel['added'])} have images")
+# retry pass: only items still on news.google.com are touched
