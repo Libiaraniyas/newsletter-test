@@ -158,8 +158,11 @@ WHAT QUALIFIES — six strategic angles:
 COMPANY LIST IS A PRIORITY LIST, NOT A HARD FILTER:
   Priority players — Global: Unilever, Mondelez, PepsiCo, Nestle, Danone,
   Coca-Cola, Kraft Heinz, Keurig Dr Pepper, JDE Peet's, Lavazza, Ferrero,
-  General Mills, Barry Callebaut, Hershey, Bel Group. Israeli: Strauss, Tnuva,
-  Osem, Shufersal. A big move or disruptive innovation from a company NOT on this
+  General Mills, Barry Callebaut, Hershey, Bel Group, Hain Celestial.
+  Water & home appliances: Culligan (water treatment / purifiers), SharkNinja,
+  Xiaomi and Haier — for Xiaomi and Haier ONLY their moves in water purifiers /
+  dispensers, coffee machines and kitchen or beverage appliances (not phones,
+  cars, TVs etc.). Israeli: Strauss, Tnuva, Osem, Shufersal. A big move or disruptive innovation from a company NOT on this
   list still qualifies. Israeli competitors are held to the SAME bar as everyone
   else — important, but not an easier bar.
 
