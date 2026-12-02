@@ -5,6 +5,7 @@ real page. Updates 'added' and 'starred' consistently. Failures are skipped."""
 import json, sys, time
 from pathlib import Path
 from googlenewsdecoder import gnewsdecoder
+import requests, re
 sys.path.insert(0, str(Path(__file__).parent))
 from backfill_images import resolve_image  # noqa: E402
 
@@ -17,6 +18,15 @@ for a in sel.get("added", []):
     if "news.google.com" in old:
         try:
             r = gnewsdecoder(old, interval=1)
+            if not (r.get("status") and r.get("decoded_url")):
+                print("   decoder:", str(r)[:200])
+                # fallback: a JS-rendering reader follows the redirect; take its URL Source
+                t = requests.get("https://r.jina.ai/" + old, timeout=60,
+                                 headers={"X-Return-Format": "text"}).text
+                m = re.search(r"^URL Source:\s*(\S+)", t, re.M)
+                print("   jina:", (m.group(1) if m else t[:150]).replace("\n", " ")[:150])
+                if m and "google.com" not in m.group(1):
+                    r = {"status": True, "decoded_url": m.group(1)}
             if r.get("status") and r.get("decoded_url"):
                 a["url"] = r["decoded_url"]
                 sel["starred"] = [a["url"] if u == old else u for u in sel.get("starred", [])]
