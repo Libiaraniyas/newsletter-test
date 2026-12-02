@@ -219,7 +219,6 @@
     }
   ],
   "starred": [
-    "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/",
     "https://www.foodbev.com/news/germany-approves-sugar-tax-on-drinks-from-2028",
     "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
     "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/",
@@ -246,5 +245,8 @@
   ],
   "category_names": {},
   "category_overrides": {},
-  "updated_at": "2026-12-02T14:40:38.133398+00:00"
+  "hidden": [
+    "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/"
+  ],
+  "updated_at": "2026-12-02T14:50:48.236Z"
 }
