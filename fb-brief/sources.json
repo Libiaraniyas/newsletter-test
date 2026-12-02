@@ -89,7 +89,7 @@
   },
   {
     "name": "Priority companies: Bel, Hain Celestial, Culligan, SharkNinja, Xiaomi/Haier appliances (Google News)",
-    "url": "https://news.google.com/rss/search?q=%28%22Bel%20Group%22%20OR%20%22Hain%20Celestial%22%20OR%20Culligan%20OR%20SharkNinja%20OR%20%28Xiaomi%20%28%22water%20purifier%22%20OR%20%22coffee%20machine%22%20OR%20%22kitchen%20appliance%22%29%29%20OR%20%28Haier%20%28%22water%20purifier%22%20OR%20%22water%20dispenser%22%20OR%20%22coffee%20machine%22%29%29%29&hl=en-US&gl=US&ceid=US:en",
+    "url": "https://news.google.com/rss/search?q=%22Bel%20Group%22%20OR%20%22Hain%20Celestial%22%20OR%20Culligan%20OR%20SharkNinja%20OR%20%22Xiaomi%20water%20purifier%22%20OR%20%22Xiaomi%20coffee%22%20OR%20%22Haier%20water%20purifier%22%20OR%20%22Haier%20water%20dispenser%22&hl=en-US&gl=US&ceid=US:en",
     "max": 8
   }
 ]
