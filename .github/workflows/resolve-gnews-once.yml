@@ -6,6 +6,7 @@ on:
     branches: [claude/web-actions-setup-egzs7d]
     paths:
       - fb-brief/resolve_gnews.py
+      - fb-brief/check_links.py
       - .github/workflows/resolve-gnews-once.yml
 
 permissions:
@@ -25,12 +26,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r fb-brief/requirements.txt googlenewsdecoder
-      - name: Resolve November selection
+      - name: Check November links
         run: |
-          cp tools/fb-brief/resolve_gnews.py fb-brief/
-          python fb-brief/resolve_gnews.py 2026-11
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add fb-brief/monthly/selection-2026-11.json
-          git commit -m "chore: resolve Google News links + images for 2026-11 [skip ci]" || exit 0
-          git pull --rebase -q && git push
+          cp tools/fb-brief/check_links.py fb-brief/
+          python fb-brief/check_links.py 2026-11
