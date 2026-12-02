@@ -275,7 +275,6 @@
   "starred": [
     "https://www.foodbev.com/news/germany-approves-sugar-tax-on-drinks-from-2028",
     "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
-    "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/",
     "https://www.zf.ro/companii/retail-agrobusiness/de-la-un-proiect-pe-trei-luni-la-patru-ani-plafonarea-adaosului-comercial-la-alimentele-de-baza-prelungita-pana-la-30-iunie-2027-23290421",
     "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/zabka-juz-prawie-w-rekach-circle-k-uokik-dal-zgode-na-przejecie-sieci-13-tys-sklepow-2539420",
@@ -306,7 +305,8 @@
   "category_names": {},
   "category_overrides": {},
   "hidden": [
-    "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/"
+    "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/",
+    "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/"
   ],
-  "updated_at": "2026-12-02T15:00:57.432610Z"
+  "updated_at": "2026-12-02T15:05:28.127Z"
 }
