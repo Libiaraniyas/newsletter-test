@@ -295,7 +295,6 @@
     "https://www.foodbev.com/news/amyris-to-acquire-sweet-protein-producer-oobli",
     "https://www.foodbev.com/news/lala-launches-shelf-stable-ultra-filtered-milk-with-50-more-protein",
     "https://revistaprogresiv.ro/stiri/retail/sezamo-vanzarile-de-produse-fara-zahar-si-cu-continut-redus-de-zahar-crestere-de-30-in-acest-an/",
-    "https://www.ynet.co.il/economy/article/sqm15han4",
     "https://www.ynet.co.il/economy/article/sjf00vcycfl",
     "https://en.globes.co.il/en/article-1001565538",
     "https://www.ynet.co.il/economy/article/s1va0gjagl",
@@ -306,7 +305,8 @@
   "category_overrides": {},
   "hidden": [
     "https://exame.com/brasil/imposto-do-pecado-tera-aliquotas-de-ate-667-para-cigarro-e-bebidas-veja-produtos/",
-    "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/"
+    "https://www.bloomberglinea.com.br/agro/citi-preve-forte-queda-no-preco-do-cafe-com-aumento-da-oferta-do-brasil-e-vietna/",
+    "https://www.ynet.co.il/economy/article/sqm15han4"
   ],
-  "updated_at": "2026-12-02T15:05:28.127Z"
+  "updated_at": "2026-12-02T15:05:45.015Z"
 }
