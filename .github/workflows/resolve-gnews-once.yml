@@ -32,3 +32,12 @@ jobs:
           cp tools/fb-brief/brief.py tools/fb-brief/test_publisher_image.py fb-brief/
           pip install googlenewsdecoder==0.2.2
           python fb-brief/test_publisher_image.py
+      - name: Resolve Google News links + fill images
+        run: |
+          cp tools/fb-brief/resolve_gnews.py fb-brief/
+          python fb-brief/resolve_gnews.py 2026-11
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fb-brief/monthly/selection-2026-11.json
+          git commit -m "chore: resolve Google News links + images for 2026-11 [skip ci]" || exit 0
+          git pull --rebase -q && git push
