@@ -55,3 +55,4 @@ print(f"done: {fixed} links resolved, {imgs} images filled, "
       f"{sum(1 for a in sel['added'] if a.get('image'))}/{len(sel['added'])} have images")
 # retry pass: only items still on news.google.com are touched
 # run 2026-11 additions
+# run: fix WhatsApp-added item
