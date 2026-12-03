@@ -590,12 +590,30 @@ def strip_tracking(url):
     return url.rstrip("?&#")
 
 
+def publisher_url(url):
+    """Google News feed links (news.google.com/rss/articles/...) no longer
+    redirect to the article, so no og:image can be read from them and the
+    newsletter link is opaque. Decode them to the original publisher URL;
+    anything else (or any failure) returns the URL unchanged."""
+    if "news.google.com" not in (url or ""):
+        return url
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(url, interval=1)
+        if (r.get("status") or r.get("success")) and r.get("decoded_url"):
+            return r["decoded_url"]
+        log(f"  ⚠️  could not decode Google News link: {r.get('message', '')}")
+    except Exception as e:  # noqa: BLE001
+        log(f"  ⚠️  Google News decode failed: {e}")
+    return url
+
+
 def build_add_payload(a, month, image=""):
     """The article payload registered under its short id in links.json, which the
     site's /a/<id> Pages function reads to star the article. `image` (an og:image
     URL, optional) lets the site pre-fill the newsletter image."""
     payload = {
-        "url": a["url"],
+        "url": a.get("link") or a["url"],
         "title": a["title"],
         "summary": a["summary"],
         "category": a.get("category", "market"),
@@ -629,7 +647,7 @@ def format_article(a, add_url=""):
     # (if configured) a tap-to-add-to-newsletter link.
     body = (
         f"📌 *{a['title']}*\n"
-        f"🔗 {strip_tracking(a['url'])}\n\n"
+        f"🔗 {strip_tracking(a.get('link') or a['url'])}\n\n"
         f"{a['summary']}"
     )[:18000]  # leave room for the add-link; stay under Green API's 20k limit
     if add_url:
@@ -855,9 +873,13 @@ def main():
     links = {}
     add_urls = []
     for a in selected:
+        # The publisher's own URL (decoded from Google News links) is what the
+        # message, the newsletter and the og:image use; a["url"] stays the feed
+        # URL so the sent-memory still matches future feed candidates.
+        a["link"] = publisher_url(a["url"])
         # Best-effort og:image so the site can pre-fill the newsletter image
         # (failures just fall back to a manual upload in the wizard).
-        og_image = fetch_og_image(a["url"])
+        og_image = fetch_og_image(a["link"])
         lid = link_id(a["url"], month)
         links[lid] = build_add_payload(a, month, og_image)
         add_urls.append(f"{PAGES_ADD_BASE}/a/{lid}")
@@ -870,7 +892,7 @@ def main():
         mid = send_whatsapp(format_article(a, add_urls[i]))
         if mid:
             msgmap[mid] = {
-                "url": a["url"],
+                "url": a.get("link") or a["url"],
                 "title": a["title"],
                 "summary": a["summary"],
                 "story_key": a.get("story_key", ""),
