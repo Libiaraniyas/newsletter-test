@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.ynet.co.il/economy/article/s1va0gjagl",
-    "story_key": "tnuva-tomato-cans-import-consideration",
-    "title": "תחרות ל-Mutti ופגיעה בחקלאות מקומית: תנובה שוקלת לייבא שימורי עגבניות",
-    "sent_at": "2026-11-19T15:02:13.370562+00:00"
-  },
-  {
     "url": "https://www.foodnavigator.com/Article/2026/11/19/arla-danone-glp-1s-drive-dairy-protein-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "glp1-dairy-protein-demand",
     "title": "How GLP-1s are accelerating dairy protein demand",
@@ -490,5 +484,53 @@
     "story_key": "britannia-bel-india-cheese-jv",
     "title": "Britannia and Bel Group Form 51:49 Cheese Joint Venture in India",
     "sent_at": "2026-12-03T06:03:12.397544+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
+    "story_key": "hershey-built-brands-acquisition",
+    "title": "Hershey to Buy Protein Bar Maker Built Brands for $2.8B",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/Conagra-restructuring-snacking-frozen-growth-general-mills-celsius/876083/",
+    "story_key": "conagra-business-restructuring",
+    "title": "Conagra Overhauls Business Structure to Boost Growth",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/03/target-says-good-gather-nears-4-billion-in-sales/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "target-good-gather-private-label-growth",
+    "title": "FutureShop: Good & Gather Nears $4 Billion as Target Pushes Private Label Food",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/03/nestle-reshapes-factory-network-as-growth-categories-gain-ground/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "nestle-factory-network-reshape-growth",
+    "title": "Nestlé Reshapes Global Manufacturing Footprint to Drive Growth",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "wegovy-mash-liver-disease-approval",
+    "title": "Wegovy Recommended to Treat Liver Disease",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRDd1YnFRcjhSSmhGYVZTb0FTYUhLVG9xdFZ0X1pyZWtEcWJCeDZHTnlHT0lRa2xRSE1IRTNyNlhTUlV6Mi14SnlPaXFMaHg1TVYxckVSTlpiWTFINDVfR081M3dGQm85ZDVnXzdYeFdnTFFPLWUwU01yVk1NOEFmZW9ncF9KeVR6T1RjWmptZjFaNGtfMUUtSzVGNEpvN1h0b2p3ZUprbndPZ1huMk9LejE0azZZc0M2QWZGQjlmSVFHb0lDTjl0bA?oc=5",
+    "story_key": "nowwa-coffee-china-price-war-funding",
+    "title": "Nowwa Coffee Escalates China's Coffee Price War With Fresh Investor Backing",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSzdUSVFMQVBUbi1FQV8taXFUdzRpYlJYYzFNOG9MSllaaHp4LTN2NmNTTnVpdTVZdUJxX2tmRFNkX1pnTGlvYkN4YWVGMDhVQ2pILVR4N3RmTkkzT3U3UUozOHRxWFRxNUFwNDRjc3dQQ2czVXdMWGxDOHVXUjlYTlJmRXRLVlEtblY5UkxDSDBZSk1hRUJjWnlpTHN4N01NcHhpS0FFSDZqLTU0TEU3d2tLQVdCUUxHa0tuSG84WHdBRU0zUDlVRHNodW5HWnh1VkwydW1JUnVKdw?oc=5",
+    "story_key": "cocoa-farmer-wages-retailer-intervention",
+    "title": "Cocoa Farmers' Wages Have Halved—A Major Retail Chain Steps in to Help",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ19nWHk2dlFWbGtVX0dDTzg0d0ZMYlg1amN3d0gtYnVuRWFfckFnVHFRSERsZlFENkI2cGplTTdGZlF6VzRYNGw2NkNvTHJyZGMwY2xhN25kNktObVVMZHdlYzNwYmJpZ2x6c3h3YXY1V0hJanRBem44NmR2RlAxa3VySi1tdVVGdjVJc1NkOUJRVjJ1aVphZGhiLXhUM0I4X0NiTURrMUo2YjNBc21tZW0zN1RySUFqRUJYVEZOcXRtZw?oc=5",
+    "story_key": "poland-premium-to-mainstream-product-trend",
+    "title": "Once a Premium Product, Now Conquering the Polish Market",
+    "sent_at": "2026-12-03T17:00:27.836983+00:00"
   }
 ]
