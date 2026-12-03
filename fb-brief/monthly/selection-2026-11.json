@@ -42,12 +42,12 @@
       "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnRwdmV6SzZuVDVDa3psRFVKb2tqZEhpRWNNQUtnNWpqR29VanBRclJjSkpwdFJIR0x1c0pPb2RPS1FZSkZZdGVibW93bWdJX0xNa1BQU2hzNk9CTm5mR3VXbF94R0dBWjJFSFVqbGJlMDctWEwxTjZlSnNMbnN6SGM1WnNscXJHbE1pT01zWlpQUEVjQzdGZUNHT0dONVg2ZFMtbHZ6MmVyeVBnZ0RDckladE1mNjJhamcwSHhlVW1RYk9iWWZKald2ZnVYejg4?oc=5",
+      "url": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
       "title": "Poland's FMCG Market Shrinks, Small Format Stores Outperform",
       "summary": "Poland's fast-moving consumer goods sector is experiencing contraction, though small-format retail channels are gaining market share, signaling a structural shift in consumer purchasing patterns and retail consolidation. This trend reflects evolving consumer behavior and presents strategic opportunities for retailers focused on convenience and proximity-based shopping.",
       "category": "macro",
       "story_key": "poland-fmcg-market-decline-small-format",
-      "image": "",
+      "image": "https://static.wiadomoscihandlowe.pl/images/2026/12/02/10821709.webp",
       "month": "2026-11",
       "added_at": "2026-12-03T06:08:00.431Z"
     },
@@ -217,7 +217,7 @@
     "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnRwdmV6SzZuVDVDa3psRFVKb2tqZEhpRWNNQUtnNWpqR29VanBRclJjSkpwdFJIR0x1c0pPb2RPS1FZSkZZdGVibW93bWdJX0xNa1BQU2hzNk9CTm5mR3VXbF94R0dBWjJFSFVqbGJlMDctWEwxTjZlSnNMbnN6SGM1WnNscXJHbE1pT01zWlpQUEVjQzdGZUNHT0dONVg2ZFMtbHZ6MmVyeVBnZ0RDckladE1mNjJhamcwSHhlVW1RYk9iWWZKald2ZnVYejg4?oc=5",
+    "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://en.globes.co.il/en/article-1001563431",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://en.globes.co.il/en/article-1001565538",
@@ -241,7 +241,6 @@
     "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/": "Macro Environment",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnRwdmV6SzZuVDVDa3psRFVKb2tqZEhpRWNNQUtnNWpqR29VanBRclJjSkpwdFJIR0x1c0pPb2RPS1FZSkZZdGVibW93bWdJX0xNa1BQU2hzNk9CTm5mR3VXbF94R0dBWjJFSFVqbGJlMDctWEwxTjZlSnNMbnN6SGM1WnNscXJHbE1pT01zWlpQUEVjQzdGZUNHT0dONVg2ZFMtbHZ6MmVyeVBnZ0RDckladE1mNjJhamcwSHhlVW1RYk9iWWZKald2ZnVYejg4?oc=5": "Macro Environment",
     "https://en.globes.co.il/en/article-1001563431": "M&A and Divestitures",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
     "https://en.globes.co.il/en/article-1001565538": "M&A and Divestitures",
@@ -257,7 +256,8 @@
     "https://www.ynet.co.il/economy/article/b1ua99eafg": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation",
-    "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023": "Tech & Innovation"
+    "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023": "Tech & Innovation",
+    "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment"
   },
   "hidden": [],
   "updated_at": "2026-12-03T09:11:19.831Z"
