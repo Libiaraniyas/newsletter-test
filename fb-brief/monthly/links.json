@@ -1,13 +1,4 @@
 {
-  "1c8f6478f9": {
-    "url": "https://www.ynet.co.il/economy/article/hjqasaajfg",
-    "title": "לראשונה מזה חצי שנה: הדולר מזנק ונסחר סביב 3.10 שקל",
-    "summary": "על רקע נתוני האינפלציה הרעים שפורסמו אתמול בארה\"ב, המטבע האמריקני עולה בצורה משמעותית מול השקל, כשגם האירו מתחזק. במקביל, הבורסות באסיה צונחות.",
-    "category": "macro",
-    "story_key": "israel-dollar-surge-us-inflation-oct2026",
-    "month": "2026-09",
-    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/09/07/B1edMvFvAn/B1edMvFvAn_0_0_1000_563_0_large.jpg"
-  },
   "fb8ed93573": {
     "url": "https://www.foodmanufacture.co.uk/Article/2026/10/15/why-has-saputo-exited-the-uk-dairy-market/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Why is Saputo saying farewell to UK dairy?",
@@ -2591,5 +2582,14 @@
     "story_key": "zabka-franchisee-conflict-changes",
     "month": "2026-11",
     "image": "https://static.wiadomoscihandlowe.pl/images/2026/12/04/10819020.webp"
+  },
+  "fe86e90a86": {
+    "url": "https://en.globes.co.il/en/article-1001566344#utm_source=RSS",
+    "title": "F5 to Acquire Israeli Cybersecurity Co Zenity for $900m",
+    "summary": "US cybersecurity firm F5 is acquiring Tel Aviv-based Zenity, which specializes in protecting AI agents in enterprises, for $900 million.",
+    "category": "mna",
+    "story_key": "f5-zenity-acquisition",
+    "month": "2026-11",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1744201667/Digital/16204/photos/Zenity_-_800x392_odjjqx.jpg"
   }
 }

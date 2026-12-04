@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://www.foodnavigator.com/Article/2026/11/19/arla-danone-glp-1s-drive-dairy-protein-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "glp1-dairy-protein-demand",
-    "title": "How GLP-1s are accelerating dairy protein demand",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlJxY09sRGl1TTlkOVItNlJNNk9zcEl1ODVJeXl1cDdwWWVoMEpZZmktanlha2xvZUltZXJhVUlxZGxwRmVidW9UYk9OLUgxTE1HX1BVdnNoNDZ6bE9YVllkX05kMmFKQmU4eWItSkdYSVlBcFFfMzZYU29tZ185Zll5b0lTb2VObHVlMDI4TUFlYnVaVkdRb3VXMjVacG5F?oc=5",
-    "story_key": "saputo-600m-dairy-capacity-expansion",
-    "title": "Saputo commits $600m to expand capacity in high-growth dairy categories",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXJsa3c3a0YtbEJoZjMwczlxRDhUSUdsVDRPYVpNYzNzekdfeV9PUWNKZjMzVEkxbXFRaWlVVWJGc1lEREtJUzFTNUkzNWpfalU0MGp2bE5xTjY5Q2dzbkxhaEJNTWpnb0FvLXhSMTFjV29yaC1NV3I3XzFuazdtazRnaWlqLTFyQ1ZCRDFnQWpxS2ItRTlVYWc3Q0tpdjA?oc=5",
-    "story_key": "barry-callebaut-india-expansion",
-    "title": "Barry Callebaut expands chocolate specialities manufacturing in India",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEc1M1dIN2xpeUE1Y2hqNE9UWTZzU25lcURvRkZJNnM4ZFpRZ0M1aG5KRzk3QkdOZURHVzNzbmRCZ1h1SkdfSEpMcThiVkZRRzNzejNGd2R1TnhvZVRjSkRZUWFhSTVpNEpaRklsVXpBWEZoVnMybDJxZ2VOX2MxTmdldVFIT1M4dHFzclM0Zk1WbzJZN0tucS1WX0R2YkRRZDg2VE5kUnNuNHM?oc=5",
-    "story_key": "brazil-record-harvest-quality-stock-concerns",
-    "title": "Brazil's Record Coffee Harvest Comes with Quality and Stock Concerns",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVhnNnFydF9hZm04YXZBbjF6Y1AyRFFXLUM2MEx5cTl6em5obGVoSmhMUHJaXzNXRmRzVlYtZ1NWd05TOUthUkpmVjNiVjB6eWN5ekFONUxTM2VhRGludGJ6Y0RyLVF6T0ZXT2Npa2hPRXRMZURfd2k1dHcwQUNvOWFSLUNBZ0R5SE9sZnMzOFZRNmk4Tmk0TDFFWHozVmJLY19odkxVQkZVdnlIYTZ4ZWR6UjJJVjdz?oc=5",
-    "story_key": "usda-brazil-record-crop-estimate-72-5m",
-    "title": "Brazil: Usda raises 2026/27 crop estimate to record 72.5m bags",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://www.ynet.co.il/economy/article/skzgh002rgl",
-    "story_key": "israel-railways-liquidity-risk",
-    "title": "דוח: סיכון נזילות מיידי ברכבת ישראל",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
-    "url": "https://www.ynet.co.il/economy/article/sknq9qhagg",
-    "story_key": "israel-shekel-weakening-nov2026",
-    "title": "הדולר ממשיך לעלות: נסחר סביב 3.32 שקלים",
-    "sent_at": "2026-11-20T14:45:24.614077+00:00"
-  },
-  {
     "url": "https://www.foodnavigator.com/Article/2026/11/23/cocoa-prices-could-surge-by-over-50-in-six-months-as-supply-risks-mount/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "cocoa-price-surge-forecast-vontobel",
     "title": "Cocoa prices could surge by over 50% in six months",
@@ -580,5 +538,11 @@
     "story_key": "zabka-franchisee-conflict-changes",
     "title": "Żabka Announces Major Changes Amid Conflict with Franchisees",
     "sent_at": "2026-12-04T14:12:48.630696+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001566344#utm_source=RSS",
+    "story_key": "f5-zenity-acquisition",
+    "title": "F5 to Acquire Israeli Cybersecurity Co Zenity for $900m",
+    "sent_at": "2026-12-04T18:41:58.087742+00:00"
   }
 ]
