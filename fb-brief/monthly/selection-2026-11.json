@@ -246,9 +246,7 @@
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
-    "https://en.globes.co.il/en/article-1001563431",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://en.globes.co.il/en/article-1001565538",
     "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree",
     "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
     "https://dairynews.today/news/britannia_and_bel_group_form_51_49_cheese_joint_venture_in_india_3949816.html",
@@ -271,9 +269,7 @@
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
-    "https://en.globes.co.il/en/article-1001563431": "M&A and Divestitures",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
-    "https://en.globes.co.il/en/article-1001565538": "M&A and Divestitures",
     "https://www.foodbev.com/news/general-mills-weighs-potential-separation-of-h%C3%A4agen-dazs-business-outside-north-america-wall-stree": "M&A and Divestitures",
     "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/": "M&A and Divestitures",
     "https://dairynews.today/news/britannia_and_bel_group_form_51_49_cheese_joint_venture_in_india_3949816.html": "M&A and Divestitures",
@@ -291,7 +287,9 @@
   },
   "hidden": [
     "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
-    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html"
+    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
+    "https://en.globes.co.il/en/article-1001563431",
+    "https://en.globes.co.il/en/article-1001565538"
   ],
-  "updated_at": "2026-12-07T12:52:45.918Z"
+  "updated_at": "2026-12-07T12:53:00.361Z"
 }
