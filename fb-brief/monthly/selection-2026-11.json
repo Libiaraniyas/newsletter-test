@@ -243,8 +243,6 @@
     }
   ],
   "starred": [
-    "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
-    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
@@ -270,8 +268,6 @@
   ],
   "category_names": {},
   "category_overrides": {
-    "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao": "Macro Environment",
-    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
@@ -293,6 +289,9 @@
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation",
     "https://www.zf.ro/companii/99-fata-de-7-dupa-pasteurizare-probioticul-care-deschide-noi-posibilitati-pentru-bauturi-si-alimente-functionale-23268023": "Tech & Innovation"
   },
-  "hidden": [],
-  "updated_at": "2026-12-03T09:26:33.594Z"
+  "hidden": [
+    "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/exportacoes-de-cafe-do-brasil-batem-recorde-em-outubro-de-2026-com-5-3-milhoes-de-sacas-e-receita-de-us-1-78-bilhao",
+    "https://www.portalspozywczy.pl/mleko/wiadomosci/polskie-mleczarstwo-pod-presja-nadpodaz-mleka-niskie-ceny-i-wysokie-koszty-produkcji,295742.html"
+  ],
+  "updated_at": "2026-12-07T12:52:45.918Z"
 }
