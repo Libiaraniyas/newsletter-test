@@ -150,6 +150,16 @@
       "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001566632#utm_source=RSS",
+      "title": "Leumi Partners signs MOU to buy 10% Tnuva stake",
+      "summary": "Leumi Partners will invest NIS 1.2 billion to acquire a 10% stake in Tnuva from Bright Food ahead of a planned IPO, valuing the company at NIS 12 billion.",
+      "category": "mna",
+      "story_key": "tnuva-bright-food-stake-sale-12b",
+      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1719135225/direct/9a1c1ce4-ff89-4064-b221-025e85db0699_lmocz6.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-07T19:29:03.529Z"
     }
   ],
   "starred": [
@@ -167,7 +177,8 @@
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+    "https://en.globes.co.il/en/article-1001566632#utm_source=RSS"
   ],
   "category_names": {},
   "category_overrides": {
