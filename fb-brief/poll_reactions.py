@@ -17,6 +17,7 @@ the exact format and we tune the parser from the logs.
 """
 import json
 import os
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -39,7 +40,21 @@ def pool_path():
 
 
 def receive():
-    r = requests.get(f"{BASE}/receiveNotification/{TOKEN}", timeout=40)
+    # Green API is occasionally unreachable (connect timeouts). Retry a few
+    # times, then give up quietly: unprocessed notifications stay queued on
+    # Green API's side and the next scheduled run picks them up.
+    r = None
+    for attempt in range(1, 4):
+        try:
+            r = requests.get(f"{BASE}/receiveNotification/{TOKEN}", timeout=(10, 40))
+            break
+        except requests.RequestException as e:
+            log(f"  ⚠️  receiveNotification attempt {attempt}/3 failed: {type(e).__name__}")
+            if attempt < 3:
+                time.sleep(5 * attempt)
+    if r is None:
+        log("  ⚠️  Green API unreachable — stopping; queued notifications wait for the next run")
+        return None
     if r.status_code != 200:
         log(f"  ⚠️  receiveNotification HTTP {r.status_code}: {r.text[:200]}")
         return None
