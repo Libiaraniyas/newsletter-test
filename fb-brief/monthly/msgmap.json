@@ -2238,5 +2238,69 @@
     "story_key": "fabrica-lapte-brasov-frieslandcampina-romania",
     "category": "mna",
     "sent_at": "2026-12-08T17:32:39.863018+00:00"
+  },
+  "3EB01A7D8B796E14FAFF47": {
+    "url": "https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Nestlé Investigates Cyberattack as Ransomware Gang Demands $80M",
+    "summary": "Nestlé is investigating a suspected cyberattack after a ransomware group demanded an $80 million payment.",
+    "story_key": "nestle-cyberattack-ransom-demand",
+    "category": "market",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB057B070AB070673B869": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/07/nestle-expands-african-dairy-footprint-with-chf-200-million-investment/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Nestlé Expands African Dairy Footprint With CHF 200 Million Investment",
+    "summary": "Nestlé is investing CHF 200 million to expand its dairy production footprint across Africa.",
+    "story_key": "nestle-africa-dairy-investment",
+    "category": "mna",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB0FC110143D85D8115EA": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/08/global-dairy-prices-increase-on-strong-milk-powder-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Global Dairy Prices Increase on Strong Milk Powder Demand",
+    "summary": "Global dairy prices have risen, driven by strong demand for milk powder in international markets.",
+    "story_key": "global-dairy-prices-milk-powder-demand",
+    "category": "macro",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB05B49068F00A6FC1F6D": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/08/ornua-raises-2026-global-milk-supply-forecast-as-production-growth-tops-expectations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Ornua Raises 2026 Global Milk Supply Forecast as Production Growth Tops Expectations",
+    "summary": "Dairy cooperative Ornua has raised its 2026 global milk supply forecast after production growth exceeded expectations.",
+    "story_key": "ornua-2026-milk-supply-forecast",
+    "category": "macro",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB0E42D45970ABB122FF9": {
+    "url": "https://globorural.globo.com/google/amp/agricultura/cafe/noticia/2026/12/preco-do-cafe-deve-cair-em-2027-apesar-de-safra-menor-dizem-analistas.ghtml",
+    "title": "Coffee Prices Expected to Fall in 2027 Despite Smaller Harvest, Say Analysts",
+    "summary": "Analysts expect coffee prices to decline in 2027 even though Brazil's harvest is expected to be smaller than previous years.",
+    "story_key": "brazil-coffee-price-2027-forecast-decline",
+    "category": "market",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB0A1801F844AA1282C9B": {
+    "url": "https://www.wiadomoscihandlowe.pl/najwieksze-sieci-handlowe/biedronka/biedronka-wplacila-170-mln-zl-kary-2539979",
+    "title": "Biedronka Paid 170 Million Zloty Fine; UOKiK Asks About 600 Million Zloty for Suppliers",
+    "summary": "Polish discount retailer Biedronka has paid a 170 million zloty antitrust fine, and the competition authority UOKiK is now examining whether 600 million zloty should go to affected suppliers.",
+    "story_key": "biedronka-uokik-fine-supplier-compensation",
+    "category": "macro",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB01B9790889B921CEB73": {
+    "url": "https://revistaprogresiv.ro/stiri/fmcg/industria-bauturilor-racoritoare-solicita-inghetarea-accizei-pe-zahar/",
+    "title": "Romanian Soft Drinks Industry Requests Freeze on Sugar Tax",
+    "summary": "Romania's soft drinks industry association is asking the government to freeze the planned increase in the sugar excise tax.",
+    "story_key": "romania-sugar-tax-freeze-request",
+    "category": "macro",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
+  },
+  "3EB0FECCA44C22BC002FBF": {
+    "url": "https://revistaprogresiv.ro/stiri/fmcg/exporturile-de-produse-alimentare-ale-romaniei-au-crescut-cu-peste-26-in-2025-la-109-miliarde-de-dolari/",
+    "title": "Romania's Food Exports Grew More Than 26% in 2025, Reaching $10.9 Billion",
+    "summary": "Romanian food product exports rose by over 26% in 2025 to reach $10.9 billion.",
+    "story_key": "romania-food-exports-growth-2025",
+    "category": "macro",
+    "sent_at": "2026-12-08T21:43:48.138407+00:00"
   }
 }

@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.dairyreporter.com/Article/2026/11/23/saputo-to-invest-600-million-to-target-fast-expanding-dairy-categories/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "saputo-600m-dairy-capacity-expansion",
-    "title": "Saputo to invest $600 million to target fast-expanding dairy categories",
-    "sent_at": "2026-11-24T20:29:01.362365+00:00"
-  },
-  {
-    "url": "https://www.ynet.co.il/economy/article/hyzub7xjmx",
-    "story_key": "trump-new-tariffs-package-nov2026",
-    "title": "Trump prepares new tariff package; Wall Street reacts with sharp declines",
-    "sent_at": "2026-11-24T20:29:01.362365+00:00"
-  },
-  {
     "url": "https://www.ynet.co.il/economy/article/yokra14968898",
     "story_key": "beit-hashita-protein-salads-entry",
     "title": "אחרי כ-90 שנה: יצרנית החמוצים הישראלית נכנסת לתחום חדש ומפתיע",
@@ -598,5 +586,53 @@
     "story_key": "fabrica-lapte-brasov-frieslandcampina-romania",
     "title": "Fabrica de Lapte Brașov Signs Agreement to Take Over FrieslandCampina's Romania Operations",
     "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "nestle-cyberattack-ransom-demand",
+    "title": "Nestlé Investigates Cyberattack as Ransomware Gang Demands $80M",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/12/07/nestle-expands-african-dairy-footprint-with-chf-200-million-investment/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "nestle-africa-dairy-investment",
+    "title": "Nestlé Expands African Dairy Footprint With CHF 200 Million Investment",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/12/08/global-dairy-prices-increase-on-strong-milk-powder-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "global-dairy-prices-milk-powder-demand",
+    "title": "Global Dairy Prices Increase on Strong Milk Powder Demand",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/12/08/ornua-raises-2026-global-milk-supply-forecast-as-production-growth-tops-expectations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "ornua-2026-milk-supply-forecast",
+    "title": "Ornua Raises 2026 Global Milk Supply Forecast as Production Growth Tops Expectations",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLTF6c1ExSkVyZm1kQ3FlSF9XekZSdm8yQ2RMZjI0dzhMaU5ONnFmNWJHMXBrWC1Mb0NzRElLY25yb3RZMUtiWDl6eWx1bW1YNmN6T2wtYXB6MklqeFZvNDg4NGlITHRQMFdDbmxlT18xU1lWbVpuNGM3YldqajhoQVlDRXBuZThlMUdyWDJ0SUVXWFJEa1REcXJfM2d5VE1waUptNGIwS05rUFd0TkxSZGdmRnRnZnlTZ0NTRTg2TDdieEJzTEI3Wjh3ZHBJb2w0TEY0ZG10YmpJN1A1NmxiM3lR0gHiAUFVX3lxTE8tMXpzUTFKRXJmbWRDcWVIX1d6RlJ2bzJDZExmMjR3OExpTk42cWY1YkcxcGtYLUxvQ3NESUtjbnJvdFkxS2JYOXp5bHVtbVg2Y3pPbC1hcHoySWp4Vm80ODg0aUhMdFAwV0NubGVPXzFTWVZtWm40YzdiV2pqOGhBWUNFcG5lOGUxR3JYMnRJRVdYUkRrVERxcl8zZ3lUTXBpSm00YjBLTmtQV3ROTFJkZ2ZGdGdmeVNnQ1NFODZMN2J4QnNMQjdaOHdkcElvbDRMRjRkbXRiakk3UDU2bGIzeVE?oc=5",
+    "story_key": "brazil-coffee-price-2027-forecast-decline",
+    "title": "Coffee Prices Expected to Fall in 2027 Despite Smaller Harvest, Say Analysts",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlYzSzRvZjNFd2VzWEtnTVYxbFR0X0otSERfTkV3UVVqRXFWMlBsUVpOUHh1bENLWVhKRWtIeUNHblhXOXp6NEhFVDJCMzdmdFhYM01YR0k0eTBUQV8zRlRBUlFjajhfcF9WTXlKa2VmbnlGc29xQlRSWERIR3N4SVd1cHo3SV9lSEhjUktNQVhRejRwQVQtV1FTWjRrQ3hRcnVhTVFxeWxQeE9PV1BIUkZR?oc=5",
+    "story_key": "biedronka-uokik-fine-supplier-compensation",
+    "title": "Biedronka Paid 170 Million Zloty Fine; UOKiK Asks About 600 Million Zloty for Suppliers",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JmT21pLV91eGhwdjltYnQxTXBMTDBKM0lwb1RQU0JoSTVLQ0RIX2JjUlF0QzduOWlHaGlFZ1hHRERJeE41NzlDRWlkb0hXM0tjWWFEVFZJbFE0NnVrNDF6SGhUdzhoYkN1U3lQeEt0VHFZSlNvSW5BQXFyZ0h1THNna3U2S0lBT1dEYks4a2lrem90SjdLeDFoX0l5alA5cUl1UUMwV0ROTjFLOEE?oc=5",
+    "story_key": "romania-sugar-tax-freeze-request",
+    "title": "Romanian Soft Drinks Industry Requests Freeze on Sugar Tax",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3QxeHlXYm1KelRmVVpscTUwU09GZ3VYRXR2YTZsbkkybjN1RmJVRkpJRUN4dHhTV1Z1ZWJscmlQWTN3TDNhWGUyRHVRLWdWNnFkOVhHRmVrVGJVX1NoWk9VeExXcEQ0M2J3LUNLUFhBcW5FVDFGM2dsN2hHR2JzVUhGNVQ0QXdBUkZ4ZUs1S1k5OVp4VFlUYkFoVElRcDdoYmJCTnEyS3hFdllkZ2RNWjFQNHVPZlhObkZzbFA3UFI1ckdpSExKNklOZW5mMUNqLVRRdENmNW50RGc?oc=5",
+    "story_key": "romania-food-exports-growth-2025",
+    "title": "Romania's Food Exports Grew More Than 26% in 2025, Reaching $10.9 Billion",
+    "sent_at": "2026-12-08T21:44:22.459555+00:00"
   }
 ]
