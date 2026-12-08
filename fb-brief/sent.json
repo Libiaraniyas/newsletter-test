@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.foodnavigator.com/Article/2026/11/24/eu-launches-antitrust-probe-into-coca-cola-bottler-ccep/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "ccep-eu-antitrust-probe",
-    "title": "Coca-Cola bottler placed under EU antitrust investigation",
-    "sent_at": "2026-11-24T16:50:59.403022+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/11/24/walmart-and-target-grocery-strategies-drive-q3-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "walmart-target-grocery-q3-2026",
-    "title": "Walmart rolls back prices as Target remakes the food aisle",
-    "sent_at": "2026-11-24T16:50:59.403022+00:00"
-  },
-  {
-    "url": "https://www.dairyreporter.com/Article/2026/11/24/fonterra-lifts-milk-price-forecast-again-on-strong-china-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "fonterra-milk-price-forecast-china-demand",
-    "title": "Fonterra lifts milk price forecast again on strong China demand",
-    "sent_at": "2026-11-24T16:50:59.403022+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2xxQ25TT0NVTzZacEI4R1JNX3ZvZlBMSnVud0tWdzlxanRWU0Z3bTNRVmVZZUZoQzJ0OHdyNDduVTM4WVdtYVN6Und1V1JwdXZpU19qSmhheTBHUUtlUjNPQzhhQ0hKSDZGS1VqWlowamJMeXlZaG9qczVHRW1XSS1FeXFZMzAzcGZpeVMwd3N2bVlBUDcweDhobkVGaDBoZmc?oc=5",
-    "story_key": "verlinvest-oatly-stake-increase",
-    "title": "Verlinvest increases Oatly stake as China Resources prepares to exit",
-    "sent_at": "2026-11-24T16:50:59.403022+00:00"
-  },
-  {
-    "url": "https://www.themarker.com/wallstreet/2026-11-24/ty-article/000001a2-0de9-d8a8-afea-1df9152d0000",
-    "story_key": "trump-new-tariffs-package-nov2026",
-    "title": "דיווח: ממשל טראמפ יציג חבילת מכסים נרחבת חדשה",
-    "sent_at": "2026-11-24T16:50:59.403022+00:00"
-  },
-  {
     "url": "https://www.dairyreporter.com/Article/2026/11/23/saputo-to-invest-600-million-to-target-fast-expanding-dairy-categories/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "saputo-600m-dairy-capacity-expansion",
     "title": "Saputo to invest $600 million to target fast-expanding dairy categories",
@@ -580,5 +550,53 @@
     "story_key": "onsk-horeca-acquisition-denmark",
     "title": "Denmark's Ønsk Forges New Horeca Business with Acquisition",
     "sent_at": "2026-12-07T18:09:34.565738+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "nestle-cyberattack-ransom-demand",
+    "title": "Nestlé Investigates Cyberattack Amid $80M Ransom Claim",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.confectionerynews.com/Article/2026/12/08/barry-callebaut-appoints-philippe-huet-to-lead-global-cocoa-amid-market-turmoil/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "barry-callebaut-huet-cocoa-lead",
+    "title": "Barry Callebaut Appoints Industry Heavyweight as Cocoa Pressures Mount",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/Hershey-ice-cream-minority-stake-private-equity/876536/",
+    "story_key": "hershey-hershey-creamery-stake",
+    "title": "Hershey Takes Minority Stake in Unrelated Ice Cream Maker Hershey Creamery",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/heineken-usa-ceo-lagunitas/876655/",
+    "story_key": "heineken-usa-lagunitas-restructure",
+    "title": "Heineken Restructures US Business",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/General-mills-protein-cheerios-shake-wheaties/876442/",
+    "story_key": "general-mills-cheerios-protein-shakes",
+    "title": "Cheerios Goes From Box to Bottle With Cereal Protein Shakes",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "eu-china-ingredient-supply-risk",
+    "title": "China's Grip on Food Ingredient Supply: How Vulnerable Is Europe?",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://www.ynet.co.il/economy/article/s163wfsx7g",
+    "story_key": "sol-tam-private-label-appliances",
+    "title": "מיישרת קו עם המתחרות: סולתם החלה למכור מכשירי חשמל",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRk9JcmgwUWgxT1NTY3lZWTlnZGRzMTNQb0FXcTlXQ1NsTGtxc3psMzVWMENhMzg1c0tKWUxvZ0NXNF96Vk9hZWlJRUduaTA4NDVjeXEzTnVDZFhaS0dMSFk5akJxVXlTMGFfaHNiZ3NZb2M4MFN6ZEhMU3VhMXBOR2Fxc21nTHRMZURVRF9ZLTN0azBCRzFfMUFuaTV4UlJ1bkN5X1FZUlFTbnBYbHR2OURNek9hZi1uY3lOY0N1eW1vSzdfYzRHS3VjX2JkZkJyUEVNZ0MtRnA?oc=5",
+    "story_key": "fabrica-lapte-brasov-frieslandcampina-romania",
+    "title": "Fabrica de Lapte Brașov Signs Agreement to Take Over FrieslandCampina's Romania Operations",
+    "sent_at": "2026-12-08T17:33:03.374517+00:00"
   }
 ]
