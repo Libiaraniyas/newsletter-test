@@ -102,16 +102,6 @@
       "added_at": "2026-12-02T14:40:38.133398+00:00"
     },
     {
-      "url": "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/",
-      "title": "Brazil: Mondelēz Launches Lacta Biscoff with Digital-First Rollout",
-      "summary": "Mondelēz Brasil is launching a Lacta chocolate with Lotus Biscoff, selling online and via retail media in December before reaching stores in January. Prompted by growing online demand from Brazilians for the Belgian biscuit, it is the company's biggest chocolate bet for next year.",
-      "category": "market",
-      "story_key": "mondelez-biscoff-lacta-brazil-partnership",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Renata-Vieira-3-_-Creditos_-Claudio-Belli.jpg",
-      "month": "2026-11",
-      "added_at": "2026-12-09T20:43:17.468Z"
-    },
-    {
       "url": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
       "title": "Nestlé Confirms Hackers Stole Employee, Consumer and Partner Data",
       "summary": "Nestlé confirmed a cyberattack exposed sensitive employee, consumer and partner data, though operations remain unaffected and the scale and culprits are unknown. The article says the breach could prompt a wider cybersecurity review, with possible regulatory or financial consequences yet to be seen.",
@@ -130,16 +120,6 @@
       "image": "https://www.foodmanufacture.co.uk/resizer/v2/DDVNQWCP5NA6NCTORTXJWOV2QM.jpg?auth=e9739e023da72cc0ee552da632ded698f862d82ff8231d062f33f74a6a9d89d8&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
-      "title": "Hain Celestial Flags Going Concern Risk Without Creditor Deal",
-      "summary": "Hain Celestial warned in an SEC filing that it may not continue as a going concern unless it reaches an agreement with creditors. It listed bankruptcy, a wind-down or liquidation among possible options.",
-      "category": "market",
-      "story_key": "hain-celestial-going-concern",
-      "image": "https://www.just-food.com/wp-content/uploads/sites/28/2021/04/JF.png",
-      "month": "2026-11",
-      "added_at": "2026-12-02T14:40:38.133398+00:00"
     },
     {
       "url": "https://www.ynet.co.il/economy/article/b1ua99eafg",
@@ -185,7 +165,6 @@
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
     "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
-    "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
@@ -204,13 +183,10 @@
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/": "Market Dynamics",
     "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/": "Market Dynamics",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/": "Market Dynamics",
-    "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/": "Market Dynamics",
     "https://www.ynet.co.il/economy/article/b1ua99eafg": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation"
   },
-  "hidden": [
-    "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/"
-  ],
-  "updated_at": "2026-12-10T14:23:24.416Z"
+  "hidden": [],
+  "updated_at": "2026-12-10T14:24:04.754Z"
 }
