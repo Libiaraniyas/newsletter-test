@@ -1,13 +1,4 @@
 {
-  "8c8e994cc9": {
-    "url": "https://www.themarker.com/wallstreet/2026-10-23/ty-article-live/000001a1-525b-d9e4-a1bd-575b1cd10000",
-    "title": "דאו ג'ונס נסוג בכ-1%; מחיר הנפט מזנק",
-    "summary": "חוזי נפט ברנט עלו ב-3.5% ל-117 דולר לחבית על רקע מתיחות גיאופוליטית, כשמדדי מניות מרכזיים באירופה ובארה\"ב נסוגים ומדדי מנהלי הרכש מצביעים על האטה.",
-    "category": "macro",
-    "story_key": "oil-price-spike-geopolitical-oct2026",
-    "month": "2026-09",
-    "image": "https://img.haarets.co.il/bs/000001a1-525b-d9e4-a1bd-575b1cd10000/35/6a/9a48a16842c4927468bfabbed9b6/884722.jpg?&width=1200&height=630&cmsprod"
-  },
   "78eb8b21b3": {
     "url": "https://www.foodnavigator.com/Article/2026/10/23/high-protein-trend-will-not-last-forever/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "High protein won’t last forever",
@@ -2592,5 +2583,14 @@
     "story_key": "bunge-romania-grain-oilseed-purchases-2026",
     "month": "2026-11",
     "image": "https://static.revistaprogresiv.ro/uploads/2026/12/Cristian-Mihailescu_Director-General-Bunge-in-Romania_2-002.webp"
+  },
+  "6f70266655": {
+    "url": "https://www.themarker.com/consumer/2026-12-09/ty-article/.premium/000001a2-5bc9-ddd5-afe6-5bdb31d30000",
+    "title": "קרפור לא עמדה בתשלומים לדיפלומט, ונותרה לשבועיים בלי סחורה חדשה של אוראו, מילקה וסכיני ג'ילט",
+    "summary": "רשת קרפור ישראל לא עמדה בתשלומים לספקית דיפלומט, שחסמה הזמנות למשך שבועיים עד שהתשלום הוסדר, מה שהותיר את הרשת ללא מוצרים כמו אוראו, מילקה וסכיני ג'ילט. העיכוב נובע לפי הערכות מבעיות בתזרים המזומנים של קרפור.",
+    "category": "mna",
+    "story_key": "carrefour-israel-diplomat-payment-crisis",
+    "month": "2026-11",
+    "image": "https://img.haarets.co.il/bs/000001a2-5bc9-ddd5-afe6-5bdb31d30000/60/5c/740bca9240aaa9fc8e5ac5de39ee/421805-2.jpg?precrop=2400,1395,x0,y17&width=1200&height=630&cmsprod"
   }
 }
