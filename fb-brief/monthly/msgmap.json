@@ -2358,5 +2358,53 @@
     "story_key": "carrefour-israel-diplomat-payment-crisis",
     "category": "mna",
     "sent_at": "2026-12-10T00:35:26.580105+00:00"
+  },
+  "3EB0914B08377C0F04E753": {
+    "url": "https://www.canalrural.com.br/agricultura/funcafe-completa-40-anos-e-reforca-papel-no-financiamento-da-cafeicultura/",
+    "title": "Funcafé Turns 40, Reinforcing Its Role in Financing Coffee Farming",
+    "summary": "Brazil's Funcafé fund, which provides credit lines for coffee farming investment and production costs, marked its 40th anniversary, underscoring its ongoing role in financing the country's coffee sector.",
+    "story_key": "brazil-funcafe-40th-anniversary",
+    "category": "macro",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB0246B0B468364DB54ED": {
+    "url": "https://www.agrolink.com.br/noticias/exportacoes-de-cafe-crescem-22-3--em-novembro_522132.html",
+    "title": "Brazilian Coffee Exports Grow 22.3% in November",
+    "summary": "Brazil's coffee exports rose 22.3% year-over-year in November, according to industry data.",
+    "story_key": "brazil-coffee-exports-november-22pct",
+    "category": "market",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB0FF5C99AA0671CD3B39": {
+    "url": "https://www.radio96fmns.com.br/noticia/el-nino-ameaca-safra-de-cafe-202728-e-preocupa-produtores-com-risco-de-estiagem-kf54894",
+    "title": "El Niño Threatens 2027/28 Coffee Crop, Worrying Producers Over Drought Risk",
+    "summary": "Brazilian coffee producers are concerned that an El Niño pattern could bring summer drought risk to the 2027/28 crop.",
+    "story_key": "brazil-elnino-2027-28-crop-risk",
+    "category": "macro",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB0DAC5B3A28F7A204DDA": {
+    "url": "https://braziljournal.com/breaking-cosan-vende-10-da-rumo-a-cofco-por-r-3-4-bilhoes",
+    "title": "Cosan Sells 10% of Rumo to COFCO for R$3.4 Billion",
+    "summary": "Cosan agreed to sell a 10% stake in logistics operator Rumo to Chinese agribusiness giant COFCO for R$3.4 billion.",
+    "story_key": "cosan-rumo-cofco-stake-sale",
+    "category": "mna",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB068D3F934E0E545F871": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html",
+    "title": "Snack Sales Fall More Than 8%, Giant Fights for Profitability",
+    "summary": "A major snack producer reported a sales decline of more than 8% and is working to restore profitability amid tough market conditions.",
+    "story_key": "poland-snack-giant-sales-decline",
+    "category": "market",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB0B5C72C2C1EF5045517": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/siec-dyskontow-planuje-duza-ekspansje-w-polsce-do-2028-roku-chce-miec-1000-sklepow,296407.html",
+    "title": "Discount Chain Plans Major Expansion in Poland, Targeting 1,000 Stores by 2028",
+    "summary": "A discount retail chain operating in Poland announced plans to expand to 1,000 stores by 2028.",
+    "story_key": "poland-discounter-1000-stores-2028",
+    "category": "market",
+    "sent_at": "2026-12-10T05:25:20.161040+00:00"
   }
 }

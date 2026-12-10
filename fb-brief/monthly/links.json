@@ -1,56 +1,4 @@
 {
-  "78eb8b21b3": {
-    "url": "https://www.foodnavigator.com/Article/2026/10/23/high-protein-trend-will-not-last-forever/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "High protein won’t last forever",
-    "summary": "The high protein trend has spread across nearly every corner of the food industry, but trends come and go. Food companies are being urged to prepare for a time when the trend is no longer so dominant.",
-    "category": "tech",
-    "story_key": "high-protein-trend-peak-warning",
-    "month": "2026-09",
-    "image": "https://www.foodnavigator.com/resizer/v2/4IY66GPVUBARNNHYTVU7CET2S4.jpg?auth=4e547698f9f9f50c7fe52537be9f6661568b51c195de5c9ce3752fc56c7a5b16&width=1200&height=630&smart=true"
-  },
-  "d548fab970": {
-    "url": "https://www.foodnavigator.com/Article/2026/10/23/nestle-to-close-solon-factory-amid-manufacturing-consolidation-drive/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Nestlé factory closure signals new era of industry consolidation",
-    "summary": "Nestlé's Solon, Ohio factory closure reflects a wider industry trend toward consolidating production and improving manufacturing efficiency amid changing consumer demand.",
-    "category": "mna",
-    "story_key": "nestle-ohio-factory-closure",
-    "month": "2026-09",
-    "image": "https://www.foodnavigator.com/resizer/v2/WUE6ZCRIUZH65ECFGYVW3MBNRQ.jpg?auth=7c8e99280a0e961472d26c6041eddfd62ea028a8f52b647e83ca40899de04bf2&width=1200&height=630&smart=true"
-  },
-  "7e7eb1a1ae": {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY1BXLXpsOFV2Z29wTjBYcmFEQmowNDJvalBSRkJTZ2RKeWtHWDVPa0FyakZ0MVdxQldIak05a2RrbGs3a1BTM3ZZRER4SmFGdFFoVmpvcVdxRUFMTlJJVDZTVnZDMEs5QzVLV1FHMzdCVk9qMmhfZWFmbjhxNEFNNDR1Sng1bXpfbXgyOXg0VVdZTy1ZOG1Ya3pn?oc=5",
-    "title": "Keurig faces jury trial in long-running coffee pod antitrust case",
-    "summary": "Keurig is heading to a jury trial in a long-running antitrust case concerning its coffee pod business practices.",
-    "category": "mna",
-    "story_key": "keurig-pod-antitrust-jury-trial",
-    "month": "2026-09"
-  },
-  "7c549000e6": {
-    "url": "https://www.fooddive.com/news/Nestle-turnaround-ceo-frozen-coffee-snacking/833742/",
-    "title": "Nestlé turnaround taking shape a year after new CEO",
-    "summary": "Nestlé CEO Philipp Navratil said innovations and category divestitures have helped improve performance in key markets like North America, though he remains \"not satisfied\" overall.",
-    "category": "mna",
-    "story_key": "nestle-q3-2026-turnaround",
-    "month": "2026-09"
-  },
-  "b0e5f02599": {
-    "url": "https://www.dairyreporter.com/Article/2026/10/25/us-dairy-industry-investing-15bn-in-new-processing-capacity-across-23-states/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "US dairy industry invests $15bn in new processing capacity across 23 states",
-    "summary": "The US dairy industry is investing $15 billion in new processing capacity across 23 states, according to a new report.",
-    "category": "macro",
-    "story_key": "us-dairy-15bn-processing-investment",
-    "month": "2026-09",
-    "image": "https://www.dairyreporter.com/resizer/v2/LLYHTBZCO5FL3ERQJL4HSGVEH4.jpg?auth=1b0e1d06f560cdfd66f8036e1a8c745153b7a5f3e9d80bc12365a0ae0b691ca9&width=1200&height=630&smart=true"
-  },
-  "6164b7b286": {
-    "url": "https://www.themarker.com/markets/2026-10-26/ty-article/.premium/000001a1-7751-d222-a3e3-7f7939e60000",
-    "title": "רגע לפני הבחירות: שטראוס בהימור של 2 מיליארד שקל על השוק המקומי",
-    "summary": "שטראוס מתכננת להשקיע 2 מיליארד שקל בפעילות בישראל — בתשתיות, במפעלים ובשרשרת האספקה, בדגש על הגדלת קיבולת הייצור במחלבות. החברה שואפת לצמיחה ממוצעת של 7%-9% בשנה, ומניית שטראוס נופלת 7% בין היתר על רקע תוצאות הבחירות בברזיל.",
-    "category": "mna",
-    "story_key": "strauss-israel-2bn-investment-brazil-elections",
-    "month": "2026-09",
-    "image": "https://img.haarets.co.il/bs/000001a1-7751-d222-a3e3-7f7939e60000/8d/bc/401d6a6b4343ba6d4ce21ca40b0d/601966.jpg?precrop=2400,1395,x0,y190&width=1200&height=630&cmsprod"
-  },
   "279cff1a9e": {
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlpySTBiZEJLOGxzS3FFQ1pGSVJnY3R2d2hkelZLaWJkYXJ0aE5HUXA0bGpPYm5FcUNURXp2ZUExNGw1OWczWWFaM3lOSmpTci1DVzRXQXotWFdxSXd0SWlLbnNXUzd2TGw4YWMyT2Vrc08xdWVsYWF1NmRWTElqalBXcFo3bjFqSWpjX2JmelIzLTN6MTV0WkRTQXZPVHRsMlEtQm14Vk52SmJFWC1hWWVpVlJWSHlMNXhfWlRBeF9wRTJFZnc4VVdJUFljaXhH?oc=5",
     "title": "Sugar, coffee drop more than 4% as Brazil's real slumps on Lula win",
@@ -2592,5 +2540,59 @@
     "story_key": "carrefour-israel-diplomat-payment-crisis",
     "month": "2026-11",
     "image": "https://img.haarets.co.il/bs/000001a2-5bc9-ddd5-afe6-5bdb31d30000/60/5c/740bca9240aaa9fc8e5ac5de39ee/421805-2.jpg?precrop=2400,1395,x0,y17&width=1200&height=630&cmsprod"
+  },
+  "f73becb5e7": {
+    "url": "https://www.canalrural.com.br/agricultura/funcafe-completa-40-anos-e-reforca-papel-no-financiamento-da-cafeicultura/",
+    "title": "Funcafé Turns 40, Reinforcing Its Role in Financing Coffee Farming",
+    "summary": "Brazil's Funcafé fund, which provides credit lines for coffee farming investment and production costs, marked its 40th anniversary, underscoring its ongoing role in financing the country's coffee sector.",
+    "category": "macro",
+    "story_key": "brazil-funcafe-40th-anniversary",
+    "month": "2026-11",
+    "image": "https://imagens-cdn.canalrural.com.br/2026/12/mapa-e-embratur-articulam-acoes-para-os-300-anos-do-cafe-no-brasil-1200x630.webp"
+  },
+  "30065a140b": {
+    "url": "https://www.agrolink.com.br/noticias/exportacoes-de-cafe-crescem-22-3--em-novembro_522132.html",
+    "title": "Brazilian Coffee Exports Grow 22.3% in November",
+    "summary": "Brazil's coffee exports rose 22.3% year-over-year in November, according to industry data.",
+    "category": "market",
+    "story_key": "brazil-coffee-exports-november-22pct",
+    "month": "2026-11",
+    "image": "https://www.agrolink.com.br/upload/imagens-resizes/8107a2377a3e4c2e9618baa64ea745d6_1200x630.jpg"
+  },
+  "7c607d95c0": {
+    "url": "https://www.radio96fmns.com.br/noticia/el-nino-ameaca-safra-de-cafe-202728-e-preocupa-produtores-com-risco-de-estiagem-kf54894",
+    "title": "El Niño Threatens 2027/28 Coffee Crop, Worrying Producers Over Drought Risk",
+    "summary": "Brazilian coffee producers are concerned that an El Niño pattern could bring summer drought risk to the 2027/28 crop.",
+    "category": "macro",
+    "story_key": "brazil-elnino-2027-28-crop-risk",
+    "month": "2026-11",
+    "image": "https://cdrchsokraluedvsmsic.supabase.co/storage/v1/object/public/sm-conteudos/news2/final/6f1ad89e730c46ba38a98f585a9b9bce0a1d441a-site.jpg"
+  },
+  "aebff8477f": {
+    "url": "https://braziljournal.com/breaking-cosan-vende-10-da-rumo-a-cofco-por-r-3-4-bilhoes",
+    "title": "Cosan Sells 10% of Rumo to COFCO for R$3.4 Billion",
+    "summary": "Cosan agreed to sell a 10% stake in logistics operator Rumo to Chinese agribusiness giant COFCO for R$3.4 billion.",
+    "category": "mna",
+    "story_key": "cosan-rumo-cofco-stake-sale",
+    "month": "2026-11",
+    "image": "https://codex-braziljournal.codexcdn.net/assets/asmdLlKNEmoH6Tute.png?width=800&height=420&quality=85&resize=fill"
+  },
+  "182a5cca23": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html",
+    "title": "Snack Sales Fall More Than 8%, Giant Fights for Profitability",
+    "summary": "A major snack producer reported a sales decline of more than 8% and is working to restore profitability amid tough market conditions.",
+    "category": "market",
+    "story_key": "poland-snack-giant-sales-decline",
+    "month": "2026-11",
+    "image": "https://pliki.portalspozywczy.pl/i/20/70/27/207027_r2_940.jpg"
+  },
+  "e4abf5d6c5": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/siec-dyskontow-planuje-duza-ekspansje-w-polsce-do-2028-roku-chce-miec-1000-sklepow,296407.html",
+    "title": "Discount Chain Plans Major Expansion in Poland, Targeting 1,000 Stores by 2028",
+    "summary": "A discount retail chain operating in Poland announced plans to expand to 1,000 stores by 2028.",
+    "category": "market",
+    "story_key": "poland-discounter-1000-stores-2028",
+    "month": "2026-11",
+    "image": "https://pliki.portalspozywczy.pl/i/20/70/08/207008_r2_940.jpg"
   }
 }
