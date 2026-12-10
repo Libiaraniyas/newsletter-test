@@ -2,22 +2,22 @@
   "month": "2026-11",
   "added": [
     {
+      "url": "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/",
+      "title": "Ivory Coast Cocoa Arrivals Slump on El Niño Drought, Raising Risk of Contract Defaults",
+      "summary": "El Niño-induced drought conditions are significantly reducing cocoa arrivals in Ivory Coast, the world's largest cocoa producer, creating potential systemic risk across global commodity futures markets and supply chain obligations. This supply disruption threatens price volatility and financial exposure for confectionery manufacturers and derivative traders heavily reliant on West African cocoa production.",
+      "category": "macro",
+      "story_key": "",
+      "image": "",
+      "month": "2026-11",
+      "added_at": "2026-12-10T10:44:44.102Z"
+    },
+    {
       "url": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
       "title": "Grocery Prices Jump in October as Food Affordability Remains Political Flashpoint",
       "summary": "Sustained price inflation in grocery channels continues to amplify consumer purchasing power erosion and food affordability discourse, creating political and retail pressure on pricing strategies. This macro dynamic compounds competitive intensity and forces retailers and brands to balance margin protection with volume retention.",
       "category": "macro",
       "story_key": "us-cpi-october-rate-hike-expectations",
       "image": "https://www.foodnavigator.com/resizer/v2/A3GYHCHRUBH7PMVVKQ5YNFRUP4.png?auth=2f3397e947fb28f762dd0650614f03bbb2baf9da7d8586d5925f4f58b9287183&width=1200&height=630&smart=true",
-      "month": "2026-11",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
-      "title": "Rice Crisis: Kellogg's Changes Recipes of Iconic Cereals",
-      "summary": "Kellogg's reformulation response to rice supply constraints reflects commodity input volatility's impact on established product formulas and highlights supply chain vulnerability in grain-dependent categories. This strategic adaptation underscores the tension between cost management and brand equity preservation during commodity disruptions.",
-      "category": "macro",
-      "story_key": "kelloggs-rice-crisis-reformulation",
-      "image": "https://www.foodnavigator.com/resizer/v2/P27C7FCFZJCNFOLNOFJCOZMGLA.jpg?auth=b2837ade85d5dfd5977cf0217c36aab9ed4c5ec3db3dfb6f6b380ad8f94876bf&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
@@ -52,16 +52,6 @@
       "added_at": "2026-12-03T09:03:01.092Z"
     },
     {
-      "url": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
-      "title": "Coca-Cola HBC Completes $2.6bn Acquisition of Coca-Cola Beverages Africa",
-      "summary": "The major consolidation transaction strengthens Coca-Cola HBC's African market position and signals accelerated M&A activity within African beverage distribution and production infrastructure. This strategic integration addresses scale requirements in emerging African markets and centralizes Coca-Cola's regional bottling operations.",
-      "category": "mna",
-      "story_key": "coca-cola-hbc-africa-acquisition-complete",
-      "image": "https://www.foodnavigator.com/resizer/v2/GJVWMBTMOZDBFJAZRL7GJITMII.jpg?auth=ba50747a3953e5a88fe1e4111eb140b324848c4f73f810e11d51ba09929badfa&width=1200&height=630&smart=true",
-      "month": "2026-11",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
       "url": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
       "title": "Hershey Acquires Built Brands for $2.8B to Expand Protein Bar Portfolio",
       "summary": "Hershey's acquisition of Built Brands signals strategic growth in the high-margin protein bar segment, capitalizing on sustained consumer demand for functional snacking and diversifying beyond traditional confectionery. This $2.8B deal strengthens Hershey's competitive positioning in the rapidly expanding health-focused food category.",
@@ -72,14 +62,34 @@
       "added_at": "2026-12-03T20:49:24.504Z"
     },
     {
-      "url": "https://www.ynet.co.il/economy/article/s1va0gjagl",
-      "title": "Competition from Mutti and Local Agricultural Impact: Tnuva Considers Importing Tomato Preserves",
-      "summary": "Tnuva's potential import strategy reflects intensifying competitive pressure from established European brands in Israel's tomato products market and suggests structural challenges in domestic agricultural economics. This strategic shift may signal changing sourcing paradigms and margin pressures in the local processing industry.",
-      "category": "market",
-      "story_key": "tnuva-tomato-cans-import-consideration",
-      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/18/H10o7QoCfg/H10o7QoCfg_0_375_2000_1126_0_large.jpg",
+      "url": "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
+      "title": "Coca-Cola HBC Completes $2.6bn Acquisition of Coca-Cola Beverages Africa",
+      "summary": "The major consolidation transaction strengthens Coca-Cola HBC's African market position and signals accelerated M&A activity within African beverage distribution and production infrastructure. This strategic integration addresses scale requirements in emerging African markets and centralizes Coca-Cola's regional bottling operations.",
+      "category": "mna",
+      "story_key": "coca-cola-hbc-africa-acquisition-complete",
+      "image": "https://www.foodnavigator.com/resizer/v2/GJVWMBTMOZDBFJAZRL7GJITMII.jpg?auth=ba50747a3953e5a88fe1e4111eb140b324848c4f73f810e11d51ba09929badfa&width=1200&height=630&smart=true",
       "month": "2026-11",
-      "added_at": "2026-12-02T15:00:36.332855+00:00"
+      "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html",
+      "title": "Mondelez Divests French Bakery and Cereal Bars Portfolio",
+      "summary": "Mondelez's divestment of its French bakery and cereal bars business signals a strategic portfolio rationalization focused on higher-margin categories and core markets. This move reflects shifting consumer preferences and the company's effort to optimize capital allocation toward more profitable segments.",
+      "category": "mna",
+      "story_key": "",
+      "image": "",
+      "month": "2026-11",
+      "added_at": "2026-12-10T10:24:07.870Z"
+    },
+    {
+      "url": "https://en.globes.co.il/en/article-1001566632#utm_source=RSS",
+      "title": "Leumi Partners Signs MOU to Acquire 10% Stake in Tnuva",
+      "summary": "Bank Leumi's investment arm is positioning itself in Israel's largest food company through a significant minority stake acquisition, signaling renewed financial sector interest in consolidating control within the country's food retail and production landscape.",
+      "category": "market",
+      "story_key": "tnuva-bright-food-stake-sale-12b",
+      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1719135225/direct/9a1c1ce4-ff89-4064-b221-025e85db0699_lmocz6.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-07T19:29:03.529Z"
     },
     {
       "url": "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
@@ -92,22 +102,32 @@
       "added_at": "2026-12-02T14:40:38.133398+00:00"
     },
     {
+      "url": "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/",
+      "title": "Brazil: Mondelez Launches Biscoff Brand Through Lacta Partnership",
+      "summary": "Mondelez's entry into the Brazilian market via the established Lacta platform represents a strategic expansion of the premium biscuit category in Latin America's largest economy, leveraging local distribution capabilities to capture growing demand for international snacking brands.",
+      "category": "market",
+      "story_key": "mondelez-biscoff-lacta-brazil-partnership",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Renata-Vieira-3-_-Creditos_-Claudio-Belli.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-09T20:43:17.468Z"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
+      "title": "Nestlé Confirms Data Breach in Cyberattack",
+      "summary": "Nestlé has disclosed a significant cybersecurity incident resulting in the theft of sensitive data, highlighting escalating risks to major food corporations' operational and intellectual property security. This breach underscores the critical need for enhanced cybersecurity investment across the food and beverage sector.",
+      "category": "market",
+      "story_key": "",
+      "image": "",
+      "month": "2026-11",
+      "added_at": "2026-12-10T10:26:03.107Z"
+    },
+    {
       "url": "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
       "title": "PepsiCo to Cut 1,000 Jobs as North America Woes Continue",
       "summary": "PepsiCo's workforce reduction underscores persistent profitability headwinds in North America's beverage and snacking segments amid consumer demand softness and competitive intensity. This cost-reduction initiative signals management's acknowledgment of structural market challenges and margin recovery imperatives.",
       "category": "market",
       "story_key": "pepsico-na-layoffs-1000-restructuring",
       "image": "https://www.foodmanufacture.co.uk/resizer/v2/DDVNQWCP5NA6NCTORTXJWOV2QM.jpg?auth=e9739e023da72cc0ee552da632ded698f862d82ff8231d062f33f74a6a9d89d8&width=1200&height=630&smart=true",
-      "month": "2026-11",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
-      "title": "Keurig Dr Pepper Flags Slower Fourth-Quarter Coffee Profits as Shoppers Trade Down",
-      "summary": "KDP's profit guidance reduction reflects accelerating consumer downtrading behavior in coffee categories during inflationary periods, pressuring premium and mid-tier brand economics. This market dynamic signals vulnerability of non-essential premium positioning and intensifying value-segment competition.",
-      "category": "market",
-      "story_key": "keurig-dr-pepper-q4-coffee-trade-down",
-      "image": "",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
     },
@@ -150,108 +170,47 @@
       "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://en.globes.co.il/en/article-1001566632#utm_source=RSS",
-      "title": "Leumi Partners signs MOU to buy 10% Tnuva stake",
-      "summary": "Leumi Partners will invest NIS 1.2 billion to acquire a 10% stake in Tnuva from Bright Food ahead of a planned IPO, valuing the company at NIS 12 billion.",
-      "category": "mna",
-      "story_key": "tnuva-bright-food-stake-sale-12b",
-      "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1719135225/direct/9a1c1ce4-ff89-4064-b221-025e85db0699_lmocz6.jpg",
-      "month": "2026-11",
-      "added_at": "2026-12-07T19:29:03.529Z"
-    },
-    {
-      "url": "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/",
-      "title": "Mondelez Brings Biscoff to Brazil in Unprecedented Partnership with Lacta",
-      "summary": "Mondelez is launching a Biscoff-flavored product line in Brazil through a new partnership with its local chocolate brand Lacta.",
-      "category": "mna",
-      "story_key": "mondelez-biscoff-lacta-brazil-partnership",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Renata-Vieira-3-_-Creditos_-Claudio-Belli.jpg",
-      "month": "2026-11",
-      "added_at": "2026-12-09T20:43:17.468Z"
-    },
-    {
-      "url": "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html",
-      "title": "Snack Sales Fall More Than 8%, Giant Fights for Profitability",
-      "summary": "A major snack producer reported a sales decline of more than 8% and is working to restore profitability amid tough market conditions.",
-      "category": "market",
-      "story_key": "poland-snack-giant-sales-decline",
-      "image": "https://pliki.portalspozywczy.pl/i/20/70/27/207027_r2_940.jpg",
-      "month": "2026-11",
-      "added_at": "2026-12-10T05:46:59.189Z"
-    },
-    {
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html",
-      "title": "Mondelez's Multi-Million Portfolio Shift: Unloads French Bakery and Cereal Bars Business",
-      "summary": "",
-      "category": "macro",
-      "story_key": "",
-      "image": "",
-      "added_at": "2026-12-10T10:24:07.870Z"
-    },
-    {
-      "url": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
-      "title": "Nestlé confirms hackers stole sensitive data in cyberattack",
-      "summary": "",
-      "category": "macro",
-      "story_key": "",
-      "image": "",
-      "added_at": "2026-12-10T10:26:03.107Z"
-    },
-    {
-      "url": "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/",
-      "title": "Ivory Coast cocoa arrivals slump on El Niño drought, raising risk of contract defaults",
-      "summary": "",
-      "category": "macro",
-      "story_key": "",
-      "image": "",
-      "added_at": "2026-12-10T10:44:44.102Z"
     }
   ],
   "starred": [
+    "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
     "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
+    "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
+    "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html",
+    "https://en.globes.co.il/en/article-1001566632#utm_source=RSS",
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
+    "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/",
+    "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
-    "https://en.globes.co.il/en/article-1001566632#utm_source=RSS",
-    "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/",
-    "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html",
-    "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
-    "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
   ],
   "category_names": {},
   "category_overrides": {
+    "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
-    "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/": "M&A and Divestitures",
     "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/": "M&A and Divestitures",
+    "https://www.foodnavigator.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/": "M&A and Divestitures",
+    "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html": "M&A and Divestitures",
+    "https://en.globes.co.il/en/article-1001566632#utm_source=RSS": "Market Dynamics",
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/": "Market Dynamics",
+    "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/": "Market Dynamics",
+    "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/": "Market Dynamics",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/": "Market Dynamics",
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/": "Market Dynamics",
     "https://www.ynet.co.il/economy/article/b1ua99eafg": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation",
-    "https://en.globes.co.il/en/article-1001566632#utm_source=RSS": "Market Dynamics",
-    "https://exame.com/insight/mondelez-busca-na-belgica-a-inspiracao-para-acelerar-uma-de-suas-principais-categorias/p/": "Market Dynamics",
-    "https://finance.yahoo.com/markets/stocks/articles/mondelezs-multi-million-portfolio-shift-111648659.html": "M&A and Divestitures",
-    "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/": "Market Dynamics"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation"
   },
-  "hidden": [
-    "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
-    "https://www.ynet.co.il/economy/article/s1va0gjagl",
-    "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html",
-    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/"
-  ],
-  "updated_at": "2026-12-10T10:44:46.580Z"
+  "hidden": [],
+  "updated_at": "2026-12-10T10:45:57.802Z"
 }
