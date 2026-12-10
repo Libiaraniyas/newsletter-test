@@ -174,7 +174,6 @@
   ],
   "starred": [
     "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/",
-    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
@@ -194,7 +193,6 @@
   "category_names": {},
   "category_overrides": {
     "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/": "Macro Environment",
-    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
@@ -211,6 +209,8 @@
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation"
   },
-  "hidden": [],
-  "updated_at": "2026-12-10T12:13:00.012Z"
+  "hidden": [
+    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/"
+  ],
+  "updated_at": "2026-12-10T12:21:55.425Z"
 }
