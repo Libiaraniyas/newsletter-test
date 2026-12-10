@@ -2,14 +2,14 @@
   "month": "2026-11",
   "added": [
     {
-      "url": "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/",
-      "title": "Ivory Coast Cocoa Arrivals Slump on El Niño Drought, Raising Risk of Contract Defaults",
-      "summary": "Cocoa arrivals in Ivory Coast, the world's largest cocoa producer, have slumped due to El Niño-induced drought, raising the risk of contract defaults.",
+      "url": "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/",
+      "title": "Cocoa Prices Rise to 2.5-Week Highs on Smaller Ivory Coast Shipments",
+      "summary": "March ICE NY cocoa rose 2.08% and ICE London cocoa closed up 0.73% after Ivory Coast government data showed farmers delivered 53,748 MT of cocoa to ports in the week ended November 22, down from 102,112 MT a year earlier. Ivory Coast cocoa port arrivals for the 2026/27 season to date (Oct 1 through Nov 22) fell 47% year on year to 330,843 MT.",
       "category": "macro",
       "story_key": "",
       "image": "",
       "month": "2026-11",
-      "added_at": "2026-12-10T10:44:44.102Z"
+      "added_at": "2026-12-10T11:49:03.583Z"
     },
     {
       "url": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
@@ -173,7 +173,7 @@
     }
   ],
   "starred": [
-    "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/",
+    "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316",
@@ -193,7 +193,7 @@
   ],
   "category_names": {},
   "category_overrides": {
-    "https://www.reuters.com/business/energy/ivory-coast-cocoa-arrivals-slump-el-nio-drought-raising-risk-contract-defaults-2026-12-10/": "Macro Environment",
+    "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316": "Macro Environment",
@@ -212,5 +212,5 @@
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation"
   },
   "hidden": [],
-  "updated_at": "2026-12-10T11:36:30.426Z"
+  "updated_at": "2026-12-10T11:49:03.583Z"
 }
