@@ -12,14 +12,14 @@
       "added_at": "2026-12-10T11:49:03.583Z"
     },
     {
-      "url": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
-      "title": "US Grocery Prices Jump in October as Affordability Stays Political Flashpoint",
-      "summary": "US grocery prices rose 0.4% in October after three flat months, led by a 1% jump in snack prices, which FMI linked to rising energy costs reaching the shelf. The data came days after Democrats won Congress partly on promises to lower grocery prices.",
+      "url": "https://coffeegeek.co/news/eu-deforestation-regulation-coffee",
+      "title": "EU Deforestation Rules Reach Coffee on December 30, 2026",
+      "summary": "The EU Deforestation Regulation applies to coffee from December 30, 2026 for large and medium firms, after two delays, requiring geolocated proof that beans come from land not deforested after 2020. Compliance falls on companies, while effects on smallholders and prices remain open questions.",
       "category": "macro",
-      "story_key": "us-cpi-october-rate-hike-expectations",
-      "image": "https://www.foodnavigator.com/resizer/v2/A3GYHCHRUBH7PMVVKQ5YNFRUP4.png?auth=2f3397e947fb28f762dd0650614f03bbb2baf9da7d8586d5925f4f58b9287183&width=1200&height=630&smart=true",
+      "story_key": "",
+      "image": "",
       "month": "2026-11",
-      "added_at": "2026-12-02T15:35:07.627673+00:00"
+      "added_at": "2026-12-10T12:27:34.982Z"
     },
     {
       "url": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
@@ -170,19 +170,11 @@
       "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
-    },
-    {
-      "url": "https://coffeegeek.co/news/eu-deforestation-regulation-coffee",
-      "title": "EU Deforestation Rules Reach Coffee on December 30, 2026",
-      "summary": "",
-      "category": "macro",
-      "story_key": "",
-      "image": "",
-      "added_at": "2026-12-10T12:27:34.982Z"
     }
   ],
   "starred": [
     "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/",
+    "https://coffeegeek.co/news/eu-deforestation-regulation-coffee",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
@@ -197,12 +189,12 @@
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
-    "https://coffeegeek.co/news/eu-deforestation-regulation-coffee"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
   ],
   "category_names": {},
   "category_overrides": {
     "https://www.tradingview.com/news/barchart:503b19eb1094b:0-smaller-supplies-from-the-ivory-coast-boost-cocoa-prices/": "Macro Environment",
+    "https://coffeegeek.co/news/eu-deforestation-regulation-coffee": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
@@ -219,8 +211,6 @@
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation"
   },
-  "hidden": [
-    "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/"
-  ],
-  "updated_at": "2026-12-10T12:27:37.231Z"
+  "hidden": [],
+  "updated_at": "2026-12-10T12:28:46.045Z"
 }
