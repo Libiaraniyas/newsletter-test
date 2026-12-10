@@ -1,44 +1,4 @@
 {
-  "3EB09324B7DBB9D47CE591": {
-    "url": "https://www.themarker.com/markets/2026-10-26/ty-article/.premium/000001a1-7751-d222-a3e3-7f7939e60000",
-    "title": "רגע לפני הבחירות: שטראוס בהימור של 2 מיליארד שקל על השוק המקומי",
-    "summary": "שטראוס מתכננת להשקיע 2 מיליארד שקל בפעילות בישראל — בתשתיות, במפעלים ובשרשרת האספקה, בדגש על הגדלת קיבולת הייצור במחלבות. החברה שואפת לצמיחה ממוצעת של 7%-9% בשנה, ומניית שטראוס נופלת 7% בין היתר על רקע תוצאות הבחירות בברזיל.",
-    "story_key": "strauss-israel-2bn-investment-brazil-elections",
-    "category": "mna",
-    "sent_at": "2026-10-26T12:04:31.436525+00:00"
-  },
-  "3EB080A54EF9069B9A7B8D": {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlpySTBiZEJLOGxzS3FFQ1pGSVJnY3R2d2hkelZLaWJkYXJ0aE5HUXA0bGpPYm5FcUNURXp2ZUExNGw1OWczWWFaM3lOSmpTci1DVzRXQXotWFdxSXd0SWlLbnNXUzd2TGw4YWMyT2Vrc08xdWVsYWF1NmRWTElqalBXcFo3bjFqSWpjX2JmelIzLTN6MTV0WkRTQXZPVHRsMlEtQm14Vk52SmJFWC1hWWVpVlJWSHlMNXhfWlRBeF9wRTJFZnc4VVdJUFljaXhH?oc=5",
-    "title": "Sugar, coffee drop more than 4% as Brazil's real slumps on Lula win",
-    "summary": "Coffee and sugar futures fell more than 4% after Lula's election win triggered a sharp slide in the Brazilian real, as a weaker currency encourages exporters to sell more aggressively. Soybeans also hit a two-month low amid the same currency move.",
-    "story_key": "brazil-lula-election-currency-coffee-sugar",
-    "category": "macro",
-    "sent_at": "2026-10-26T16:27:23.480157+00:00"
-  },
-  "3EB05C5B117886D73E0F45": {
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTjlZMUYwY3A4RVYyWVdndUQ1RThWaGhrYnV2SkhZRXNGQUxKV0FiTEJPWjhlTlZoSWFrSEdiNEVUZF9nVXEzNnh3R0R5RjFJOXdZY21BQ2pWSVVkTTZsNlEyZ2F6Ym5wSFdXc0hNQVpJdDRpMzdPZFN4cGFnYVlzd0xhMk9COFU?oc=5",
-    "title": "Pip & Nut reportedly exploring £100m sale – The Times",
-    "summary": "UK nut butter brand Pip & Nut is reportedly exploring a sale valued at around £100 million, according to The Times.",
-    "story_key": "pip-nut-100m-sale-exploration",
-    "category": "mna",
-    "sent_at": "2026-10-26T16:27:23.480157+00:00"
-  },
-  "3EB007246519C09B39929F": {
-    "url": "https://www.foodmanufacture.co.uk/Article/2026/10/26/arla-pulls-protein-puddings-over-potential-glass-contamination/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Arla withdraws protein puddings over glass contamination risk",
-    "summary": "Arla has pulled its protein puddings from shelves due to a potential glass contamination risk in the products.",
-    "story_key": "arla-protein-pudding-glass-recall",
-    "category": "market",
-    "sent_at": "2026-10-26T16:27:23.480157+00:00"
-  },
-  "3EB0AC0FEF906519AB406D": {
-    "url": "https://www.ynet.co.il/economy/article/r1w1ftn2ge",
-    "title": "האם מותר לשבת בבית קפה בלי לקנות כלום? לסטארבקס יש תשובה ברורה",
-    "summary": "שלטים שהוצבו ב-8,000 סניפי הרשת בסין מדגישים כי מדיניות הדלת הפתוחה הסתיימה וכי מדובר ב\"מרחב עסקי של סטארבקס\", ויש לבצע רכישה כדי לשבת. המהלך מגיע בעקבות תלונות על אנשים שיושבים בבתי הקפה בלי להזמין דבר.",
-    "story_key": "starbucks-china-seating-policy",
-    "category": "market",
-    "sent_at": "2026-10-26T16:27:23.480157+00:00"
-  },
   "3EB03372BE348E38479ED5": {
     "url": "https://www.confectionerynews.com/Article/2026/10/26/lindt-chairman-rejects-resignation-speculation-following-ceo-shake-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Lindt chairman rules out resignation following shock CEO exit",
@@ -2406,5 +2366,69 @@
     "story_key": "poland-discounter-1000-stores-2028",
     "category": "market",
     "sent_at": "2026-12-10T05:25:20.161040+00:00"
+  },
+  "3EB0738115D902D2CA4F0F": {
+    "url": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Nestlé Confirms Hackers Stole Sensitive Data in Cyberattack",
+    "summary": "Nestlé confirmed that hackers accessed sensitive employee, consumer and partner data in a cyberattack, raising concerns over the scale of the breach.",
+    "story_key": "nestle-cyberattack-ransom-demand",
+    "category": "market",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB0EB0507F6BA5FCAF02E": {
+    "url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
+    "title": "PepsiCo Overhauls US Leadership, Pauses Supply Chain Transformation",
+    "summary": "PepsiCo is restructuring its US leadership team and pausing its supply chain transformation program, prioritizing faster growth after struggling with sales, according to an internal letter.",
+    "story_key": "pepsico-us-leadership-overhaul-supply-chain-pause",
+    "category": "mna",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB060E6C41D654DCFEE0E": {
+    "url": "https://www.fooddive.com/news/biscoff-invest-plant-snacking-mondelez/876602/",
+    "title": "Biscoff Maker to Invest Over $300M in North Carolina Plant Expansion",
+    "summary": "Lotus Bakeries will invest more than $300 million to expand its North Carolina plant, adding production capacity for cookies and spreads as it prepares for further US growth.",
+    "story_key": "lotus-bakeries-nc-plant-expansion",
+    "category": "mna",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB0C1EFAF969FA69650C6": {
+    "url": "https://www.beveragedaily.com/Article/2026/12/09/functional-sodas-outpace-traditional-brands-for-glp-1-users/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Functional Sodas Outpace Traditional Brands for GLP-1 Users",
+    "summary": "Prebiotic sodas are outperforming traditional soft drinks among GLP-1 users, with brands like Olipop and Poppi leading growth in the functional beverage category.",
+    "story_key": "functional-sodas-glp1-growth",
+    "category": "tech",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB03DEB4451159AA51358": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/10/great-britain-loses-280-dairy-farms-as-consolidation-continues/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Consolidation Kills 280 British Dairy Farms",
+    "summary": "Great Britain lost 280 dairy farms over the past year as industry consolidation continues to reduce the number of small producers.",
+    "story_key": "gb-dairy-farm-consolidation-280-closures",
+    "category": "macro",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB0530C5C9F5A787F8FCB": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/09/protein-rich-dairy-demand-surges-as-global-milk-supply-growth-slows/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Protein-Rich Dairy Demand Surges as Global Milk Supply Growth Slows",
+    "summary": "Demand for protein-rich dairy products is surging even as global growth in milk supply slows, tightening the market for dairy ingredients.",
+    "story_key": "protein-dairy-demand-milk-supply-slowdown",
+    "category": "macro",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB0DB49FDCCCE0E7B7567": {
+    "url": "https://www.themarker.com/technation/2026-12-10/ty-article/.highlight/000001a2-5ffe-d619-adb3-7ffe79640000",
+    "title": "סיילספורס במגעים לרכוש את נומה הישראלית בעסקת ענק",
+    "summary": "ענקית הטכנולוגיה האמריקאית סיילספורס נמצאת במשא ומתן לרכישת סטארט-אפ אבטחת ה-AI הישראלי נומה בעסקה של לפחות מיליארד דולר, שבוע לאחר ש-F5 הודיעה על כוונתה לרכוש את זניטי, מתחרתה של נומה.",
+    "story_key": "salesforce-noma-acquisition-israel",
+    "category": "mna",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
+  },
+  "3EB0A49AB941801963F65E": {
+    "url": "https://www.zf.ro/companii/retail-agrobusiness/jysk-deshide-doua-magazine-in-moldova-si-ajunge-la-o-retea-locala-de-172-de-unitati-23299836",
+    "title": "JYSK Opens Two Stores in Moldova, Reaching Local Network of 172 Units",
+    "summary": "Danish retailer JYSK expanded its presence in Moldova with two new stores, bringing its local network to 172 units.",
+    "story_key": "jysk-moldova-expansion-172-stores",
+    "category": "macro",
+    "sent_at": "2026-12-10T21:48:13.370089+00:00"
   }
 }
