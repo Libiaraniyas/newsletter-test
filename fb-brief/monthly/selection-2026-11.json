@@ -184,7 +184,6 @@
   ],
   "starred": [
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/",
-    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
@@ -202,7 +201,6 @@
   "category_names": {},
   "category_overrides": {
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/": "Macro Environment",
-    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/": "Macro Environment",
     "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/rynek-fmcg-w-polsce-zmalal-zaskakuje-format-ktory-radzil-sobie-najlepiej-2539882": "Macro Environment",
     "https://www.zf.ro/companii/retail-agrobusiness/ins-afacerile-din-comertul-cu-amanuntul-au-scazut-cu-4-2-in-primele-10-luni-dupa-ce-vanzarile-de-produse-nealimentare-s-au-diminuat-cu-4-8-iar-cele-de-alimente-si-carburanti-cu-3-7-fiecare-23295316": "Macro Environment",
     "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "M&A and Divestitures",
@@ -220,7 +218,8 @@
   "hidden": [
     "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
     "https://www.ynet.co.il/economy/article/s1va0gjagl",
-    "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html"
+    "https://www.portalspozywczy.pl/handel/wiadomosci/sprzedaz-przekasek-spadla-o-ponad-8-proc-gigant-walczy-o-rentownosc,296463.html",
+    "https://www.foodnavigator.com/Article/2026/11/04/climate-forces-food-reformulation-shift/"
   ],
-  "updated_at": "2026-12-10T09:23:03.460Z"
+  "updated_at": "2026-12-10T09:23:34.176Z"
 }
