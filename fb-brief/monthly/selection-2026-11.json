@@ -193,7 +193,6 @@
     "https://www.ynet.co.il/economy/article/s1va0gjagl",
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
-    "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/",
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
@@ -214,13 +213,14 @@
     "https://www.ynet.co.il/economy/article/s1va0gjagl": "Market Dynamics",
     "https://mercadoeconsumo.com.br/16/11/2026/supermercados/marcas-proprias-avancam-em-categorias-basicas-e-crescem-36-nos-supermercados/": "Market Dynamics",
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/": "Market Dynamics",
-    "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/": "Market Dynamics",
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/": "Market Dynamics",
     "https://www.ynet.co.il/economy/article/b1ua99eafg": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": "Tech & Innovation",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/": "Tech & Innovation",
     "https://en.globes.co.il/en/article-1001566632#utm_source=RSS": "Market Dynamics"
   },
-  "hidden": [],
-  "updated_at": "2026-12-10T09:18:19.160Z"
+  "hidden": [
+    "https://www.reuters.com/business/retail-consumer/keurig-dr-pepper-beats-quarterly-estimates-steady-demand-pricier-drinks-2026-11-03/"
+  ],
+  "updated_at": "2026-12-10T09:19:00.429Z"
 }
