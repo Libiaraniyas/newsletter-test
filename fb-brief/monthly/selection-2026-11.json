@@ -170,6 +170,15 @@
       "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://coffeegeek.co/news/eu-deforestation-regulation-coffee",
+      "title": "EU Deforestation Rules Reach Coffee on December 30, 2026",
+      "summary": "",
+      "category": "macro",
+      "story_key": "",
+      "image": "",
+      "added_at": "2026-12-10T12:27:34.982Z"
     }
   ],
   "starred": [
@@ -188,7 +197,8 @@
     "https://www.just-food.com/news/hain-celestial-flags-going-concern-risk-unless-debt-agreement-secured/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+    "https://coffeegeek.co/news/eu-deforestation-regulation-coffee"
   ],
   "category_names": {},
   "category_overrides": {
@@ -212,5 +222,5 @@
   "hidden": [
     "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/"
   ],
-  "updated_at": "2026-12-10T12:21:55.425Z"
+  "updated_at": "2026-12-10T12:27:37.231Z"
 }
