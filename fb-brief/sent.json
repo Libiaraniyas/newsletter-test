@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSkhRM3VXeHJXY3QzTTNZZ3ZYTlExemhYMU9GUHJvbVFhM2t4a3QyQ2Z0WGZ3b2FGaFVIc2tvWF9aa0VZWWlldHpab2loNTRpRnNxSmN0cUZWY0dRbngzN0Z3c21RY3B3SzI3LWJPNExRSnhnZzZpOEZ0VkI0OGExc2VvLVNpWktOOXZWcmV2ZjZ1aWRTUWFyY2I4ZmlIa29MdGdUaG5tbFFNXzRVMVhKSEdwNFpHdFFIRS1kZUlkLUE?oc=5",
-    "story_key": "strauss-3q-coffee-international-earnings",
-    "title": "Strauss Group reports 3Q net Income of NIS 212 million, Coffee International EBIT slightly down - Comunicaffe International",
-    "sent_at": "2026-11-27T15:57:34.451736+00:00"
-  },
-  {
     "url": "https://www.foodnavigator.com/Article/2026/11/27/glp-1s-could-reshape-food-system-globally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "glp1-reshape-global-food-system",
     "title": "GLP-1s could reshape the global food system",
@@ -610,5 +604,41 @@
     "story_key": "poland-vegetable-prices-christmas-2026",
     "title": "Cukinia z Hiszpanii w górę. Branża komentuje ceny żywności przed świętami",
     "sent_at": "2026-12-11T07:26:30.875286+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1k2dGdWSkdIWnhHNmdNV0Faa2lYeFBCX0ljbUowcFFJaGlxaHJoOGJjRXRPLVdkd1hDcll5YXlmS2wxUEc1QzhETGtmbmtnNlBnVlIyaGN1Z1hGcklKdXUxeV9BZVpJYW52Y1FTbnpZSTZyY29qcXktS3ZfRjRYQmw1RVRtb2ZDdWFWLUZzV19QVnJ6SWhubEoyQXVhUVN5Slhuc0p0eXQxVWlUUEhfQVF4SzVxXzh10gG-AUFVX3lxTE5LNlQ2dVNhTXhzNGY2SkI3dWFtblU2WVZONVZfU3hoWmZsODNraG8ya09XRmJuVG9iZmRPUy12TnZTcjVTZVp1NzktOGVvMnotVVRybGZlR20wV3R4dklwY0h6eEpTNmExOHVVZmVvZTRkOVpQcC1IUzB1eGgtd1prV2FpdkYtN05USU51MElKUllVaGFPTnRKVlBwa0U2ZEJBcVFxc25ReWpKNlUyVTJwX2d3LUY4N05ReXM4Ync?oc=5",
+    "story_key": "brazil-ipca-food-inflation-4year-high",
+    "title": "Food Inflation Hits Four-Year High, Pushing Brazil's IPCA to 4.82%",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3FydVFxc3hZek9Edm16YjhkTDNVQ2pRMWtRQkZUTEpObkVqLVpLOXpiTm5Td2gxTU1pQnUyRkQ0SHBOSEpPdU1fdUtac1otRVNQSmtpcGhiUG1LMU9pcmdVZjN1WU9vLUFLclRkcFdLaEVQcTIxTDlveUFwdGdIMkRyMG5uSlo0Y1MxYnViaDkwRTZIMHhuZS1XWWc4cTlqQjIzME9jTmppVUJ6dndDV0dWVEREUTBmS1RodEN5YzMtN00tNzVPa0Q5SlNYOXFkQ2M2SjBlODdHYmhvV0ZtTWdVV0gtZ9IB6wFBVV95cUxQcS1fcGRLYTV0MWJYeVpkRzFIUVhJUGRtNHNRSEtad2NLSzd6aHNTcFI3czFLQWl2YVl3MHBNREVIeDNFMVA0YmR5UGhnY3FjZlQyVVF0dDVlaGpKcTBGdTc5SlI4dk9aZzBRRTF4elBINlFhRm9aRXNiam9iVlZTNzRsbWJGSm9pbjZuQWZ2LW9JNVBwTTVqeEJVc0NONEFYckMwb0wwUlVDTVAzX29KNV9wQTk3eVczTlM4ZGpNRktwSW1WNlhPMWdoSGdQTTRSbnAzbWRVNVlpV2tnLV9iUk9QS3FWaVNvUFd3?oc=5",
+    "story_key": "heineken-brazil-low-alcohol-shelf-reorg",
+    "title": "Heineken Reorganizes Shelves to Keep Pace with Low-Alcohol, Low-Calorie Beer Growth",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWEdZZzlIRWY2bGozS1BzRGlxaExwdUREWF9qbENMaXlIUUxxTDhBN0dZMjM3c1BCTUIyOWlVVDREaWFkbS1ZdnlyZ0tCdlV1OHRWdHFXQ1ZoUjZPZEp3V1gyVEh1U2JJYURWS3VucUxWREc5WUhWeHlMU3RLRzY1NmphdjRCOEZhMUVaQ3g1U2x6a1MxOE1pYkJVWXB2YmVVeXBaRmFHb3RHWnluUlNjQUVvMmlNc05rcmxmN3JITVBsQW56WE95bnpUdURoQWRHMFc3SXA5T0tnbzFhYmotV0F3?oc=5",
+    "story_key": "auchan-poland-hypermarket-format-test",
+    "title": "Auchan Tests New Hypermarket Concept, Basket Value Nearly Doubles",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaG8yYlNlcHNhb0xGTjRuVDJYY2ZZb0U1cE14eU9CUDVsNzB6dVRIRUwwM2xobl80ZFkxRFFsZFJyem1xcW9FYVFCaHJobnBUVUx0ekw2OHZ3U1pDTXFvN3VpMjdDdS15NTNWQW1mV3U0MEZmY0VVdEFsUXVKN0JucV92NUV5eGVwQkduLUlrbmpvX0E4UzZGcUxaYzV6cmtXR1FTSzdDSjMtUUlhM0xfQUhEQVg1S1ZvWTFBVF9tNl9sWkppSk9MYzg2aThwdXhaVTNlWQ?oc=5",
+    "story_key": "poland-private-label-lag-europe",
+    "title": "Private Label Share in Shopping Baskets: Poland Lags Behind Most of Europe",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWHg5N3BFR1VTdldfNGxzelU0NDhrR28yc19kcTBrREdObUliNjFha3Z5dHdUbmZyazZmWG14ZG4xaWQ3ellCdDFva2p5cmhSRDJBaVg1R0tsZzJ5S2VveGlrUUtqWDFSRDZSeDJEZTVHektIMlpRNTdXZlVUakV3aElFVHBYcndmQjdLcmhPR1ZDS1dsNi1vWlJzejFFSFNEcGxoWlBZZVB2ZUNGQ2V2Nzk4b256R0ZmNVQ0bzRPZ1hlYy1Ed2ZKUXZzdlluU0lpRkVJVUMtazM2SkRRMzE4Z1pHaEw1d0xuQTFIRi11T3ZXOXdYUWdUUmgxajhJM1k?oc=5",
+    "story_key": "poland-snack-giant-factory-investment",
+    "title": "Snack Giant Launches Major Investment, Polish Factory to Change Scale of Operations",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNNnBHMlVCN1NHenZDNkV3VkhTNVBJVlM1R0ZKVmZkbWdmV0Z1cC0wek5sUEZjaXpLS3JuVnpSbHFTdmo5S1FRUW53bzg4bmxsQnFrbnBzNS1oM3ZuUUlCM182X3NtRUh3d3hhdzZaanZDLVl2bXY1OF9UclIzd2phenhYSmdxTEhVQ0kzYWhtYmNNSm9pUGJfQzhQeDJWVDJPY3V0M25IV19KV2Utb1BRb3pjdDI5bUpOdXQ0N3FEUHY3R3c5bnVxdS1mWXFKOWJkTDdfUDczMDZscHVyVGRhckppeTBjTnJrWmpDa1VHcU5OQ3d4b1drLTBUeTZ4WlpfOFpfNGY2VXBjM3p0Zk10dXJzMHl0ZjB0dFVhaHEtUGRTdF9N0gGnAkFVX3lxTE5CZGplX2NQVEpTelVSNW81clZfUy1EclphRjN1b3ROMFdKYk5idk5BMW8yYnJDTEx6VXR2VWZCLVh6Mmo3WDNUOG91YnNlWU0wQW5mbEE0bkJYZThKbUhQRVVuRFRyTW5qREFLUlJUZUMyTWs2UmxOeW1GSWFjNVpDUUlOZXl6M2pvUFFka0hINlVTUmtMYkdLZ193OUtTaXpDOERyZ0RkTG5rcnZDZ0p5OTVxek40cV9mRjdsVXpuSlF3cUh5blZKeHp2VTJIZExJSVc3SFhkSGJVbVFuZVZONXZUcGxQYzN1SXRySDZvTWlJX0dxTjFXYWs5ZGlOVFk0cW9Dd2YwVlpRVWZsVzBFUkZ0T0hQcTVQR1N5T194ZmhRSzVSQTg?oc=5",
+    "story_key": "romania-food-retail-2026-review",
+    "title": "How 2026 Was for Romanian Food Retail: Major Retailers Describe a \"Tense\" Year",
+    "sent_at": "2026-12-11T22:45:29.739241+00:00"
   }
 ]
