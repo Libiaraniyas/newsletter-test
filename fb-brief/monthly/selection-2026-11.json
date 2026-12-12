@@ -150,6 +150,16 @@
       "image": "https://www.foodnavigator.com/resizer/v2/75KM2BWQVZAARJ6OTTLBBL3JKU.jpg?auth=845c31f294d2b13b65b03a770fce459aca8223b9f2b4d7b88d3b72a96cefbd7e&width=1200&height=630&smart=true",
       "month": "2026-11",
       "added_at": "2026-12-02T15:35:07.627673+00:00"
+    },
+    {
+      "url": "https://mercadoeconsumo.com.br/11/12/2026/economia/inflacao-dos-alimentos-e-a-maior-em-quatro-anos-e-leva-ipca-a-482/",
+      "title": "Food Inflation Hits Four-Year High, Pushing Brazil's IPCA to 4.82%",
+      "summary": "Brazil's consumer price index (IPCA) rose to 4.82%, driven by the highest food inflation in four years.",
+      "category": "macro",
+      "story_key": "brazil-ipca-food-inflation-4year-high",
+      "image": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/tomate-envato.webp",
+      "month": "2026-11",
+      "added_at": "2026-12-12T07:09:09.176Z"
     }
   ],
   "starred": [
@@ -167,7 +177,8 @@
     "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/",
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/"
+    "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
+    "https://mercadoeconsumo.com.br/11/12/2026/economia/inflacao-dos-alimentos-e-a-maior-em-quatro-anos-e-leva-ipca-a-482/"
   ],
   "category_names": {},
   "category_overrides": {
