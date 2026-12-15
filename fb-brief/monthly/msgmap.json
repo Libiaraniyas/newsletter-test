@@ -2334,5 +2334,53 @@
     "story_key": "whey-protein-price-fall-reformulation-reversal",
     "category": "macro",
     "sent_at": "2026-12-15T07:18:06.439336+00:00"
+  },
+  "3EB0D4DD7DA8445A07BCA8": {
+    "url": "https://www.foodmanufacture.co.uk/Article/2026/12/15/pepsico-to-consider-ousting-ceo-over-poor-performance/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "PepsiCo Board Considers Ousting CEO",
+    "summary": "PepsiCo's board is reportedly weighing the removal of its CEO following poor company performance.",
+    "story_key": "pepsico-ceo-ouster-consideration",
+    "category": "mna",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB0A427D676A6E9049856": {
+    "url": "https://www.foodmanufacture.co.uk/Article/2026/12/15/lucozade-and-ribena-owner-hit-by-cyber-attack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Lucozade and Ribena Owner Sees Shipments Halted by Cyber-Attack",
+    "summary": "Suntory's Lucozade Ribena Suntory has halted shipments after suffering a cyber-attack affecting its operations.",
+    "story_key": "lucozade-ribena-cyberattack",
+    "category": "market",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB0F8AE7691C8E26006BD": {
+    "url": "https://www.zf.ro/business-international/germania-aluneca-usor-catre-o-criza-a-sectorului-laptelui-si-produselor-lactate-137-de-procesatori-de-lapte-erau-in-germania-in-2024-in-scadere-de-la-251-in-2000-23303297",
+    "title": "Germany Slides Toward a Crisis in Its Dairy and Milk Products Sector",
+    "summary": "Germany's dairy sector is drifting toward crisis, with 137 processors reportedly affected amid deteriorating industry conditions.",
+    "story_key": "germany-dairy-sector-crisis",
+    "category": "macro",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB00E36CB117B81FEFF72": {
+    "url": "https://www.zf.ro/business-international/polonia-interzice-comercializarea-alcoolului-pe-timp-de-noapte-in-magazine-si-toate-formele-de-publicitate-la-alcool-23304521",
+    "title": "Poland Bans Night-Time Alcohol Sales in Stores and All Forms of Advertising",
+    "summary": "Poland has introduced a ban on nighttime alcohol sales in retail stores along with restrictions on all forms of alcohol advertising.",
+    "story_key": "poland-alcohol-night-ban-advertising",
+    "category": "macro",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB04DE67F771CA4F523A4": {
+    "url": "https://www.zf.ro/companii/retail-agrobusiness/ce-s-a-ieftinit-si-ce-s-a-scumpit-in-cei-peste-trei-ani-de-adaos-plafonat-la-alimentele-de-baza-laptele-a-avut-o-crestere-de-pret-de-24-aproape-cat-tot-cosul-de-consum-23303135",
+    "title": "What Got Cheaper and What Got More Expensive During Three Years of Capped Margins on Basic Foods",
+    "summary": "An analysis of Romania's multi-year margin cap on staple foods shows milk and other basics have shifted in price, as the measure nears its anniversary.",
+    "story_key": "romania-margin-cap-basic-foods-review",
+    "category": "macro",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB024C2FDFC3129E62C53": {
+    "url": "https://revistaprogresiv.ro/interviuri/tech/securitatea-cibernetica-o-noua-provocare-pentru-intregul-lant-frigorific/",
+    "title": "Cybersecurity: A New Challenge for the Entire Cold Chain",
+    "summary": "An article examines rising cybersecurity risks across the cold chain/refrigeration supply network for food retailers and distributors.",
+    "story_key": "romania-cold-chain-cybersecurity-risk",
+    "category": "market",
+    "sent_at": "2026-12-15T11:47:54.844124+00:00"
   }
 }
