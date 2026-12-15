@@ -1,22 +1,4 @@
 {
-  "0422851918": {
-    "url": "https://www.ynet.co.il/economy/article/skh04f1tge",
-    "title": "האמריקנים משלמים ביוקר בגלל טראמפ - עכשיו הם באים איתו חשבון",
-    "summary": "מחירי המזון בעלייה, הדלק זינק והמלחמה עם איראן עלתה למשק הבית האמריקני הממוצע למעלה מ-2,000 דולר, לקראת בחירות האמצע בארה\"ב.",
-    "category": "macro",
-    "story_key": "us-food-inflation-trump-midterms",
-    "month": "2026-09",
-    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/26/SyR96MThfl/SyR96MThfl_261_6_2451_1380_0_large.jpg"
-  },
-  "1e6bfa79aa": {
-    "url": "https://www.themarker.com/consumer/2026-10-29/ty-article/.highlight/000001a1-8767-dceb-abfd-bf7f27cf0000",
-    "title": "הסנקציות על רוסיה הגיעו ל-KFC: זכיינית הרשת בישראל ביקשה צו חדלות פירעון",
-    "summary": "זכיינית KFC בישראל, המפעילה 12 סניפים, מדווחת על חובות של כ-50 מיליון שקל בעיקר לבעלי מניות רוסים שאינם יכולים להזרים כסף נוסף בשל הסנקציות. בשישה סניפים כבר בוטלו הסכמי שכירות.",
-    "category": "mna",
-    "story_key": "kfc-israel-franchise-insolvency",
-    "month": "2026-09",
-    "image": "https://img.haarets.co.il/bs/000001a1-8767-dceb-abfd-bf7f27cf0000/33/39/3a371eb84ec59e55b26f82bfc086/535041.jpg?&width=1200&height=630&cmsprod"
-  },
   "e97077687b": {
     "url": "https://www.confectionerynews.com/Article/2026/10/30/mondelez-returns-to-volume-led-growth-as-q3-profits-surge/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Mondelēz Q3 profits surge amid surprise acquisition",
@@ -2603,5 +2585,23 @@
     "story_key": "biedronka-strike-vote-christmas",
     "month": "2026-11",
     "image": "https://static.wiadomoscihandlowe.pl/images/2026/12/14/10818734.webp"
+  },
+  "526911773f": {
+    "url": "https://www.themarker.com/news/macro/2026-12-15/ty-article-magazine/.premium/000001a2-6bad-d0aa-a1ef-6bbf481a0000",
+    "title": "\"אין סיבה לזרוע\": הורדת המכס הזניקה את היבוא, והחקלאים לא מצליחים למכור ירקות לתעשייה",
+    "summary": "הורדת המכס על ירקות מיובאים מסין לתעשייה (אפונה, תירס, עגבניות) ב-2022 הביאה לכך שהיבוא זול יותר מהייצור המקומי. חקלאים ישראלים מתקשים לחתום חוזים לאספקה ב-2027 ומזהירים מפגיעה לצמיתות בכושר הגידול המקומי.",
+    "category": "macro",
+    "story_key": "israel-vegetable-import-tariff-cut-local-agriculture",
+    "month": "2026-11",
+    "image": "https://img.haarets.co.il/bs/000001a2-6bad-d0aa-a1ef-6bbf481a0000/2a/b6/7a15a696461fb6000002aa4b001c/435249.jpg?precrop=2400,1396,x0,y169&width=1200&height=630&cmsprod"
+  },
+  "ad456d9bff": {
+    "url": "https://www.dairyreporter.com/Article/2026/12/14/whey-prices-finally-fall-after-dramatic-surge/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Whey Protein Prices Fall Nearly 50% as Manufacturers Rethink Formulations",
+    "summary": "European whey protein prices have fallen by nearly 50% according to DCA Market Intelligence, as manufacturers who had turned to cheaper dairy protein alternatives during the price surge now reconsider formulations.",
+    "category": "macro",
+    "story_key": "whey-protein-price-fall-reformulation-reversal",
+    "month": "2026-11",
+    "image": "https://www.dairyreporter.com/resizer/v2/2C4OFYPZU5ALXHN7ZKAYJT7X74.jpg?auth=b0a963d55e96dee6e8b78bdd5d20005166d757e9100f3f573e82423832e8e50c&width=1200&height=630&smart=true"
   }
 }
