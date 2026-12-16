@@ -1,22 +1,4 @@
 {
-  "c79283e604": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/02/coca-cola-pepsi-lose-brand-value-as-nongfu-spring-surges/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Coca-Cola, Pepsi lose brand value as Nongfu Spring surges",
-    "summary": "Coca-Cola and Pepsi retain the top beverage brand value spots globally, but China's Nongfu Spring is rapidly gaining brand value and closing the gap.",
-    "category": "market",
-    "story_key": "nongfu-spring-brand-value-surge",
-    "month": "2026-09",
-    "image": "https://www.foodnavigator.com/resizer/v2/7RKMLZBFAJBR7KHR44LKGRCOLQ.jpg?auth=562d75710719ad1a9f7c11a4f9269e08f299394d0b556127bdce063698b3b7ff&width=1200&height=630&smart=true"
-  },
-  "2ebb566a1c": {
-    "url": "https://www.dairyreporter.com/Article/2026/11/02/fonterra-raises-202627-milk-price-forecast-on-stronger-global-dairy-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Fonterra raises 2026/27 milk price forecast on stronger global dairy demand",
-    "summary": "Fonterra has raised its 2026/27 farmgate milk price forecast, citing stronger global dairy demand.",
-    "category": "macro",
-    "story_key": "fonterra-milk-price-forecast-raise",
-    "month": "2026-09",
-    "image": "https://www.dairyreporter.com/resizer/v2/GTINHFR25BG6HJJCXIU3PBPZQQ.jpg?auth=059ae9fd7f47dff4ef0f00b8df4744f7f05d518de3ffbe4f77056cc54bfe3838&width=1200&height=630&smart=true"
-  },
   "1eca0632f8": {
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pBY1MtYk9wYUs1OUdHOF9aa2p0VlVPWEtDZHdGdDFnekVabmQ3T29wWnZJM1pBSVQyY1pVWWFzMktGMWhadEVnY2JTSGhiOWhhZEM5dFpfQ1M2eklBaDVsTXdDU1FWQ3JZM2g0NkIydFFiQ21HaUVXSlNlbXNfZzFqV2hpYUE4NHRDNUl0RHYzWjBnQnFVdkRYOFFxOGZX?oc=5",
     "title": "Perrigo to sell infant formula business to MeridianMade for up to $175m",
@@ -2605,5 +2587,23 @@
     "story_key": "poland-cpi-november-3-1pct",
     "month": "2026-11",
     "image": "https://pliki.portalspozywczy.pl/i/16/22/03/162203_r2_940.jpg"
+  },
+  "64b5551f92": {
+    "url": "https://www.ynet.co.il/economy/article/bynw11ygw7g",
+    "title": "השינוי במטרנה: 2,783 אמהות התלוננו על שלשולים וכאבי בטן אצל התינוקות",
+    "summary": "מטרנה שינתה את הפרוביוטיקה במותג אקסטרה קייר, ולאחר מכן הורים דיווחו על הקאות ובכי עז אצל תינוקות; הוגשה בקשה לתביעה ייצוגית. משרד הבריאות פנה לחברה בדרישה לבחון את המוצרים ולהעביר נתונים.",
+    "category": "market",
+    "story_key": "materna-extra-care-probiotic-complaints",
+    "month": "2026-11",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/16/ryW3zke11me/ryW3zke11me_0_112_1280_721_0_large.jpg"
+  },
+  "994a3cf197": {
+    "url": "https://scanx.trade/stock-market-news/companies/hain-celestial-sells-international-business-aurelius-323-million/50928631",
+    "title": "Hain Celestial Sells International Business to Aurelius for $323 Million",
+    "summary": "Hain Celestial has agreed to sell its international business to private equity firm Aurelius for $323 million as part of a broader restructuring.",
+    "category": "mna",
+    "story_key": "hain-celestial-international-sale-aurelius",
+    "month": "2026-11",
+    "image": "https://news-images.dhan.co/hain-celestial-sells-international-business-aurelius-323-million.jpg"
   }
 }
