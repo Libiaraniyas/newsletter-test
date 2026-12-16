@@ -1,28 +1,4 @@
 {
-  "3EB095CC820F2D342A3802": {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbXdPdmgtYVd4dTFvOU5LZVR1dFpoNFBTbWlkbVBWMmppeXZNbmgtZ1FQZXpmaXhtZjM0UWpZQnlCR2Ztb1FiZEZ6NHNfSE9ETUV3a3RxcW5HQkdLUjA0eTludHFiSElNWkYtVXBsV0xPdXlJZ0RJWGEySlJmMFB3SlBsdlJVajJLQVdZbzRTUlZvQ2hTRnlPTVNEQkNfYVJiaEUzQ1BNQkgzV1B1NVFFbQ?oc=5",
-    "title": "Mondelēz reports third-quarter growth and agrees to acquire Undercover Snacks",
-    "summary": "Mondelēz reported strong third-quarter growth and announced it has agreed to acquire the Undercover Snacks brand.",
-    "story_key": "mondelez-undercover-snacks-acquisition",
-    "category": "mna",
-    "sent_at": "2026-10-31T18:59:22.511814+00:00"
-  },
-  "3EB009A422BAFADF6767FB": {
-    "url": "https://www.fooddive.com/news/hersheys-salty-snacks-cant-keep-up-with-demand/873296/",
-    "title": "Hershey's salty snacks can't keep up with demand",
-    "summary": "The Dot's and LesserEvil maker is boosting production and packaging capacity by adding manufacturing lines and investing in automation to meet strong salty snack demand.",
-    "story_key": "hershey-dots-salty-snacks-expansion",
-    "category": "market",
-    "sent_at": "2026-10-31T18:59:22.511814+00:00"
-  },
-  "3EB0030E1C3A582EF9031A": {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWVQSmpNRXZETkozU3ViRU5Ddy15RjVEMzhkdldVN1ZSVnBtWDFwQ0d3MWEyakN3NEw0MXh6ZXN0NUZGQ2RVMGQzem9tS0ZPQzljN0YwTS0weVU5eUtUNVhUX0haQXhMRXhuRHhrS0VlU1c4aEVHem5uem40cnkyZDFNTkhwdnpFUWEtMDNEOFNsZko0UjlCcjE3V1Q3VlB3YmJzeWJtY2xzY0NEcmRrMmIybGFMaklDbmZyUzlVSQ?oc=5",
-    "title": "Colombian Peso Breaks COP4,000 Peso Threshold, Local Coffee Price at Highest Since 2011",
-    "summary": "The Colombian peso has crossed the COP4,000 threshold against the dollar, pushing local coffee prices to their highest level since 2011.",
-    "story_key": "colombia-peso-coffee-price-2011-high",
-    "category": "macro",
-    "sent_at": "2026-10-31T18:59:22.511814+00:00"
-  },
   "3EB0E533F23951A212909D": {
     "url": "https://www.foodnavigator.com/Article/2026/11/02/cyber-attacks-raise-supermarket-fridge-temperatures/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "European supermarket fridges hit with suspected cyber attack",
@@ -2382,5 +2358,45 @@
     "story_key": "romania-cold-chain-cybersecurity-risk",
     "category": "market",
     "sent_at": "2026-12-15T11:47:54.844124+00:00"
+  },
+  "3EB0AA61F54FEF5B1650A7": {
+    "url": "https://www.foodbev.com/news/tirl%C3%A1n-and-lakeland-dairies-explore-4-4bn-merger",
+    "title": "Tirlán and Lakeland Dairies Explore €4.4bn Merger",
+    "summary": "Irish dairy co-operatives Tirlán and Lakeland Dairies are in talks over a potential €4.4 billion merger that would create one of Europe's largest dairy processors.",
+    "story_key": "tirlan-lakeland-dairies-merger",
+    "category": "mna",
+    "sent_at": "2026-12-16T01:49:55.460299+00:00"
+  },
+  "3EB0FCB65696B304129DF3": {
+    "url": "https://www.foodbev.com/news/dairy-farmers-of-america-sells-nourisha-adult-nutrition-brand-to-vietnam-s-nutifood",
+    "title": "Dairy Farmers of America Sells Nourisha Adult Nutrition Brand to Vietnam's Nutifood",
+    "summary": "Dairy Farmers of America has sold its Nourisha adult nutrition brand to Vietnamese dairy company Nutifood as part of a portfolio divestiture.",
+    "story_key": "dfa-nourisha-nutifood-sale",
+    "category": "mna",
+    "sent_at": "2026-12-16T01:49:55.460299+00:00"
+  },
+  "3EB01953B5EFE57DF36292": {
+    "url": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
+    "title": "Grocery Inflation Spikes as Tomato Prices Soar",
+    "summary": "US food-at-home prices rose 3.1% annually in November, the highest level since mid-2023, according to the Bureau of Labor Statistics, driven partly by soaring tomato prices.",
+    "story_key": "us-grocery-inflation-november-tomato",
+    "category": "macro",
+    "sent_at": "2026-12-16T01:49:55.460299+00:00"
+  },
+  "3EB0B13D843DD312A01978": {
+    "url": "https://www.themarker.com/wallstreet/2026-12-15/ty-article/.premium/000001a2-7905-d3e4-adb3-fdcda31b0000",
+    "title": "בלי תפקיד או שכר: אשת מנכ\"ל פפסיקו יושבת בישיבות ומעוררת תסיסה",
+    "summary": "מריה סולר, אשתו של מנכ\"ל פפסיקו, החלה להשתתף בישיבות פנימיות ולהתערב במיתוג, באריזה ובפיתוח מתכונים חדשים, מה שמעורר אי-שביעות רצון בקרב מנהלים בכירים בחברה. הביקורת מגיעה על רקע ביצועים חלשים וניסוי כושל לשילוב הפצת חטיפים ומשקאות באותה משאית.",
+    "story_key": "pepsico-ceo-wife-internal-tension",
+    "category": "mna",
+    "sent_at": "2026-12-16T01:49:55.460299+00:00"
+  },
+  "3EB0CB4AC710A055923251": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-idzie-na-calosc-klienci-rusza-po-zapasy,296721.html",
+    "title": "Kaufland Opens Major Christmas Sales Push Starting December 17",
+    "summary": "Kaufland Poland is launching a major promotional campaign starting December 17, expecting customers to stock up ahead of the holidays.",
+    "story_key": "kaufland-poland-christmas-promotion-dec2026",
+    "category": "market",
+    "sent_at": "2026-12-16T01:49:55.460299+00:00"
   }
 }
