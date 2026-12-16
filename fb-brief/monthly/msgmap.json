@@ -2398,5 +2398,37 @@
     "story_key": "kaufland-poland-christmas-promotion-dec2026",
     "category": "market",
     "sent_at": "2026-12-16T01:49:55.460299+00:00"
+  },
+  "3EB0715EE6AE19AA81120E": {
+    "url": "https://www.foodnavigator.com/Article/2026/12/15/pepsico-rethinks-strategy-amid-ceo-uncertainty/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "PepsiCo Abandons Integration Plans as Leadership Pressure Mounts",
+    "summary": "PepsiCo has abandoned plans to integrate its North American food and beverage distribution operations amid reports of a potential leadership shakeup at the top of the company.",
+    "story_key": "pepsico-distribution-integration-abandoned",
+    "category": "mna",
+    "sent_at": "2026-12-16T07:16:02.488260+00:00"
+  },
+  "3EB00AA26B51EB7A820815": {
+    "url": "https://www.foodnavigator.com/Article/2026/12/15/why-is-unilever-abandoning-its-food-empire/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Why Is Unilever Abandoning Its Food Empire?",
+    "summary": "An analysis piece examines Unilever's strategic retreat from its food business as the company refocuses its portfolio.",
+    "story_key": "unilever-food-business-retreat",
+    "category": "mna",
+    "sent_at": "2026-12-16T07:16:02.488260+00:00"
+  },
+  "3EB0E52334B11D9E0DE91E": {
+    "url": "https://www.themarker.com/markets/2026-12-16/ty-article/.highlight/000001a2-7b53-d3e4-adb3-ffdb84c60000",
+    "title": "תביעות בעשרות מיליוני דולרים וסגירת מפעלים: הקריסה של אבן קיסר",
+    "summary": "יצרנית משטחי הקוורץ מקיבוץ שדות ים מתמודדת עם תביעות על חשיפה לאבק מסוכן, תחרות מסין ועלויות הובלה גואות, והודיעה על בקשה לפשיטת רגל - מניה צנחה ב-63% ביום המסחר.",
+    "story_key": "even-kesem-bankruptcy",
+    "category": "market",
+    "sent_at": "2026-12-16T07:16:02.488260+00:00"
+  },
+  "3EB0A8A0458977FDA291DF": {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-cpi-w-listopadzie-wyniosla-rdr-3-1-proc-gus-odczyt-flash-3-1-proc-w-pazdzierniku-3-5-proc-rdr-pap-biznes,296705.html",
+    "title": "Poland's CPI Inflation Reaches 3.1% in November",
+    "summary": "Poland's consumer price index rose 3.1% year-on-year in November according to GUS, down from 3.5% in October, with a month-on-month decline of 0.2%.",
+    "story_key": "poland-cpi-november-3-1pct",
+    "category": "macro",
+    "sent_at": "2026-12-16T07:16:02.488260+00:00"
   }
 }
