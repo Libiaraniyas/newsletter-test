@@ -1,21 +1,4 @@
 {
-  "1eca0632f8": {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pBY1MtYk9wYUs1OUdHOF9aa2p0VlVPWEtDZHdGdDFnekVabmQ3T29wWnZJM1pBSVQyY1pVWWFzMktGMWhadEVnY2JTSGhiOWhhZEM5dFpfQ1M2eklBaDVsTXdDU1FWQ3JZM2g0NkIydFFiQ21HaUVXSlNlbXNfZzFqV2hpYUE4NHRDNUl0RHYzWjBnQnFVdkRYOFFxOGZX?oc=5",
-    "title": "Perrigo to sell infant formula business to MeridianMade for up to $175m",
-    "summary": "Perrigo has agreed to sell its infant formula business to MeridianMade in a deal worth up to $175 million.",
-    "category": "mna",
-    "story_key": "perrigo-infant-formula-sale-meridianmade",
-    "month": "2026-09"
-  },
-  "27351585aa": {
-    "url": "https://www.fooddive.com/news/mondelez-acquisition-undercover-snacking-better-for-you-oreo/873344/",
-    "title": "Mondelēz to acquire Undercover Snacks in expansion of better-for-you portfolio",
-    "summary": "Mondelēz is acquiring the quinoa crisps brand Undercover Snacks as CEO Dirk Van de Put says the Oreo maker's portfolio needs to evolve towards healthier snacks.",
-    "category": "mna",
-    "story_key": "mondelez-undercover-snacks-acquisition",
-    "month": "2026-09",
-    "image": "https://imgproxy.divecdn.com/kvs8Ft0Siu5XqQmHbG2tDChcTUgcfL4BGpIVWn5T4xQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDI0NDc4XzAwMDAwMV9VbmRlcmNvdmVyU25hY2tzX3J5YW5jc2lkZXNfX0RTQzgzNzJfMS1mb3Rvci0yMDI2MTEwMjk1ODQ3XzEuanBn.webp"
-  },
   "cd1b6c6e7d": {
     "url": "https://www.dairyreporter.com/Article/2026/11/02/perrigo-exits-infant-formula-sector-with-sale-to-meridianmade-worth-up-to-175m/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Perrigo exits infant formula sector with sale to MeridianMade worth up to $175m",
@@ -2605,5 +2588,22 @@
     "story_key": "hain-celestial-international-sale-aurelius",
     "month": "2026-11",
     "image": "https://news-images.dhan.co/hain-celestial-sells-international-business-aurelius-323-million.jpg"
+  },
+  "e06800584d": {
+    "url": "https://www.foodbev.com/news/pepsico-board-considers-ceo-succession-amid-concerns-over-financial-performance-wsj",
+    "title": "PepsiCo Board Considers CEO Succession Amid Concerns Over Financial Performance",
+    "summary": "PepsiCo's board is reportedly weighing a leadership change as the company faces ongoing financial performance pressures, according to the Wall Street Journal.",
+    "category": "mna",
+    "story_key": "pepsico-ceo-ouster-consideration",
+    "month": "2026-11"
+  },
+  "7797f42a33": {
+    "url": "https://en.globes.co.il/en/article-1001567712#utm_source=RSS",
+    "title": "Caesarstone Files for Chapter 11 Protection in US",
+    "summary": "The Israeli countertop maker filed for Chapter 11 bankruptcy protection in the US after years of declining market value, plant closures, and hundreds of health-related lawsuits.",
+    "category": "mna",
+    "story_key": "even-kesem-bankruptcy",
+    "month": "2026-11",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1613288738/old/1384328.jpg"
   }
 }
