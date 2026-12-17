@@ -1,60 +1,4 @@
 {
-  "3EB0E533F23951A212909D": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/02/cyber-attacks-raise-supermarket-fridge-temperatures/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "European supermarket fridges hit with suspected cyber attack",
-    "summary": "A suspected cyber attack hit supermarket refrigeration systems across Europe, raising fridge and freezer temperatures and renewing concerns over food-sector cyber resilience.",
-    "story_key": "europe-supermarket-fridge-cyberattack",
-    "category": "market",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB07CDF3CEC75C37F15BD": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/02/oatly-to-raise-us-prices-in-2027-weighs-europe-hikes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Oatly to raise US prices in 2027, weighs increases in Europe",
-    "summary": "Oatly plans US price increases in 2027 and is considering hikes in Europe as higher fuel costs squeeze profits, alongside a US fiber drink launch set for January.",
-    "story_key": "oatly-2027-price-increase",
-    "category": "macro",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB0875B0D04946CC22191": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/02/the-race-to-replace-artificial-colours-is-on/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "The race to replace artificial colours intensifies",
-    "summary": "Major manufacturers including Nestlé and Mars are reformulating products with natural colours, though matching the performance of synthetic dyes remains a challenge.",
-    "story_key": "natural-colours-reformulation-race",
-    "category": "tech",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB060AA7F0C91C602A595": {
-    "url": "https://www.nutraingredients.com/Article/2026/11/02/danone-advances-health-span-early-life-nutrition-in-new-china-lab/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Gut as core: Danone advances health span, early life nutrition in new China lab",
-    "summary": "Danone has built a new research and innovation center in Shanghai to advance product solutions focused on gut microbiome, healthspan, and early-life nutrition for Chinese consumers.",
-    "story_key": "danone-shanghai-rd-lab",
-    "category": "tech",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB067C5ED94AA93E2FDA9": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/02/coca-cola-pepsi-lose-brand-value-as-nongfu-spring-surges/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Coca-Cola, Pepsi lose brand value as Nongfu Spring surges",
-    "summary": "Coca-Cola and Pepsi retain the top beverage brand value spots globally, but China's Nongfu Spring is rapidly gaining brand value and closing the gap.",
-    "story_key": "nongfu-spring-brand-value-surge",
-    "category": "market",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB0761D7227CF8AEA0DCF": {
-    "url": "https://www.dairyreporter.com/Article/2026/11/02/fonterra-raises-202627-milk-price-forecast-on-stronger-global-dairy-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Fonterra raises 2026/27 milk price forecast on stronger global dairy demand",
-    "summary": "Fonterra has raised its 2026/27 farmgate milk price forecast, citing stronger global dairy demand.",
-    "story_key": "fonterra-milk-price-forecast-raise",
-    "category": "macro",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
-  "3EB0FCDD7A113D9D65E53B": {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0pBY1MtYk9wYUs1OUdHOF9aa2p0VlVPWEtDZHdGdDFnekVabmQ3T29wWnZJM1pBSVQyY1pVWWFzMktGMWhadEVnY2JTSGhiOWhhZEM5dFpfQ1M2eklBaDVsTXdDU1FWQ3JZM2g0NkIydFFiQ21HaUVXSlNlbXNfZzFqV2hpYUE4NHRDNUl0RHYzWjBnQnFVdkRYOFFxOGZX?oc=5",
-    "title": "Perrigo to sell infant formula business to MeridianMade for up to $175m",
-    "summary": "Perrigo has agreed to sell its infant formula business to MeridianMade in a deal worth up to $175 million.",
-    "story_key": "perrigo-infant-formula-sale-meridianmade",
-    "category": "mna",
-    "sent_at": "2026-11-02T14:30:08.668277+00:00"
-  },
   "3EB0D0BD55D8E31C6BDEBC": {
     "url": "https://www.fooddive.com/news/mondelez-acquisition-undercover-snacking-better-for-you-oreo/873344/",
     "title": "Mondelēz to acquire Undercover Snacks in expansion of better-for-you portfolio",
@@ -2462,5 +2406,61 @@
     "story_key": "even-kesem-bankruptcy",
     "category": "mna",
     "sent_at": "2026-12-16T19:46:46.580512+00:00"
+  },
+  "3EB03FA08CE0803973BA01": {
+    "url": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
+    "title": "Del Monte to Cut 3,000 Jobs as It Consolidates Its Banana Footprint",
+    "summary": "Del Monte is closing 11 banana farms in Costa Rica and cutting 3,000 jobs as production expenses have outpaced grocery store prices for the fruit.",
+    "story_key": "delmonte-costarica-banana-farm-closures",
+    "category": "macro",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB08F725B10A1F40F0F70": {
+    "url": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
+    "title": "Suja Life Majority Shareholder Weighs Takeover Bid",
+    "summary": "Private equity firm Paine Schwartz Partners is pushing Suja Life's board to consider strategic transactions, including a potential go-private deal, just months after the company went public.",
+    "story_key": "suja-life-paine-schwartz-takeover",
+    "category": "mna",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB04ABE25180BD1FB884F": {
+    "url": "https://www.portalspozywczy.pl/slodycze-przekaski/wiadomosci/ceny-kakao-runely-a-czekolada-po-10-zl-ekspert-wskazuje-kiedy-to-sie-zmieni,296762.html",
+    "title": "Cocoa Prices Have Collapsed, Chocolate Now 10 zł — Expert Says When This Will Change",
+    "summary": "Cocoa prices on world markets have fallen sharply, pushing chocolate retail prices in Poland down to around 10 zł, with an expert commenting on when the trend might reverse.",
+    "story_key": "poland-cocoa-price-collapse-chocolate",
+    "category": "macro",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB07C62C843022039BAD5": {
+    "url": "https://www.zf.ro/companii/retail-agrobusiness/semnal-alarma-liderul-comertului-local-sorin-popescu-head-of-operations-lidl-scaderea-consumului-afectat-toata-lumea-anul-2026-adus-scadere-vanzarilor-valoare-volum-lidl-inchide-anul-plus-avansul-23307393",
+    "title": "Warning Signal from Local Retail Leader: Lidl's Head of Operations on Falling Consumption",
+    "summary": "Sorin Popescu, head of operations at Lidl Romania, warns of a drop in consumption, signaling pressure on the Romanian retail and consumer market.",
+    "story_key": "romania-lidl-consumption-decline-warning",
+    "category": "macro",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB06C8EBB023FBF8FDC85": {
+    "url": "https://www.noticiasagricolas.com.br/noticias/cafe/433196-safra-de-cafe-do-brasil-caira-em-2728-com-recuo-acentuado-no-arabica-preve-sucafina.html",
+    "title": "Brazil's Coffee Crop to Fall in 27/28 with Sharp Arabica Decline, Sucafina Forecasts",
+    "summary": "Sucafina forecasts a decline in Brazil's 2027/28 coffee harvest, driven by a sharp drop in arabica production.",
+    "story_key": "sucafina-brazil-2027-28-crop-forecast",
+    "category": "market",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB0C46FF0EBF989D2F549": {
+    "url": "https://en.globes.co.il/en/article-1001568060#utm_source=RSS",
+    "title": "Palo Alto Networks Acquiring Israeli Startup Clutch Security",
+    "summary": "Palo Alto Networks is acquiring Israeli cybersecurity startup Clutch Security, which protects against unauthorized AI agents, in a deal estimated at $500 million.",
+    "story_key": "paloalto-clutch-security-acquisition",
+    "category": "mna",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
+  },
+  "3EB03BDEF6B09B82756D68": {
+    "url": "https://en.globes.co.il/en/article-1001567929#utm_source=RSS",
+    "title": "Electra Consumer Products in Talks to Sell Carrefour Israel Stake",
+    "summary": "The Sapir Group is in talks to buy control of Carrefour Israel at a company valuation of NIS 700 million before money.",
+    "story_key": "carrefour-israel-sapir-electra-stake-sale",
+    "category": "mna",
+    "sent_at": "2026-12-17T16:15:55.413870+00:00"
   }
 }
