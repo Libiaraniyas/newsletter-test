@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://www.fooddive.com/news/hershey-buy-protein-bar-maker-built-for-28b-snacking/876247/",
-    "story_key": "hershey-built-brands-acquisition",
-    "title": "Hershey to Buy Protein Bar Maker Built Brands for $2.8B",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://www.fooddive.com/news/Conagra-restructuring-snacking-frozen-growth-general-mills-celsius/876083/",
-    "story_key": "conagra-business-restructuring",
-    "title": "Conagra Overhauls Business Structure to Boost Growth",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/12/03/target-says-good-gather-nears-4-billion-in-sales/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "target-good-gather-private-label-growth",
-    "title": "FutureShop: Good & Gather Nears $4 Billion as Target Pushes Private Label Food",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/12/03/nestle-reshapes-factory-network-as-growth-categories-gain-ground/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "nestle-factory-network-reshape-growth",
-    "title": "Nestlé Reshapes Global Manufacturing Footprint to Drive Growth",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://www.foodnavigator.com/Article/2026/12/03/wegovy-wins-backing-for-mash-treatment-from-nice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "story_key": "wegovy-mash-liver-disease-approval",
-    "title": "Wegovy Recommended to Treat Liver Disease",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRDd1YnFRcjhSSmhGYVZTb0FTYUhLVG9xdFZ0X1pyZWtEcWJCeDZHTnlHT0lRa2xRSE1IRTNyNlhTUlV6Mi14SnlPaXFMaHg1TVYxckVSTlpiWTFINDVfR081M3dGQm85ZDVnXzdYeFdnTFFPLWUwU01yVk1NOEFmZW9ncF9KeVR6T1RjWmptZjFaNGtfMUUtSzVGNEpvN1h0b2p3ZUprbndPZ1huMk9LejE0azZZc0M2QWZGQjlmSVFHb0lDTjl0bA?oc=5",
-    "story_key": "nowwa-coffee-china-price-war-funding",
-    "title": "Nowwa Coffee Escalates China's Coffee Price War With Fresh Investor Backing",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSzdUSVFMQVBUbi1FQV8taXFUdzRpYlJYYzFNOG9MSllaaHp4LTN2NmNTTnVpdTVZdUJxX2tmRFNkX1pnTGlvYkN4YWVGMDhVQ2pILVR4N3RmTkkzT3U3UUozOHRxWFRxNUFwNDRjc3dQQ2czVXdMWGxDOHVXUjlYTlJmRXRLVlEtblY5UkxDSDBZSk1hRUJjWnlpTHN4N01NcHhpS0FFSDZqLTU0TEU3d2tLQVdCUUxHa0tuSG84WHdBRU0zUDlVRHNodW5HWnh1VkwydW1JUnVKdw?oc=5",
-    "story_key": "cocoa-farmer-wages-retailer-intervention",
-    "title": "Cocoa Farmers' Wages Have Halved—A Major Retail Chain Steps in to Help",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ19nWHk2dlFWbGtVX0dDTzg0d0ZMYlg1amN3d0gtYnVuRWFfckFnVHFRSERsZlFENkI2cGplTTdGZlF6VzRYNGw2NkNvTHJyZGMwY2xhN25kNktObVVMZHdlYzNwYmJpZ2x6c3h3YXY1V0hJanRBem44NmR2RlAxa3VySi1tdVVGdjVJc1NkOUJRVjJ1aVphZGhiLXhUM0I4X0NiTURrMUo2YjNBc21tZW0zN1RySUFqRUJYVEZOcXRtZw?oc=5",
-    "story_key": "poland-premium-to-mainstream-product-trend",
-    "title": "Once a Premium Product, Now Conquering the Polish Market",
-    "sent_at": "2026-12-03T17:00:27.836983+00:00"
-  },
-  {
     "url": "https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "story_key": "hershey-built-brands-acquisition",
     "title": "Hershey's $2.8B Acquisition of Built Highlights CPG Race to Buy Growth",
@@ -682,5 +634,53 @@
     "story_key": "carrefour-israel-sapir-electra-stake-sale",
     "title": "Electra Consumer Products in Talks to Sell Carrefour Israel Stake",
     "sent_at": "2026-12-17T16:16:19.097869+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOExVSDJhZXlXbTBwTDA5R3h6WDJxb1RBaEJBbkNvb3RkX3VSXzBmOGxicldwcTkya05QTWRseFBiTFBzWGxiM0xiWktHa1B0SUw4bUY0Q0dVeUR2bm1ldFRfUkNrakRjZXpweVJDRmI0TzVKblRhckdUc1Y4V1piZmhDQXd2LXpTdi15ZWhGTXBvanlkYXBEcl9HYXBUWmo3ZGRLX05GNjMwb3NqMjFqMGZYV2tDM0xkcDRV?oc=5",
+    "story_key": "brazil-conilon-coffee-price-crash",
+    "title": "Conilon Coffee Price Falls 15% in Under a Month, Drops Below R$800",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFh5LVVtbkI3ZjVJSVFMSDdhUHhkYkpoTEFmSHVzWnJrY3YwZUdPNUhxVzE4MG9PS2JXUWpkMXh5c2JiNXV1eS1UZldjb2RHYXpmRFhaWk5jSGx0cHdWTDNhN3ZaOEdLMUVDd2ZGM3BkTXJfbzl3MGRwYkstRE91NzdTcmM0d3U3czY4Tk03MEZ6RjV5b2U5ZjBzU1V4czd6RmQ5VjZPTkphc0d3QVJmay15TUt5VnVtaUVuVURCRkllUUpuQ1Z2bVBSQVBnR01n0gHfAUFVX3lxTFBTRnc2ejltZXJfdXAyYlpEWHZnTzh3c0N4RVhyQlJDMVp3Z1ZuMjB1NW9YSnRhX3haRDUxZ1g3c080NjJ6UkZGOHJqUHJlcW9LUmJSUXVSRUZRQ21zTlFKbEdGN1BOOERaTDRFM1lUTmg5eFVrTXdjQTNwTlBXQ3RWR21VRkJpUGtTcjA1T0YxdVFDTWpjNnk2OWNvRFQ5STFiVHFUTEV5UFFCN2tfNWdXalViQnhuNnJuWmk1eGZWTUJXZ0NWdmx0VWZFWkZ4RGltY052MnFIcWs4UWMxUVU?oc=5",
+    "story_key": "brazil-minas-gerais-weather-crop-risk-2027",
+    "title": "Heavy Rain and Hail Threaten 2027 Coffee Harvest in Minas Gerais",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQMFJFRzFIV1lzblVpaXR2UVNPWWVySDZtTF8xVFd2NDRPTnI3Q1g2OGFCdENDNlFsSm9mMnVhQkJZbEFwdGlWSUhGSzJ3QmFnUGw0OTFFYUN3RXdtYTBPc3hmdHo4bkcyX1h6Q0hlT0xoMEtLV2w2R2pDZzNRdnhUSXJ5VnFVTkw3ejVNRWRkME1XZUxWV0N1NnNtbEduMjExNkJEckptZnU3cVVaZjc2UlNZTkZhRXQxV0JEVWk4NkVxWjFpRWVCS0hyYVVDbFp3X3hQLVREb1UwVFFUSEZXUFduajlOWm01VFVVSmJNdTNTUEpiZjFzSmZzcTBWQWlkNk5wYmw4YVVhSl9NYV9WU2tqZnRrRktnNVRkeWg4ZmNYekhxY3puY1hQMXJIWjlJNGMzUmZNeWlxLWoyQkNsOTNVcXlOaFZVZkF5UtIBzwJBVV95cUxQcGFqZkp0bTJCVFdSeU9NTnJUaURBZ0d2NHJUcEVrM25lWEhJNU5wNzlTVEhNWFlLRDllcnNmeXluS0RxSC1qQWhXWjE2aEUybWx2M0lXaHJ5SmhjaUpUTEZqSl8tenBBejNMbTJQbU5fSW9ESFVjd1pMYzFRS29PTGo5R2lFY1VDSFF2RHRjMUh3NHJwV0Z2a0dGdTlxWFZZcHQ1RWZ0ZFAtaFAzRFBJNTJNZU85eU8tc3AwMzRzWE03Vm5ZTmxfN1BaY3NMSWJoVTI3VFYxdVVfYWhzVEx1U1NWNmxvSl9fV0JnRDJHcHhqekxlMVQ2Y2ZBczluSFVUQThFSFJaYWRCVU5kbnBvZnpNVnZFeERRZmY0dlltRExMSXdJdmM5ZFVaSlFsX2lPc0ZFUHpZaDNudlFfWndOZEFWOEtLTC1jaXBaQ243SQ?oc=5",
+    "story_key": "napolact-sale-competition-council-romania",
+    "title": "Why Did FrieslandCampina Ignore Romanian Farmers Who Wanted to Buy Napolact? Agricola Cooperative Reacts",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOHZOLUxPRFNiU2VhNDJaWk12ZmhEOXdGekcxZHFzU3k1S1BrdzFhOWdQZkxrVHhKa1dhQ2dlNVdFZnFKcTBaanBBdHlKT1lDYU5TWmFFR1pycjVFZmo5RTFzQU1LMEVfeXh0OWFVUEdCMUJuWUJLSTlYcmZpbjJvUkY4Zm9URlNLMm1xOVoyZ3o4MXBpVnNjZFR5aGNUWDJUclJIeXVoSUFtUF9wVndVSmgweHJGdzNaOVVfWFVwbGY1YnJjX0g4?oc=5",
+    "story_key": "carrefour-ethiopia-expansion-poland",
+    "title": "Carrefour Prefers Ethiopia Over Poland? First Stores in New Country",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://www.foodnavigator.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "story_key": "doordash-instacart-acquisition-scrutiny",
+    "title": "FutureShop: DoorDash's Instacart Deal Needs Scrutiny",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmh1UjV5SEMzNjlfQVV5NmJqUU8yazJzRE9CYXduZ2ZPRFBtSnhtZno2NTlCY1AtbGNOQ1E1SW13N0RqOUwyY1RwTFVxMkVxV1JDRkVlWDY2RHBCTzMxNW9ZbmNiekZJUEtSbmpRVjN0c3VidnBhZEdIRHBmYWswMllCOUNsNzdyMlBTZzUtOUxzeTFsamZ3Um5MQTVKdko0?oc=5",
+    "story_key": "nestle-malaysia-icecream-froneri-sale",
+    "title": "Nestlé Malaysia Announces $430M Ice Cream Business Sale to Froneri",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
+    "story_key": "darling-tessenderlo-collagen-spinout-abandoned",
+    "title": "Darling Abandons Collagen Business Spinout",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDlBM0tSUzhmdFJrTUg0R0RvaldKb3J5aWFnNXNLVDBQVk9aT2tLSzhpUTRHZmxfT3JGSmZ0cEhGQWZxNDN2UkNmQWxpdWdnVGhxTmZNZmZEbGlTVzBCQVBhM1E5NktoalZPSmNSb0lrM3FndzhxZV9TNTc0NUtmT1dPMGVvbldVUVlRWW9FUGxkOV9DaDF4bVR1YXgwQ3FQbXJTdURZNA?oc=5",
+    "story_key": "schwarz-produktion-icecream-investment-germany",
+    "title": "Schwarz Produktion Invests €250M in German Ice Cream Production Expansion",
+    "sent_at": "2026-12-18T11:53:36.638890+00:00"
   }
 ]
