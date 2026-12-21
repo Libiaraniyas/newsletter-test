@@ -472,6 +472,10 @@ def judge(candidates, sent, api_key, attempts=3):
             # silently read as "0 selected" — make it loud instead.
             log(f"  ⚠️  model output hit max_tokens ({JUDGE_MAX_TOKENS}) — selection may be incomplete")
         result = _extract_result(data)
+        usage = data.get("usage") or {}
+        log(f"  model={data.get('model')} stop={data.get('stop_reason')} "
+            f"in={usage.get('input_tokens')} out={usage.get('output_tokens')} "
+            f"picked={'-' if result is None else len(result['selected'])}")
         if result is not None:
             return result
         log(f"  ⚠️  malformed model response (attempt {attempt}/{attempts})"
