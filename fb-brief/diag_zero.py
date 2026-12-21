@@ -13,10 +13,6 @@ def run(tag, s):
     r = brief.resolve_ids(brief.judge(c, s, key).get("selected", []), c)
     print(f"\n== {tag}: {len(r)} picked")
     for x in r: print("   -", x["title"][:100])
-run("A production memory + taste", sent)
-run("B no memory", [])
-orig = brief.taste_block
-brief.taste_block = lambda limit=45: ""
-run("C production memory, no taste", sent)
-brief.taste_block = orig
-run("D memory last 7 days only", [x for x in sent if x.get("sent_at","") >= "2026-12-14"])
+run("E memory without 2026-12-18", [x for x in sent if not x.get("sent_at","").startswith("2026-12-18")])
+run("F only 2026-12-18 items", [x for x in sent if x.get("sent_at","").startswith("2026-12-18")])
+run("G memory titles only up to 2026-12-10", [x for x in sent if x.get("sent_at","") < "2026-12-11"])
