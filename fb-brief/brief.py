@@ -225,6 +225,20 @@ SUBMIT_TOOL = {
     "input_schema": {
         "type": "object",
         "properties": {
+            "shortlist": {
+                "type": "array",
+                "description": ("FIRST, before deciding: the 5-10 candidates that come closest to the bar, "
+                                "each with a one-line reason why it does or does not qualify (and whether it "
+                                "repeats an ALREADY_SENT story). Fill this even if nothing qualifies."),
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "integer"},
+                        "reason": {"type": "string"},
+                    },
+                    "required": ["id", "reason"],
+                },
+            },
             "selected": {
                 "type": "array",
                 "description": "Every article that passes the strategic bar (categorized for the monthly newsletter).",
@@ -235,7 +249,7 @@ SUBMIT_TOOL = {
                 },
             },
         },
-        "required": ["selected"],
+        "required": ["shortlist", "selected"],
     },
 }
 
@@ -476,6 +490,12 @@ def judge(candidates, sent, api_key, attempts=3):
         log(f"  model={data.get('model')} stop={data.get('stop_reason')} "
             f"in={usage.get('input_tokens')} out={usage.get('output_tokens')} "
             f"picked={'-' if result is None else len(result['selected'])}")
+        # An instant empty answer (no shortlist written, tiny output) means the
+        # model skipped the review rather than judging every candidate — retry.
+        if (result is not None and not result["selected"] and candidates
+                and (usage.get("output_tokens") or 0) < 120 and attempt < attempts):
+            log("  ⚠️  empty answer without a review — asking again")
+            continue
         if result is not None:
             return result
         log(f"  ⚠️  malformed model response (attempt {attempt}/{attempts})"
