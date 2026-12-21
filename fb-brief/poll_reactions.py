@@ -22,11 +22,14 @@ from pathlib import Path
 
 import requests
 
-from brief import load_json, current_month, fetch_og_image, MONTHLY_DIR, MSGMAP_FILE
+from brief import load_json, current_month, fetch_og_image, MONTHLY_DIR, MSGMAP_FILE, _green_hosts
 
 INSTANCE = os.environ["GREEN_API_INSTANCE"]
 TOKEN = os.environ["GREEN_API_TOKEN"]
-BASE = f"https://api.green-api.com/waInstance{INSTANCE}"
+# Same host order as the brief: the instance's dedicated host first, then the
+# shared api.green-api.com (which has had outages) as a fallback.
+BASES = [f"{h}/waInstance{INSTANCE}" for h in _green_hosts()]
+BASE = BASES[0]
 MAX_ITER = 300  # safety cap on notifications processed per run
 
 
@@ -38,8 +41,22 @@ def pool_path():
     return MONTHLY_DIR / f"{current_month()}.json"
 
 
+class Unreachable(Exception):
+    pass
+
+
 def receive():
-    r = requests.get(f"{BASE}/receiveNotification/{TOKEN}", timeout=40)
+    global BASE
+    r = None
+    for base in [BASE] + [b for b in BASES if b != BASE]:
+        try:
+            r = requests.get(f"{base}/receiveNotification/{TOKEN}", timeout=40)
+            BASE = base
+            break
+        except requests.RequestException as e:
+            log(f"  ⚠️  {base.split('/waInstance')[0]} unreachable: {type(e).__name__}")
+    if r is None:
+        raise Unreachable()
     if r.status_code != 200:
         log(f"  ⚠️  receiveNotification HTTP {r.status_code}: {r.text[:200]}")
         return None
@@ -93,7 +110,13 @@ def main():
     seen_incoming = 0
 
     for _ in range(MAX_ITER):
-        note = receive()
+        try:
+            note = receive()
+        except Unreachable:
+            # Transient Green API outage: stop quietly; the next run (every
+            # ~15 min) picks the queue up again. Not worth a failure email.
+            log("  ⚠️  Green API unreachable on all hosts — will retry next run")
+            break
         if not note:
             break
         receipt = note.get("receiptId")
