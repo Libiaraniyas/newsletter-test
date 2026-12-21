@@ -1,0 +1,20 @@
+name: Diagnose zero picks (one-off)
+on:
+  push:
+    branches: [claude/web-actions-setup-egzs7d]
+    paths: [fb-brief/diag_zero.py, .github/workflows/diag-zero-once.yml]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r fb-brief/requirements.txt
+      - run: python fb-brief/diag_zero.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: claude-sonnet-5
