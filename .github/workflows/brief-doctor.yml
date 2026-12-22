@@ -72,12 +72,18 @@ jobs:
           print(d.get("result", "")[-6000:])
           print(f"\n💲 Claude Code cost: ${d.get('total_cost_usd', 0):.2f} "
                 f"(turns: {d.get('num_turns')}, stop: {d.get('subtype')})")
+          # Stopped early (budget or turn limit): never trust a half-finished fix.
+          if d.get("subtype") != "success" or d.get("is_error"):
+              open("fb-brief/doctor/result.txt", "w").write(
+                  "FAILED\nstopped before finishing (" + str(d.get("subtype")) + ")\n")
           PY
 
       - name: Guard — keep only allowed, compiling changes
         id: guard
         run: |
           result=$(head -1 fb-brief/doctor/result.txt 2>/dev/null | tr -d '[:space:]')
+          # Anything but a verified fix leaves the live code untouched.
+          if [ "$result" != FIXED ]; then git checkout -- fb-brief 2>/dev/null || true; fi
           note=$(sed -n 2p fb-brief/doctor/result.txt 2>/dev/null)
           rm -f fb-brief/doctor/result.txt
           # Revert anything outside the allowed files.
