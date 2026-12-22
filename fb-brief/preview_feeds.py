@@ -6,9 +6,9 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari
 def g(q, hl="en-US", gl="US", ceid="US:en"): return f"https://news.google.com/rss/search?q={quote(q + ' when:14d')}&hl={hl}&gl={gl}&ceid={ceid}"
 BR = ("pt-BR", "BR", "BR:pt-419")
 feeds = {
- "VALOR (Brazil business daily)": g('site:valor.globo.com (alimentos OR bebidas OR supermercado OR atacarejo OR varejo OR café OR aquisição OR consumo)', *BR),
- "EXAME (current)": g('site:exame.com (supermercado OR atacarejo OR alimentos OR bebidas OR chocolate OR "indústria de alimentos" OR "preço do café")', *BR),
- "WATER BARS (industry)": g('("water purifier" OR "water dispenser" OR "water bar" OR "point-of-use water" OR "drinking water system") (Culligan OR Brita OR Tami4 OR "Strauss Water" OR Xiaomi OR Midea OR Coway OR Waterlogic OR "Zip Water" OR "Primo Brands" OR Bevi OR Angel OR Haier OR acquisition OR launch OR sales) -"market size" -CAGR -"market report" -forecast'),
+ "WATER BIZ (business news)": g('("water purifier" OR "water dispenser" OR "water filtration" OR "point-of-use water" OR "bottleless water cooler") (acquisition OR acquires OR merger OR revenue OR sales OR "market share" OR IPO OR investment OR expands OR partnership) -"market size" -CAGR -"market report" -forecast -review'),
+ "WATER TRADE (wqpmag + watertechonline)": g('site:wqpmag.com OR site:watertechonline.com'),
+ "WATER BRANDS (Culligan/Brita/Coway/Waterlogic/Zip/Primo/Bevi)": g('(Culligan OR Brita OR Coway OR Waterlogic OR "Zip Water" OR "Primo Brands" OR Bevi OR Elkay OR "Strauss Water") -review -deal -sale -"Black Friday"'),
 }
 for name, url in feeds.items():
     time.sleep(2)
