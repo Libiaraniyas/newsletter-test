@@ -673,6 +673,47 @@ def save_links(new_map):
     log(f"  ✓ links.json updated ({len(data)} short links tracked)")
 
 
+DOCTOR_TOKENS_FILE = MONTHLY_DIR / "doctor-tokens.json"
+ZERO_STREAK_FILE = MONTHLY_DIR / "zero-streak.json"
+
+
+def bump_zero_streak(reset=False):
+    """Count consecutive runs that sent nothing (reset when articles are sent)."""
+    data = load_json(ZERO_STREAK_FILE, {})
+    n = 0 if reset else int(data.get("count", 0) if isinstance(data, dict) else 0) + 1
+    if reset and not (isinstance(data, dict) and data.get("count")):
+        return 0   # already zero: avoid a needless file change/commit
+    MONTHLY_DIR.mkdir(exist_ok=True)
+    ZERO_STREAK_FILE.write_text(json.dumps({"count": n, "updated_at": datetime.now(timezone.utc).isoformat()},
+                                           indent=2), encoding="utf-8")
+    return n
+
+
+def notify_nothing_sent(n_candidates):
+    """A run that sends nothing posts a short note with a one-time "check & fix"
+    link. Tapping it starts the Brief doctor workflow (via the site's /fix/<token>
+    function), which diagnoses, fixes if needed, re-runs and replies on WhatsApp."""
+    import secrets
+    token = secrets.token_hex(16)
+    data = load_json(DOCTOR_TOKENS_FILE, {})
+    if not isinstance(data, dict):
+        data = {}
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    data = {k: v for k, v in data.items()
+            if isinstance(v, dict) and _parse_dt(v.get("created_at", ""), cutoff) >= cutoff}
+    data[token] = {"created_at": datetime.now(timezone.utc).isoformat(),
+                   "run_id": os.environ.get("GITHUB_RUN_ID", ""),
+                   "candidates": n_candidates}
+    MONTHLY_DIR.mkdir(exist_ok=True)
+    DOCTOR_TOKENS_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    send_whatsapp(
+        "🔎 בריצה הזו לא נמצאו כתבות לשליחה "
+        f"(נבדקו {n_candidates} כתבות).\n"
+        "אם זה נראה לא סביר — בדיקה ותיקון אוטומטי:\n"
+        f"{PAGES_ADD_BASE}/fix/{token}"
+    )
+
+
 def format_article(a, add_url=""):
     # One WhatsApp message per article: bold title, link, 2-line summary, and
     # (if configured) a tap-to-add-to-newsletter link.
@@ -892,6 +933,14 @@ def main():
         if TEST_MODE:
             log("   (TEST_MODE) sending heartbeat.")
             send_whatsapp("✅ בדיקת F&B Brief: הצינור עובד מקצה לקצה. אין כתבות אסטרטגיות כרגע ☕")
+        else:
+            # One empty run is normal; two in a row (a full day: morning + evening)
+            # is odd, so only then post the check-and-fix link — and again after
+            # every further empty day while it lasts.
+            streak = bump_zero_streak()
+            log(f"   empty runs in a row: {streak}")
+            if streak >= 2 and streak % 2 == 0:
+                notify_nothing_sent(len(candidates))
         log("\n✅ Done.")
         return
 
@@ -932,6 +981,7 @@ def main():
             }
     save_msgmap(msgmap)
     update_memory(sent, selected)
+    bump_zero_streak(reset=True)
     log("\n✅ Done.")
 
 
