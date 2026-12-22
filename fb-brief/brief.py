@@ -159,6 +159,8 @@ COMPANY LIST IS A PRIORITY LIST, NOT A HARD FILTER:
   Priority players — Global: Unilever, Mondelez, PepsiCo, Nestle, Danone,
   Coca-Cola, Kraft Heinz, Keurig Dr Pepper, JDE Peet's, Lavazza, Ferrero,
   General Mills, Barry Callebaut, Hershey, Bel Group, Hain Celestial.
+  Water bars / purifiers & dispensers (a priority category — business moves such as
+  deals, market share, expansion, results): Tami4, Coway, Culligan, Brita, Xiaomi.
   Water & home appliances: Culligan (water treatment / purifiers), SharkNinja,
   Xiaomi and Haier — for Xiaomi and Haier ONLY their moves in water purifiers /
   dispensers, coffee machines and kitchen or beverage appliances (not phones,

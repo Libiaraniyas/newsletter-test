@@ -58,9 +58,9 @@
     "max": 8
   },
   {
-    "name": "Exame Negócios (Brazil food business)",
-    "url": "https://news.google.com/rss/search?q=site%3Aexame.com%20%28supermercado%20OR%20atacarejo%20OR%20alimentos%20OR%20bebidas%20OR%20chocolate%20OR%20%22ind%C3%BAstria%20de%20alimentos%22%20OR%20%22pre%C3%A7o%20do%20caf%C3%A9%22%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-    "max": 5
+    "name": "Valor Econômico (Brazil business daily — food, retail, consumer)",
+    "url": "https://news.google.com/rss/search?q=site%3Avalor.globo.com%20%28alimentos%20OR%20bebidas%20OR%20supermercado%20OR%20supermercados%20OR%20atacarejo%20OR%20varejo%20OR%20caf%C3%A9%20OR%20aquisi%C3%A7%C3%A3o%20OR%20consumo%29&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+    "max": 6
   },
   {
     "name": "Coffee Brazil (Portuguese, via Google News)",
@@ -96,5 +96,10 @@
     "name": "SharkNinja — coffee, drinks, kitchen, deals (Google News)",
     "url": "https://news.google.com/rss/search?q=SharkNinja%20%28coffee%20OR%20espresso%20OR%20beverage%20OR%20drinks%20OR%20kitchen%20OR%20acquisition%20OR%20acquire%29&hl=en-US&gl=US&ceid=US:en",
     "max": 4
+  },
+  {
+    "name": "Water bars & purifiers — business news (Google News)",
+    "url": "https://news.google.com/rss/search?q=%28%22water%20purifier%22%20OR%20%22water%20dispenser%22%20OR%20%22water%20filtration%22%20OR%20%22point-of-use%20water%22%20OR%20%22bottleless%20water%20cooler%22%29%20%28acquisition%20OR%20acquires%20OR%20merger%20OR%20revenue%20OR%20sales%20OR%20%22market%20share%22%20OR%20IPO%20OR%20investment%20OR%20expands%20OR%20partnership%29%20-%22market%20size%22%20-%22market%20research%22%20-CAGR%20-%22market%20report%22%20-forecast%20-review%20-obituary&hl=en-US&gl=US&ceid=US:en",
+    "max": 5
   }
 ]
