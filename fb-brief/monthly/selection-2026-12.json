@@ -70,6 +70,16 @@
       "image": "",
       "month": "2026-12",
       "added_at": "2026-12-22T11:49:44.020Z"
+    },
+    {
+      "url": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
+      "title": "Grocery Inflation Spikes as Tomato Prices Soar",
+      "summary": "US food-at-home prices rose 3.1% annually in November, the highest level since mid-2023, according to the Bureau of Labor Statistics, driven partly by soaring tomato prices.",
+      "category": "macro",
+      "story_key": "us-grocery-inflation-november-tomato",
+      "image": "",
+      "month": "2026-12",
+      "added_at": "2026-12-22T11:50:20.040Z"
     }
   ],
   "starred": [
@@ -79,7 +89,8 @@
     "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml",
     "https://en.globes.co.il/en/article-1001567929#utm_source=RSS",
     "https://www.portalspozywczy.pl/slodycze-przekaski/wiadomosci/ceny-kakao-runely-a-czekolada-po-10-zl-ekspert-wskazuje-kiedy-to-sie-zmieni,296762.html",
-    "https://www.foodbev.com/news/pepsico-board-considers-ceo-succession-amid-concerns-over-financial-performance-wsj"
+    "https://www.foodbev.com/news/pepsico-board-considers-ceo-succession-amid-concerns-over-financial-performance-wsj",
+    "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/"
   ],
   "category_names": {},
   "category_overrides": {}
