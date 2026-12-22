@@ -237,6 +237,7 @@ SUBMIT_TOOL = {
                     "properties": {
                         "id": {"type": "integer"},
                         "reason": {"type": "string"},
+                        "category": _CATEGORY_PROP,
                     },
                     "required": ["id", "reason"],
                 },
@@ -391,7 +392,8 @@ def _extract_result(data):
     selected = _clean_items(payload.get("selected", []), want_category=True)
     if selected is None:
         return None
-    return {"selected": selected}
+    shortlist = [x for x in (payload.get("shortlist") or []) if isinstance(x, dict)]
+    return {"selected": selected, "shortlist": shortlist}
 
 
 def number_candidates(candidates):
@@ -454,7 +456,9 @@ def judge(candidates, sent, api_key, attempts=3):
     already_sent = [{"story_key": s.get("story_key", ""), "title": s.get("title", "")} for s in sent]
     prompt = (
         RULES
+        + methodology_block()
         + taste_block()
+        + skipped_block()
         + "\n\nALREADY_SENT (do not repeat these stories):\n"
         + json.dumps(already_sent, ensure_ascii=False, indent=2)
         + "\n\nCANDIDATES (choose from these only; identify each pick by its \"id\" — do not copy URLs):\n"
@@ -539,6 +543,96 @@ def fetch_og_image(url):
         return resolve_image(url) or ""
     except Exception:  # noqa: BLE001
         return ""
+
+
+# ----- owner methodology, skipped suggestions, near-miss pool --------------
+METHODOLOGY_FILE = HERE / "learning" / "methodology.json"
+SKIPPED_FILE = HERE / "learning" / "skipped-examples.json"
+MAX_METHOD_NOTES = 8
+MAX_METHOD_QUERIES = 5
+
+
+def _method_notes():
+    data = load_json(METHODOLOGY_FILE, {})
+    notes = data.get("notes", []) if isinstance(data, dict) else []
+    return [n for n in notes if isinstance(n, dict) and n.get("guideline")][-MAX_METHOD_NOTES:]
+
+
+def methodology_block():
+    """The owner's standing refinements, written from the newsletter site."""
+    lines = [f"  - {str(n['guideline']).strip()[:300]}" for n in _method_notes()]
+    if not lines:
+        return ""
+    return ("\n\n======================================================================\n"
+            "OWNER'S STANDING REFINEMENTS (added by Libi). Apply them as precise adjustments to\n"
+            "the rules above; they sharpen the filter, they do not lower the strategic bar:\n"
+            + "\n".join(lines))
+
+
+def methodology_sources():
+    """At most one extra feed, holding up to MAX_METHOD_QUERIES owner queries."""
+    qs = [str(n.get("query") or "").strip() for n in _method_notes()]
+    qs = [q for q in qs if q][:MAX_METHOD_QUERIES]
+    if not qs:
+        return []
+    from urllib.parse import quote
+    q = " OR ".join(f"({x})" for x in qs)
+    return [{"name": "Owner interests (from methodology requests)",
+             "url": f"https://news.google.com/rss/search?q={quote(q)}&hl=en-US&gl=US&ceid=US:en",
+             "max": 6}]
+
+
+def skipped_block(limit=25):
+    ex = load_json(SKIPPED_FILE, [])
+    if not isinstance(ex, list) or not ex:
+        return ""
+    lines = [f"  - [{str(e.get('category', '') or '?')}] {str(e.get('title', '')).strip()[:140]}"
+             for e in ex[-limit:] if isinstance(e, dict) and e.get("title")]
+    if not lines:
+        return ""
+    return ("\n\nSUGGESTIONS LIBI WAS SHOWN BUT DID NOT PICK (soft signal: similar stories are lower\n"
+            "priority unless clearly stronger; never a hard ban):\n" + "\n".join(lines))
+
+
+def save_near_misses(shortlist, candidates, selected, per_run=6):
+    """Keep the filter's strongest non-selected candidates as suggestions for the
+    newsletter site's 'Suggest articles' button."""
+    by_id = {c.get("id"): c for c in candidates}
+    chosen = {a.get("url") for a in selected}
+    month = current_month()
+    path = MONTHLY_DIR / f"suggest-pool-{month}.json"
+    pool = load_json(path, [])
+    if not isinstance(pool, list):
+        pool = []
+    have = {p.get("url") for p in pool} | {p.get("feed_url") for p in pool}
+    added = 0
+    for it in shortlist:
+        if added >= per_run:
+            break
+        try:
+            c = by_id.get(int(it.get("id")))
+        except (TypeError, ValueError):
+            c = None
+        if not c or c.get("url") in chosen or c.get("url") in have:
+            continue
+        link = publisher_url(c["url"])
+        if link in have:
+            continue
+        pool.append({
+            "url": link, "feed_url": c["url"], "title": c.get("title", ""),
+            "summary": c.get("summary", "")[:300], "source": c.get("source", ""),
+            "category": str(it.get("category") or "market"),
+            "reason": str(it.get("reason") or "")[:240],
+            "image": fetch_og_image(link) if added < 4 else "",
+            "seen_at": datetime.now(timezone.utc).isoformat(),
+        })
+        have.add(link)
+        added += 1
+    if added:
+        MONTHLY_DIR.mkdir(exist_ok=True)
+        path.write_text(json.dumps(pool[-300:], ensure_ascii=False, indent=2), encoding="utf-8")
+        log(f"  ✓ {added} near-miss suggestion(s) saved for the newsletter site")
+
 
 
 def save_msgmap(entries):
@@ -865,7 +959,7 @@ def dedupe_selected(selected, sent):
 
 
 def main():
-    sources = load_json(SOURCES_FILE, [])
+    sources = load_json(SOURCES_FILE, []) + methodology_sources()
     sent = load_json(SENT_FILE, [])
 
     log("① Collecting candidates from feeds...")
@@ -918,6 +1012,8 @@ def main():
         result = judge(candidates, sent, api_key)
 
     selected = resolve_ids(result["selected"], candidates)
+    if not DRY_RUN and not NO_SEND:
+        save_near_misses(result.get("shortlist") or [], candidates, selected)
     selected, deduped = dedupe_selected(selected, sent)
     if deduped:
         log(f"   ⊘ dropped {len(deduped)} duplicate(s) (same story / already sent):")
