@@ -4,11 +4,10 @@ name: F&B Daily Brief
 # On a quiet day nothing is sent (no empty WhatsApp message).
 on:
   schedule:
-    # GitHub cron is UTC. These map to Israel local time (currently UTC+3, summer).
-    # GitHub may delay a scheduled run by up to ~1h, so it fires at or after these.
-    - cron: "0 6 * * *"    # 09:00 Israel (morning)
-    - cron: "0 10 * * *"   # 13:00 Israel (midday)
-    - cron: "0 15 * * *"   # 18:00 Israel (evening)
+    # GitHub cron is UTC. Israel is UTC+2 in winter, UTC+3 in summer.
+    # GitHub may delay a scheduled run (lately by hours), so it fires at or after these.
+    - cron: "0 6 * * *"    # 08:00 Israel winter / 09:00 summer (morning)
+    - cron: "0 15 * * *"   # 17:00 Israel winter / 18:00 summer (evening)
   workflow_dispatch:
     inputs:
       test_mode:
