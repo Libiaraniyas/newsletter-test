@@ -88,3 +88,17 @@ jobs:
           else
             echo "No memory/pool changes to commit."
           fi
+
+      - name: Email alert when nothing was sent
+        # Marks the run as failed so GitHub emails the owner. Only on real runs.
+        if: ${{ !inputs.dry_run }}
+        run: |
+          n=$(cat /tmp/brief_sent_count 2>/dev/null || echo "?")
+          if [ "$n" = "0" ]; then
+            msg="No articles were sent to WhatsApp in this run. To check it with Claude: https://claude.ai/code/session_01AS1rDuuUwKdfygxYVBJKSM"
+            echo "### ⚠️ No articles sent" >> "$GITHUB_STEP_SUMMARY"
+            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+            echo "::error title=No articles sent::$msg"
+            exit 1
+          fi
+          echo "Sent: $n"
