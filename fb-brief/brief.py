@@ -531,7 +531,14 @@ def fetch_og_image(url):
                 return html.unescape(m.group(1).strip())
     except Exception:  # noqa: BLE001
         pass
-    return ""
+    # Fallback: the same resolver the manual image backfill uses (full browser
+    # headers, then a reader service for bot-blocked publishers such as
+    # foodbev.com / fooddive.com).
+    try:
+        from backfill_images import resolve_image
+        return resolve_image(url) or ""
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def save_msgmap(entries):

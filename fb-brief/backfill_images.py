@@ -22,7 +22,7 @@ import urllib.request
 import urllib.error
 
 MONTH = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("MONTH", "")
-if not re.fullmatch(r"\d{4}-\d{2}", MONTH or ""):
+if __name__ == "__main__" and not re.fullmatch(r"\d{4}-\d{2}", MONTH or ""):
     print(f"✗ bad or missing MONTH argument: {MONTH!r} (expected YYYY-MM)")
     sys.exit(2)
 

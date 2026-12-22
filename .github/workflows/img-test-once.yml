@@ -2,7 +2,7 @@ name: Image fetch test (one-off)
 on:
   push:
     branches: [claude/web-actions-setup-egzs7d]
-    paths: [tools/img-test/**, .github/workflows/img-test-once.yml]
+    paths: [tools/img-test/**, .github/workflows/img-test-once.yml, fb-brief/brief.py, fb-brief/backfill_images.py]
 permissions:
   contents: read
 jobs:
@@ -10,12 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/checkout@v4
-        with:
-          path: tools-branch
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -r fb-brief/requirements.txt && cp -r tools-branch/tools . && python tools/img-test/run.py
+      - run: pip install -r fb-brief/requirements.txt && python tools/img-test/run.py
