@@ -1,13 +1,17 @@
 name: F&B Daily Brief
 
-# Runs 3x/day on a schedule, and can also be triggered manually.
-# On a quiet day nothing is sent (no empty WhatsApp message).
+# Runs twice a day — 09:00 and 17:00 Israel time all year — and can also be
+# triggered manually. On a quiet day nothing is sent (no empty WhatsApp message).
 on:
   schedule:
-    # GitHub cron is UTC. Israel is UTC+2 in winter, UTC+3 in summer.
-    # GitHub may delay a scheduled run (lately by hours), so it fires at or after these.
-    - cron: "0 6 * * *"    # 08:00 Israel winter / 09:00 summer (morning)
-    - cron: "0 15 * * *"   # 17:00 Israel winter / 18:00 summer (evening)
+    # GitHub cron is UTC and has no time zones, so each Israel time has one cron
+    # for summer (UTC+3) and one for winter (UTC+2); the "gate" job below lets only
+    # the one that matches today's Israel offset through.
+    # GitHub may delay a scheduled run (lately by hours); it fires at or after these.
+    - cron: "0 6 * * *"    # 09:00 Israel in summer
+    - cron: "0 7 * * *"    # 09:00 Israel in winter
+    - cron: "0 14 * * *"   # 17:00 Israel in summer
+    - cron: "0 15 * * *"   # 17:00 Israel in winter
   workflow_dispatch:
     inputs:
       test_mode:
@@ -23,7 +27,31 @@ permissions:
   contents: write   # so the run can commit the updated memory file (sent.json)
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          # Manual runs always go. A scheduled run goes only if its cron hour,
+          # converted with TODAY's Israel offset, is 09:00 or 17:00.
+          if [ -z "$CRON" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          utc_hour=$(echo "$CRON" | awk '{print $2}')
+          offset=$(TZ=Asia/Jerusalem date +%z | sed 's/^+0\?//; s/00$//')
+          local_hour=$(( (10#$utc_hour + offset) % 24 ))
+          echo "cron=$CRON offset=+$offset israel_hour=$local_hour"
+          if [ "$local_hour" = 9 ] || [ "$local_hour" = 17 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "Not this season's slot — skipping."
+          fi
+
   brief:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
