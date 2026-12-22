@@ -1,0 +1,118 @@
+name: Brief doctor
+
+# Started by the "check & fix" link that a run with zero articles posts to WhatsApp
+# (the site's /fix/<token> function writes fb-brief/doctor/request.json).
+# Claude Code diagnoses the last run, fixes brief.py only if there is a real defect,
+# re-runs the brief, and posts a short result to the WhatsApp group.
+on:
+  push:
+    branches: [main]
+    paths: [fb-brief/doctor/request.json]
+  workflow_dispatch:
+    inputs:
+      notify:
+        description: "Post the result to the WhatsApp group"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: brief-doctor
+  cancel-in-progress: false
+
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r fb-brief/requirements.txt && npm install -g @anthropic-ai/claude-code
+
+      - name: Collect the last brief runs' logs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/doctor
+          ids=$(gh run list --workflow fb-daily-brief.yml --branch main --limit 3 --json databaseId -q '.[].databaseId')
+          first=1
+          for id in $ids; do
+            if [ $first = 1 ]; then gh run view "$id" --log > /tmp/doctor/last_run.log || true; first=0
+            else gh run view "$id" --log >> /tmp/doctor/prev_runs.log || true; fi
+          done
+          wc -l /tmp/doctor/*.log || true
+
+      - name: Diagnose and fix (Claude Code)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
+        run: |
+          rm -f fb-brief/doctor/result.txt
+          claude -p "$(cat fb-brief/doctor/PROMPT.md)" --model claude-opus-5-5 \
+            --dangerously-skip-permissions --max-turns 60 > /tmp/doctor/claude.out 2>&1 || true
+          tail -40 /tmp/doctor/claude.out
+
+      - name: Guard — keep only allowed, compiling changes
+        id: guard
+        run: |
+          result=$(head -1 fb-brief/doctor/result.txt 2>/dev/null | tr -d '[:space:]')
+          note=$(sed -n 2p fb-brief/doctor/result.txt 2>/dev/null)
+          rm -f fb-brief/doctor/result.txt
+          # Revert anything outside the allowed files.
+          git status --porcelain | awk '{print $2}' | while read f; do
+            case "$f" in
+              fb-brief/brief.py|fb-brief/sources.json|fb-brief/requirements.txt) ;;
+              *) git checkout -- "$f" 2>/dev/null || rm -rf "$f" ;;
+            esac
+          done
+          if ! python -m py_compile fb-brief/*.py || ! python -c "import json;json.load(open('fb-brief/sources.json'))"; then
+            git checkout -- fb-brief; result=FAILED; note="fix did not compile, reverted"
+          fi
+          [ "$result" = FIXED ] && git diff --quiet && result=NO_BUG
+          [ -z "$result" ] && result=FAILED
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          echo "Result: $result — $note"
+          echo "note=$note" >> "$GITHUB_OUTPUT"
+
+      - name: Commit the fix
+        if: steps.guard.outputs.result == 'FIXED'
+        env:
+          NOTE: ${{ steps.guard.outputs.note }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fb-brief/brief.py fb-brief/sources.json fb-brief/requirements.txt
+          git commit -m "Brief doctor: $NOTE"
+          git pull --rebase -q && git push
+
+      - name: Re-run the brief
+        if: steps.guard.outputs.result == 'FIXED'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run fb-daily-brief.yml --ref main
+
+      - name: Reply on WhatsApp
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.notify)
+        env:
+          GREEN_API_INSTANCE: ${{ secrets.GREEN_API_INSTANCE }}
+          GREEN_API_TOKEN: ${{ secrets.GREEN_API_TOKEN }}
+          GREEN_API_CHAT_ID: ${{ secrets.GREEN_API_CHAT_ID }}
+          RESULT: ${{ steps.guard.outputs.result || 'FAILED' }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, "fb-brief")
+          import brief
+          msg = {"FIXED": "✅ תוקן — הכתבות יישלחו בדקות הקרובות",
+                 "NO_BUG": "✅ נבדק — אין תקלה, פשוט לא היו כתבות מתאימות בריצה הזו"}.get(
+                 os.environ["RESULT"], "⚠️ הבדיקה לא הצליחה לתקן אוטומטית — נבדוק יחד בשיחה")
+          brief.send_whatsapp(msg)
+          PY
