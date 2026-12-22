@@ -42,7 +42,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p /tmp/doctor
-          ids=$(gh run list --workflow fb-daily-brief.yml --branch main --limit 3 --json databaseId -q '.[].databaseId')
+          # The run that posted the link first (from request.json), then the latest ones.
+          req=$(python -c "import json;print(json.load(open('fb-brief/doctor/request.json')).get('run_id',''))" 2>/dev/null || true)
+          ids=$( (echo "$req"; gh run list --workflow fb-daily-brief.yml --branch main --limit 3 --json databaseId -q '.[].databaseId') | grep -v '^$' | awk '!seen[$0]++')
           first=1
           for id in $ids; do
             if [ $first = 1 ]; then gh run view "$id" --log > /tmp/doctor/last_run.log || true; first=0
