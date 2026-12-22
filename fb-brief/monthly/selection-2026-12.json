@@ -10,10 +10,21 @@
       "image": "https://www.foodnavigator.com/resizer/v2/ZNRXTYPEG5HFHLQGG7AUK4JMZM.jpg?auth=500f645b174944ce6360a9745c27660b08cdcb911e9360f39fd676d2c54f5738&width=1200&height=630&smart=true",
       "month": "2026-12",
       "added_at": "2026-12-22T11:47:01.895Z"
+    },
+    {
+      "url": "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+      "title": "Beyond Meat CEO Ousted",
+      "summary": "Beyond Meat's CEO and founder Ethan Brown has been removed from the company amid ongoing financial and operational challenges, with former COO Brijesh Krishnaswamy named interim CEO.",
+      "category": "market",
+      "story_key": "beyond-meat-ceo-ousted",
+      "image": "https://www.foodnavigator.com/resizer/v2/NYQBQABTHJFGNPYX6VBCKECLAY.jpeg?auth=7b127131bcb43685fc384f6db0c362aa2ea3b7ef3958046dbe5ce5763e3dbd80&width=1200&height=630&smart=true",
+      "month": "2026-12",
+      "added_at": "2026-12-22T11:47:12.920Z"
     }
   ],
   "starred": [
-    "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
   ],
   "category_names": {},
   "category_overrides": {}
