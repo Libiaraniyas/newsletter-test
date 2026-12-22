@@ -490,6 +490,13 @@ def judge(candidates, sent, api_key, attempts=3):
         log(f"  model={data.get('model')} stop={data.get('stop_reason')} "
             f"in={usage.get('input_tokens')} out={usage.get('output_tokens')} "
             f"picked={'-' if result is None else len(result['selected'])}")
+        # Log the model's shortlist so a quiet run shows WHY nothing qualified.
+        for block in data.get("content", []):
+            if block.get("type") == "tool_use" and isinstance(block.get("input"), dict):
+                by_id = {c.get("id"): c.get("title", "") for c in candidates}
+                for it in (block["input"].get("shortlist") or [])[:10]:
+                    if isinstance(it, dict):
+                        log(f"    · #{it.get('id')} {str(by_id.get(it.get('id'), ''))[:70]} — {str(it.get('reason', ''))[:160]}")
         # An instant empty answer (no shortlist written, tiny output) means the
         # model skipped the review rather than judging every candidate — retry.
         if (result is not None and not result["selected"] and candidates
