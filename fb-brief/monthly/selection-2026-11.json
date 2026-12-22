@@ -160,6 +160,16 @@
       "image": "https://mercadoeconsumo.com.br/wp-content/uploads/2026/12/tomate-envato.webp",
       "month": "2026-11",
       "added_at": "2026-12-12T07:09:09.176Z"
+    },
+    {
+      "url": "https://www.portalspozywczy.pl/owoce-warzywa/wiadomosci/ceny-oliwy-runely-o-ponad-40-proc-producenci-alarmuja,297015.html",
+      "title": "Olive Oil Prices Collapse by Over 40%, Producers Sound Alarm",
+      "summary": "Olive oil prices have fallen by more than 40%, prompting warnings from producers about the impact on the industry.",
+      "category": "macro",
+      "story_key": "olive-oil-price-collapse-2026",
+      "image": "https://pliki.portalspozywczy.pl/i/20/76/66/207666_r2_940.jpg",
+      "month": "2026-11",
+      "added_at": "2026-12-22T08:45:08.089Z"
     }
   ],
   "starred": [
@@ -178,7 +188,8 @@
     "https://www.ynet.co.il/economy/article/b1ua99eafg",
     "https://www.foodnavigator.com/Article/2026/11/27/nestle-explores-wearable-tech-to-power-personalised-nutrition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/",
-    "https://mercadoeconsumo.com.br/11/12/2026/economia/inflacao-dos-alimentos-e-a-maior-em-quatro-anos-e-leva-ipca-a-482/"
+    "https://mercadoeconsumo.com.br/11/12/2026/economia/inflacao-dos-alimentos-e-a-maior-em-quatro-anos-e-leva-ipca-a-482/",
+    "https://www.portalspozywczy.pl/owoce-warzywa/wiadomosci/ceny-oliwy-runely-o-ponad-40-proc-producenci-alarmuja,297015.html"
   ],
   "category_names": {},
   "category_overrides": {
