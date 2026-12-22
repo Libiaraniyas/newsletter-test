@@ -928,6 +928,12 @@ def main():
         log("\nNO_SEND — skipping WhatsApp and memory (diagnostic only).")
         return
 
+    # Tell the workflow how many articles went out (its last step emails on zero).
+    try:
+        Path("/tmp/brief_sent_count").write_text(str(len(selected)))
+    except OSError:
+        pass
+
     if not selected:
         log("☕ No strategic news this run.")
         if TEST_MODE:
