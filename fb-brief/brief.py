@@ -674,6 +674,19 @@ def save_links(new_map):
 
 
 DOCTOR_TOKENS_FILE = MONTHLY_DIR / "doctor-tokens.json"
+ZERO_STREAK_FILE = MONTHLY_DIR / "zero-streak.json"
+
+
+def bump_zero_streak(reset=False):
+    """Count consecutive runs that sent nothing (reset when articles are sent)."""
+    data = load_json(ZERO_STREAK_FILE, {})
+    n = 0 if reset else int(data.get("count", 0) if isinstance(data, dict) else 0) + 1
+    if reset and not (isinstance(data, dict) and data.get("count")):
+        return 0   # already zero: avoid a needless file change/commit
+    MONTHLY_DIR.mkdir(exist_ok=True)
+    ZERO_STREAK_FILE.write_text(json.dumps({"count": n, "updated_at": datetime.now(timezone.utc).isoformat()},
+                                           indent=2), encoding="utf-8")
+    return n
 
 
 def notify_nothing_sent(n_candidates):
@@ -921,7 +934,13 @@ def main():
             log("   (TEST_MODE) sending heartbeat.")
             send_whatsapp("✅ בדיקת F&B Brief: הצינור עובד מקצה לקצה. אין כתבות אסטרטגיות כרגע ☕")
         else:
-            notify_nothing_sent(len(candidates))
+            # One empty run is normal; two in a row (a full day: morning + evening)
+            # is odd, so only then post the check-and-fix link — and again after
+            # every further empty day while it lasts.
+            streak = bump_zero_streak()
+            log(f"   empty runs in a row: {streak}")
+            if streak >= 2 and streak % 2 == 0:
+                notify_nothing_sent(len(candidates))
         log("\n✅ Done.")
         return
 
@@ -962,6 +981,7 @@ def main():
             }
     save_msgmap(msgmap)
     update_memory(sent, selected)
+    bump_zero_streak(reset=True)
     log("\n✅ Done.")
 
 
