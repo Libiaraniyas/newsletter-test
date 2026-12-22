@@ -58,9 +58,21 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5' }}
         run: |
           rm -f fb-brief/doctor/result.txt
+          # Hard spending cap: Claude Code stops at $2.50; the prompt allows at most two
+          # reproduction runs of the brief (~$0.15 each), so a check stays under $3.
           claude -p "$(cat fb-brief/doctor/PROMPT.md)" --model claude-opus-5-5 \
-            --dangerously-skip-permissions --max-turns 60 > /tmp/doctor/claude.out 2>&1 || true
-          tail -40 /tmp/doctor/claude.out
+            --dangerously-skip-permissions --max-turns 60 --max-budget-usd 2.5 \
+            --output-format json > /tmp/doctor/claude.json 2>/tmp/doctor/claude.err || true
+          python - <<'PY'
+          import json
+          try:
+              d = json.load(open("/tmp/doctor/claude.json"))
+          except Exception as e:
+              print("no JSON result:", e); print(open("/tmp/doctor/claude.err").read()[-3000:]); raise SystemExit
+          print(d.get("result", "")[-6000:])
+          print(f"\n💲 Claude Code cost: ${d.get('total_cost_usd', 0):.2f} "
+                f"(turns: {d.get('num_turns')}, stop: {d.get('subtype')})")
+          PY
 
       - name: Guard — keep only allowed, compiling changes
         id: guard

@@ -8,7 +8,9 @@ YOUR TASK
 1. Diagnose why nothing was sent. Read the log (candidates count, the "model=" line with
    stop reason / output tokens / picks, the "·" shortlist reasons, any ⚠️ or errors).
 2. Reproduce safely: run `NO_SEND=true python fb-brief/brief.py` (it calls the selection
-   model but never sends WhatsApp and never writes memory). You may run it up to 3 times.
+   model but never sends WhatsApp and never writes memory). At most TWO runs in total (each
+   costs money) — one to reproduce, one to verify a fix. Be economical: read only the log
+   lines and code you need.
 3. Decide:
    - NO_BUG: the pipeline works and the model reviewed the candidates (shortlist with
      reasons, hundreds of output tokens) and genuinely found nothing that meets the bar,
