@@ -30,12 +30,23 @@
       "image": "https://www.foodnavigator.com/resizer/v2/QZQEMMTM2FB47HNAGUQ452YDHA.jpg?auth=3a541df0c6680fc3df9b2f8e93d29cac1b4ad63f9fb03f4e10e23f1707c518e5&width=1200&height=630&smart=true",
       "month": "2026-12",
       "added_at": "2026-12-22T11:47:58.332Z"
+    },
+    {
+      "url": "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml",
+      "title": "Heavy Rain and Hail Threaten 2027 Coffee Harvest in Minas Gerais",
+      "summary": "Excessive rainfall and hail are threatening the 2027 coffee crop in Minas Gerais, Brazil's largest coffee-producing state.",
+      "category": "market",
+      "story_key": "brazil-minas-gerais-weather-crop-risk-2027",
+      "image": "https://s3.glbimg.com/v1/AUTH_3ec28e89a5754c7b937cbc7ade6b1ace/assets/common/cbn-200x200.png",
+      "month": "2026-12",
+      "added_at": "2026-12-22T11:48:17.792Z"
     }
   ],
   "starred": [
     "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://www.foodnavigator.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS"
+    "https://www.foodnavigator.com/Article/2026/12/17/doordash-acquisition-of-instacart-needs-more-consideration/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml"
   ],
   "category_names": {},
   "category_overrides": {}
