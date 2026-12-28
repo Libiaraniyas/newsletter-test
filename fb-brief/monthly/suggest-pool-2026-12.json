@@ -130,5 +130,71 @@
     "reason": "iFood/Caju Cade dispute in Brazil - food delivery M&A regulatory fight, tangential to core F&B categories",
     "image": "",
     "seen_at": "2026-12-28T10:21:00.314750+00:00"
+  },
+  {
+    "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/preco-do-cafe-despenca-em-2026-com-safra-recorde-mas-estoques-baixos-e-clima-mantem-mercado-volatil",
+    "feed_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnY2SWZBc0VPNE5sZkEtQ1ppR3Zab3VOREp6S3JmNmJCRHZxcWRYaGNUSHVicUYyMGtleklOd096VVNjdzRoTGt2OUl3VzdqVURKdEtIWlEzTDhLMEtKRnJkc1k2QXJKYzZKUVM2b3hmbVlhREdZVzJMMEJaTlB4QmZkRThRXzdGdnl1WWFXbld1dXNnNHNETXlmdHZoaDVERFoycDRuZEhlZDhEUXJzTkNRTzRleUtsbDhkbC1kMldxRDBxM01PcTdsa0ctNl9HaU51RUhJX2lGXy0ydE5BaFI1VTlYVzRFbGNIdDRMcG53TjFyZmpr?oc=5",
+    "title": "Preço do café despenca em 2026 com safra recorde, mas estoques baixos e clima mantêm mercado volátil - Portal do Agronegócio",
+    "summary": "Preço do café despenca em 2026 com safra recorde, mas estoques baixos e clima mantêm mercado volátil Portal do Agronegócio",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "macro",
+    "reason": "Repeats already-sent story 'brazil-coffee-price-2026-recap-volatility' (2026 coffee price recap with record crop/low stocks) - DROP as duplicate",
+    "image": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b311d2c601d7.jpg",
+    "seen_at": "2026-12-28T17:37:55.668992+00:00"
+  },
+  {
+    "url": "https://www.themarker.com/consumer/2026-12-28/ty-article/000001a2-bdad-d02c-affb-bfaf5a9b0000",
+    "feed_url": "https://www.themarker.com/consumer/2026-12-28/ty-article/000001a2-bdad-d02c-affb-bfaf5a9b0000",
+    "title": "אחרי חמישה חודשים, מיכאל לובושיץ חוזר לתפקיד מנכ\"ל קרפור",
+    "summary": "מיכאל לובושיץ חוזר לתפקיד המנכ\"ל חודשים ספורים לאחר שפינה אותו לענבל הרסון",
+    "source": "TheMarker (Israel business, Hebrew)",
+    "category": "mna",
+    "reason": "Carrefour Israel CEO reinstatement - internal management reshuffle, not a strategic category/deal move",
+    "image": "https://img.haarets.co.il/bs/000001a2-bdad-d02c-affb-bfaf5a9b0000/75/0a/fed17cfd49ad9d9507fcd26d12ce/605972-2.jpg?precrop=2215,1288,x136,y0&width=1200&height=630&cmsprod",
+    "seen_at": "2026-12-28T17:37:55.810414+00:00"
+  },
+  {
+    "url": "https://www.ynet.co.il/economy/article/hkf1ka1g7g",
+    "feed_url": "https://www.ynet.co.il/economy/article/hkf1ka1g7g",
+    "title": "בית המשפט מינה נאמנת זמנית לחברת \"אבא חטוב\"",
+    "summary": "ההחלטה התקבלה בעקבות בקשה דחופה שהגישו 13 מעובדי החברה, המפעילה תוכניות לירידה במשקל, שטענו כי היא חייבת להם כ-900 אלף שקל. החברה הסכימה למינוי נאמנת זמנית וציינה כי היא מנהלת מו\"מ מתקדם למכירת פעילותה. הדיון במתן צו לפתיחת הליכים יתקיים בפברואר",
+    "source": "Ynet Economy (Hebrew)",
+    "category": "market",
+    "reason": "Small Israeli weight-loss program company bankruptcy trustee appointment - too minor/local, not a major GLP-1 or weight-management strategic story",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/HyzRs6yGXg/HyzRs6yGXg_0_214_3000_1689_0_large.jpg",
+    "seen_at": "2026-12-28T17:37:57.540490+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001569241#utm_source=RSS",
+    "feed_url": "https://en.globes.co.il/en/article-1001569241#utm_source=RSS",
+    "title": "Shekel weakens sharply after BoI Governor quits",
+    "summary": "Analysts see the identity of the next governor as the key test of investor confidence.",
+    "source": "Globes (Israel business)",
+    "category": "macro",
+    "reason": "Shekel weakening due to BoI Governor resignation - general FX/macro news not specifically F&B relevant enough, and overlaps with id 34",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1659606210/COT_Pic/64_evllbn.jpg",
+    "seen_at": "2026-12-28T17:37:57.716466+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/prognoza-na-2027-wolniejszy-wzrost-pkb-i-nizsza-inflacja-niz-zaklada-rynek,297215.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdUJjeWc0ZUFZRlFWc1ZlSlNCOTktRmpELTBOUU1Zd0lLMHg5UVptOUdtNDNDcTNVMExRbFZ5OFJhZ05jVTEzVkhWcW85RGtaMnplQ1FYM3IzeEVzVEF5TWdHWDhlcDNTM2FISDE0RVhVNVNkM2M3NkJDMldpTDdJYng2MENWQW1CSnpCOTNtbjB5dHlTREVMd3BnN2lNYnlhY0hxdTJFWlg5bjBhU2lKLTBhUkxCeUpvVlBIQ1dtTW1RQTZ0VHlNMFBsR25XZ1FIMkhsLVBJdw?oc=5",
+    "title": "Prognoza na 2027: wolniejszy wzrost PKB i niższa inflacja niż zakłada rynek - Portal spożywczy",
+    "summary": "Prognoza na 2027: wolniejszy wzrost PKB i niższa inflacja niż zakłada rynek Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "macro",
+    "reason": "Poland 2027 GDP/inflation forecast - generic macro forecast without specific food/retail angle, borderline but lacks concrete F&B data",
+    "image": "",
+    "seen_at": "2026-12-28T17:37:58.890809+00:00"
+  },
+  {
+    "url": "https://valor.globo.com/opiniao/coluna/inflacao-ainda-mostra-sinais-de-pressao-apesar-da-economia-fraca.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2J2SVdzdjBuX1dyNFdZUWNQWEZqLUNHRE55SlNXaGNpZzJSZ1k2TmtwMU5DN0FZM25OQ3JWYi1EQmptX1c5UTJ3eGNiSjhtcUIzcXFTT0lkeW5STW1WTmVrX2NaQ0hvOTRWYTV1ODNXRHMxUHRwMjI5SUJiaFFFWjVKWnoya0swMWVWeUQtV2xjeHFRZzNoMkJCaWJKTFlkcUJGdjVLZXowTEhCTFHSAbwBQVVfeXFMT3p2M1pXc2hVTmdMOHc0QURUYmNSOUVNcGN5UDIzY0psVjkzNHZTUnpYUzhscEZkMWNoRjNNVHpaVi1jTG0wZjBCZ3FPbEFxeDI3c1JSaU1qYW9qYkxfWXkzVWxxMF9hTVlLRnZvMnEtTVlnX1ZMLXRJOF9wdi1KVkVHaTQ2a0Fmekt0MlBwNUtRdmJfYWhyNlNXRDg1QWlIYU1FMWlFb0V1ZFV0NW0yX28wU1FPMzJoUGE3aEg?oc=5",
+    "title": "Inflação ainda mostra sinais de pressão, apesar da economia fraca - Valor Econômico",
+    "summary": "Inflação ainda mostra sinais de pressão, apesar da economia fraca Valor Econômico",
+    "source": "Valor Econômico (Brazil business daily — food, retail, consumer)",
+    "category": "macro",
+    "reason": "Brazil inflation still showing pressure despite weak economy - relevant macro but lacks specific data/food angle, too generic",
+    "image": "",
+    "seen_at": "2026-12-28T17:38:00.070706+00:00"
   }
 ]
