@@ -64,5 +64,71 @@
     "reason": "Unnamed 'giant' closing unprofitable stores - too vague, no company specified, low information value.",
     "image": "",
     "seen_at": "2026-12-28T10:09:48.114250+00:00"
+  },
+  {
+    "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/mercado-antecipa-recuo-na-safra-de-cafe-e-preco-sobe-5percent-em-nova-york.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEF2NDFoZldUaUlrQkhfd2xIODJpTHluNHY1NndiSnNiZnFyS1RJaXlRTFZEWjd3Z2hUeTh3akdVVFFBc1FJS3VPYVYzS1dka3l1eGtTWWRmTjZGT1pFcWZDR0dmNXBZVHJldjJRRkV1bW5mdW9JYkJXS1VYRjZSYm5FR3dPY2I3VWlKZW82Vm5ETEpHZmVpVXFFNnRfakk0Si0xUFRqWWV4MU5RcF9JMm03SjdxVXlOUm80dVo3XzIyV3YzSzdoUVZJSnRxZjTSAd4BQVVfeXFMT1pUQkxncDV6R016OVd1MjROWmNVeVdTRHRzbjFHWUZ6aUctSURLaHlNbFlVdEhPcG9JbVd3MmF3eC01Y0JHdnl2cllvc2pIeUxxaVZ3aDFFeTRGR2ZZdGx5UFU4QThJNjlvTjNxQ21rXzBqVHNnZ3lkcGxVdzNCWGFQOG5xaFh5bDNwVFJCQm1DV3hFeDVlcEFCWlZ4QVpKTEgxWXhRbUxKXzJObFF0RTlienFLVjdDYnFJVVRHQm9neUdkRmRiUnB0TmVLNkQ2TDJjdUItY1lmOVhKeHp3?oc=5",
+    "title": "Mercado antecipa possível recuo na safra de café e preço sobe 5% em Nova York - Globo Rural",
+    "summary": "Mercado antecipa possível recuo na safra de café e preço sobe 5% em Nova York Globo Rural",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "Duplicate of already-covered Brazil coffee crop/price volatility theme - overlaps with id 112 and prior sent crop forecast stories",
+    "image": "https://s2-globorural.glbimg.com/ow2yb5e7_ve4CZftwN8KqpAIB5s=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2024/G/C/8TmO9oQAqXndio5VKsDA/40102180661-f9ce8061dc-k.jpg",
+    "seen_at": "2026-12-28T10:20:55.898383+00:00"
+  },
+  {
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/preco-cafe-arabica-nova-york-safra-brasil/",
+    "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmtVckM2cEszN25oV2Z4ZWZ6Sy1iY25PbC1xNVNuS0QwZ2FMUldsSkV2LUVMWklfZTdZYU02U3d3MDVZVHd5WVVXQ0tOR1F2YU5HMWdNXzdzMWFXeDlPM1lFejBNaGFlRnF2TmVPcGVDUGZmbVJfUGN3eWxwLXBqUkQ0aW5HN2tzdkJMOFhSU2p1dENldWJ0VENn?oc=5",
+    "title": "Preço do café arábica acumulou alta de 4,5% antes do Natal com receio sobre tamanho da safra brasileira - Times Brasil | CNBC",
+    "summary": "Preço do café arábica acumulou alta de 4,5% antes do Natal com receio sobre tamanho da safra brasileira Times Brasil | CNBC",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "Another Brazil arabica price article, redundant with id 112 on same coffee price volatility story",
+    "image": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/12/478a0658-coffeecatucai.webp",
+    "seen_at": "2026-12-28T10:20:58.729321+00:00"
+  },
+  {
+    "url": "https://www.dairyreporter.com/Article/2026/12/23/eu-takes-china-to-world-trade-organization-over-dairy-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "feed_url": "https://www.dairyreporter.com/Article/2026/12/23/eu-takes-china-to-world-trade-organization-over-dairy-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "EU takes China to World Trade Organization over dairy tariffs",
+    "summary": "The EU challenges China's dairy tariffs at the WTO, accusing Beijing of breaching trade rules amid declining European cheese and cream exports.",
+    "source": "FoodNavigator (International)",
+    "category": "macro",
+    "reason": "EU-China dairy tariff WTO dispute - macro trade story but dairy export impact is EU-specific and somewhat narrow, borderline not selected to keep bar high",
+    "image": "https://www.dairyreporter.com/resizer/v2/ZJWM4PHN2RBKBOO62ZI3UHCDFI.jpg?auth=df2af3ee56b85e10c5acfd6813db66632530c2b216e0a1df99e9ac8776de201b&width=1200&height=630&smart=true",
+    "seen_at": "2026-12-28T10:20:59.399793+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
+    "feed_url": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
+    "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
+    "summary": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+    "source": "Food Dive (US)",
+    "category": "market",
+    "reason": "Bellring/Premier Protein investor settlement - protein category relevant but mostly a legal/investor story, not core strategic signal",
+    "image": "https://imgproxy.divecdn.com/96LcrJk2zx_MRdSmNq3EO7q5sDZKB-Yee1TtRUc8Xoo/g:nowe:0:107/c:2500:1412/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00ODIzMzgwMDIuanBn.webp",
+    "seen_at": "2026-12-28T10:20:59.941922+00:00"
+  },
+  {
+    "url": "https://www.fooddive.com/news/activist-investor-flowers-foods-wonder-bread-board/886552/",
+    "feed_url": "https://www.fooddive.com/news/activist-investor-flowers-foods-wonder-bread-board/886552/",
+    "title": "Activist investor pushes for overhaul at Wonder bread maker",
+    "summary": "Hestia called for Flowers Foods to refresh its board and abandon a “failed ‘better-for-you strategy’” as shares near a 20-year low.",
+    "source": "Food Dive (US)",
+    "category": "mna",
+    "reason": "Activist investor pushes Flowers Foods overhaul - US bread company, interesting but not high strategic priority for Strauss categories",
+    "image": "",
+    "seen_at": "2026-12-28T10:20:59.941949+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmpSM0otUXNEdnh4eXZoWDMtVUpORGMtNVRvSG5OTlhXd2ptTGpna2dYOUthUmV3V3ppVHBMWTJqTmdETWRUN0RfQXFfOUNOZlpCZjhTeGFjLVFfX1BLMHNKWTBwTEpueUlhRmpYN3hseDJrOU83UFlPam8xZ2FkMDdfbkN3ODJhYjBQRlNEWmlVX0FoOENtMXFScGVXZk05VXNVS3FYbUo?oc=5",
+    "feed_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmpSM0otUXNEdnh4eXZoWDMtVUpORGMtNVRvSG5OTlhXd2ptTGpna2dYOUthUmV3V3ppVHBMWTJqTmdETWRUN0RfQXFfOUNOZlpCZjhTeGFjLVFfX1BLMHNKWTBwTEpueUlhRmpYN3hseDJrOU83UFlPam8xZ2FkMDdfbkN3ODJhYjBQRlNEWmlVX0FoOENtMXFScGVXZk05VXNVS3FYbUo?oc=5",
+    "title": "Dona da Ticket reforça ofensiva no Cade contra compra da Caju pelo iFood - NeoFeed",
+    "summary": "Dona da Ticket reforça ofensiva no Cade contra compra da Caju pelo iFood NeoFeed",
+    "source": "Brazil Journal + NeoFeed (Brazil deals, food)",
+    "category": "mna",
+    "reason": "iFood/Caju Cade dispute in Brazil - food delivery M&A regulatory fight, tangential to core F&B categories",
+    "image": "",
+    "seen_at": "2026-12-28T10:21:00.314750+00:00"
   }
 ]
