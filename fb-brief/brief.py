@@ -48,7 +48,7 @@ MSGMAP_FILE = MONTHLY_DIR / "msgmap.json"
 STATE_FILE = MONTHLY_DIR / "state.json"
 
 # ----- tunables ------------------------------------------------------------
-LOOKBACK_HOURS = 48          # only consider articles newer than this
+LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS") or 48)  # only consider articles newer than this
 MAX_PER_FEED = 15            # cap candidates per feed (protect against huge feeds)
 JUDGE_MAX_TOKENS = 16000     # selection output budget (long Google News URLs add up)
 GN_PAUSE = 2               # seconds between Google News requests
@@ -74,7 +74,7 @@ NO_SEND = os.environ.get("NO_SEND", "false").lower() == "true"
 
 # Hard safety cap on how many messages one run can send (a brief, not a feed dump).
 # Broadened single filter, so a bit higher than the old strict brief — tune freely.
-MAX_ARTICLES = 8
+MAX_ARTICLES = int(os.environ.get("MAX_ARTICLES") or 8)
 
 # "Add to monthly newsletter" link appended to each WhatsApp message. Tapping it
 # hits the Cloudflare Worker, which writes the article (starred) into the shared
@@ -456,6 +456,7 @@ def judge(candidates, sent, api_key, attempts=3):
     already_sent = [{"story_key": s.get("story_key", ""), "title": s.get("title", "")} for s in sent]
     prompt = (
         RULES
+        + catchup_block()
         + methodology_block()
         + taste_block()
         + skipped_block()
@@ -556,6 +557,15 @@ def _method_notes():
     data = load_json(METHODOLOGY_FILE, {})
     notes = data.get("notes", []) if isinstance(data, dict) else []
     return [n for n in notes if isinstance(n, dict) and n.get("guideline")][-MAX_METHOD_NOTES:]
+
+
+def catchup_block():
+    """Only on a manual catch-up run (MAX_ARTICLES set explicitly)."""
+    if not os.environ.get("MAX_ARTICLES"):
+        return ""
+    return (f"\n\nCATCH-UP RUN: the candidates cover the last {LOOKBACK_HOURS} hours, during which "
+            f"nothing was sent. Be extra strict: select AT MOST {MAX_ARTICLES} articles — only the "
+            f"{MAX_ARTICLES} most strategically important, one per story, best first.\n")
 
 
 def methodology_block():
