@@ -80,6 +80,16 @@
       "image": "https://s3.glbimg.com/v1/AUTH_3ec28e89a5754c7b937cbc7ade6b1ace/assets/common/cbn-200x200.png",
       "month": "2026-12",
       "added_at": "2026-12-22T11:48:17.792Z"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/bkj0cjygqx",
+      "title": "אחרי 60 שנה: תנובה מפסיקה לייצר שקיות חלב",
+      "summary": "תנובה תפסיק לשווק חלב בשקיות ב-4 בינואר 2027, ותקים במחלבת רחובות קו תשיעי לחלב מפוקח בקרטוני 1 ליטר, בהשקעה של כ-30 מיליון שקל. לפי סטורנקסט, מכירות השקיות צנחו בכ-80% בעשור, והחלב בשקית יהווה ב-2026 כ-3% בלבד מהחלב המפוקח.",
+      "category": "market",
+      "story_key": "tnuva-milk-bag-discontinuation",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/07/26/rkeek113gtA/rkeek113gtA_0_74_1600_901_0_large.jpg",
+      "month": "2026-12",
+      "added_at": "2026-12-28T10:12:52.920Z"
     }
   ],
   "starred": [
@@ -90,7 +100,8 @@
     "https://www.foodbev.com/news/pepsico-board-considers-ceo-succession-amid-concerns-over-financial-performance-wsj",
     "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml"
+    "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml",
+    "https://www.ynet.co.il/economy/article/bkj0cjygqx"
   ],
   "category_names": {},
   "category_overrides": {
