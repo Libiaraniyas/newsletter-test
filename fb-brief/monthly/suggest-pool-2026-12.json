@@ -251,5 +251,71 @@
     "reason": "Hojicha tea trend piece — routine beverage trend, not a strategic move, reject",
     "image": "",
     "seen_at": "2026-12-29T00:02:58.978113+00:00"
+  },
+  {
+    "url": "https://www.ynet.co.il/economy/article/s1apam11mxl",
+    "feed_url": "https://www.ynet.co.il/economy/article/s1apam11mxl",
+    "title": "הגירעון לוחץ: קרפור מוכרת שמונה סניפים ליוחננוף ב-80 מיליון שקל",
+    "summary": "הרשת, שסובלת מגירעון בהון ומקשיי תזרים, מוכרת את הנסיםים כדי להרגיע ספקים שחוששים מאי-תשלום. המכירה היא חלק מתוכניתו האחים ספיר, שרכשו 9% מהרשת ומתכננים להשתלט עליה, למזגה ולהנפיקה בשווי 4 מיליארד שקל",
+    "source": "Ynet Economy (Hebrew)",
+    "category": "mna",
+    "reason": "Carrefour Israel selling 8 branches to Yochananof — same underlying story as already-sent Electra/Sapir Carrefour saga, not a major new development; skip.",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/24/B1xn0Vdc11ml/B1xn0Vdc11ml_0_0_3000_2000_0_large.jpg",
+    "seen_at": "2026-12-29T15:47:41.218539+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001569375#utm_source=RSS",
+    "feed_url": "https://en.globes.co.il/en/article-1001569375#utm_source=RSS",
+    "title": "Competition Authority probes retail chains' pricing",
+    "summary": "The study finds that wholesale price rises are passed on to consumers more fully than price falls.",
+    "source": "Globes (Israel business)",
+    "category": "market",
+    "reason": "Israeli Competition Authority study on retail pricing asymmetry (price cuts not passed to consumers) — relevant food retail/consumer pricing dynamic, but fairly similar to already-sent price-pass-through study; borderline, include as it's a",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1784554251/IMG_20260720_111031_jy7h0m.jpg",
+    "seen_at": "2026-12-29T15:47:41.622981+00:00"
+  },
+  {
+    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/29/exportacoes-de-cafe-de-mg-caem-116percent-em-2026-mas-produto-segue-liderando-vendas-do-agronegocio.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOXVCQXlnT0lqOW5XYUQxcGMxV2hwTXhmRUVHRlhYRE9UdXM3N1hybzhIbkp0bXNoOUJQRjlaT1hxSEo3ZXIzSU5MV0pESkYwSDcyX1FnVVJhTEhXcmNGQUZ3NmhYb1V1OWVvbllYVElWRk5EWElIcU05QzNwQS1tV3NLVWd5enJQeXAtUi0wOW5zNmRzaTFoUXIwNDRTMm80UThpUjdxcnNBc0N4Ul9nYklKc3dtRVNQQ3dvWUZjM0lEdXNDcVZqZWNMNFkwV2xjNURta3VsNGtrTVpwelNNNkhhcGQ0UHB0RW5FZ0RHcVlraTDSAYICQVVfeXFMTUZWZF9PZUoya1FwUkxjWWsyTjVrTkVfWHR0QnFFd29WNzJyWHgyYUEzRTBkb1ZSNENHZ0ZqQTlQd2tNM3YwZ3hFZHFPeWI1ZmFXNTFjeHd4OVhUYnZxS2dHVnZycWdvNVJxVFp0WmpPYzRHRE1wYUt5OS14anotVUJFNms1NVdkbklEa1RaQ01VUjVoVk9HSmZzYnlWcVhnZy1lZjY1dV9hNmJyUFBBZmk3ZFEzTldmdk9lcXBVRTcxMC1xcEU0cGRFaTRwQzJ0bzN3dnFkdG5QNzE0TmN1cGdWM3FkREVuOVFrZmRUbkV1QTA4UjFKVXpDdTZDNDFoWS1n?oc=5",
+    "title": "Exportações de café de MG caem 11,6% em 2026, mas produto segue liderando vendas do agronegócio - G1",
+    "summary": "Exportações de café de MG caem 11,6% em 2026, mas produto segue liderando vendas do agronegócio G1",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "MG coffee exports fall 11.6% — duplicate of already-sent story.",
+    "image": "https://s2-g1.glbimg.com/l7Y78EQH_G5jlEbMzzggLhBLbOY=/1700x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/f/ZiIzoqSPy4AsT1AgYGrA/cafa-lavoura-diego-vargas-25.jpg",
+    "seen_at": "2026-12-29T15:47:44.798728+00:00"
+  },
+  {
+    "url": "https://g1.globo.com/mg/sul-de-minas/videos-jornal-da-eptv-2-edicao/video/exportacoes-de-cafe-de-mg-caem-116-em-2026-mas-produto-segue-liderando-vendas-15368522.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeFVaelU1MzNlQ0I1Yms0MmZGMDlHWTZtSmswaWExc3ZpbG5fdkg4Q05ab1NvR1NVRkJ0dWhuc180Mjd3US02S3lkcWFtOWZaaUZRS0FOazR0UUZZT29WNm5GcFpRNnFEMnIzZHR4WVdITjBuRXRKQUpQTkhhdExaTF8ybXYwUUJ4OFZIWWtCV1NhN1o5ZHdqQmFZUUJDbEV6b2ZrQkxDblNLUVZjaUFXeTNfZUhIaVlOVDFROUpCNFBHTkZGeXVWNWdxMFdNTTlwaHFBODlyR0tiMU9wZFVCVTlWcG4tOU5wOXAxTWZGNlN5azVNQVM4Mnp30gGIAkFVX3lxTFBia3czZUxialRCdmYybUhZeTFHMUVzUzJpNmVlb0VCc3ZhVTVPeG12bGNsRjM3N05ESXliWE9XNkh5VDI2XzRxNnEyTV8wYWlmcWNWemt1aUx2UF9scFZ2Q2FhclVpaXFnY2pJRHY3Y2NTZ1FlSlpQdWJsOWhwYVhUeVVia0pHOHZOanFvMzBKTTBmcjVPcEl3dldTTk1yTm9RRWVJb0FhTXVET3dESjkxMy1VaVhMX2g4WjFBeTIxRllKb05UeFY5REJrWEtFZzk4dlZSZnZWS0VWbVh0Wm9WUjVzbTZVVjY0RUJZNkxqeGVHUjRTclpOQ1kwVG51am9BQUdqSFJGTQ?oc=5",
+    "title": "Exportações de café de MG caem 11,6% em 2026, mas produto segue liderando vendas - G1",
+    "summary": "Exportações de café de MG caem 11,6% em 2026, mas produto segue liderando vendas G1",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "Duplicate of id 68, same MG coffee export story already sent.",
+    "image": "https://s03.video.glbimg.com/x720/15368522.jpg",
+    "seen_at": "2026-12-29T15:47:47.237235+00:00"
+  },
+  {
+    "url": "https://dinheirorural.com.br/calor-ameaca-safra-cafe-2027-precos",
+    "feed_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEbndPTlcxZDg1eGJuNkVhVnlsM0NHZVl6MDBvVHFuWWRfT09VS0h1bUphZVFacXFiTlVqM1MxSzg3SXRqVUNnNmRodzRpWkRfTHFHT09qbHRWdlNNa253VHhicmdmaENJb3RQYkRhT2kyUQ?oc=5",
+    "title": "Calor ameaça safra de café de 2027 e preocupa produtores - Dinheiro Rural",
+    "summary": "Calor ameaça safra de café de 2027 e preocupa produtores Dinheiro Rural",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "Heat threatens 2027 Brazil coffee harvest — similar/duplicate of already-sent Minas Gerais weather crop risk story.",
+    "image": "",
+    "seen_at": "2026-12-29T15:47:48.385085+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/alkohole-uzywki/wiadomosci/kultowa-fabryka-wodki-bez-chetnych-syndyk-schodzi-z-ceny-o-20-mln-zl,297197.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHJqanVVZjlydFFuS2ZqbWljNnRiQVRVV1l4X1prelJpVUhsX0lQOEEtdktiY2dxeE0xUjJSd2ZpcmhNenpWSFJ0YkVnU0VnbnZEVGF3ZmJ1dmg5N01kSlZMclplWFFXYmpkalFzQUNCV3VJeDJQbWZtZHlfN1ZkVVBBU3c1T3AzSThBR081VWJiakE1a3RaV2V4N1R5TE51T2p3OGdWVE95QkttZUpTSDNDUndtcThmVmRhUlp1eWx2b3REV3VYMmxsSjJraWNKWnIyTg?oc=5",
+    "title": "Kultowa fabryka wódki bez chętnych. Syndyk schodzi z ceny o 20 mln zł - Portal spożywczy",
+    "summary": "Kultowa fabryka wódki bez chętnych. Syndyk schodzi z ceny o 20 mln zł Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "market",
+    "reason": "Polish vodka factory sale price cut — alcohol/spirits, not core F&B strategic relevance, low quality single-company note.",
+    "image": "",
+    "seen_at": "2026-12-29T15:47:49.507624+00:00"
   }
 ]

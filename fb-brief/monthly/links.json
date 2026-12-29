@@ -1,22 +1,4 @@
 {
-  "642d3c7c36": {
-    "url": "https://www.themarker.com/consumer/2026-11-08/ty-article/.premium/000001a1-ba9f-d146-ada9-fabf774d0000",
-    "title": "יאנגו דלי משתפת פעולה עם סיטי מרקט: תבצע משלוחים מסניפי הרשת",
-    "summary": "זו הפעם הראשונה שבה יאנגו דלי תספק הזמנות שלא באמצעות החנויות החשוכות (Dark Stores) שלה. יאנגו דלי רוצה להגיע ל-30 נקודות פעילות ברחבי הארץ עד סוף 2027.",
-    "category": "market",
-    "story_key": "yango-deli-city-market-delivery-partnership",
-    "month": "2026-10",
-    "image": "https://img.haarets.co.il/bs/000001a1-ba9f-d146-ada9-fabf774d0000/a9/d2/5d73117c4303a5d997a7cc4c98a2/760910.jpg?precrop=2400,1395,x0,y74&width=1200&height=630&cmsprod"
-  },
-  "c91be59525": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/09/mondelez-growth-strategy-revealed-as-market-share-gains-accelerate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Mondelēz shifts strategy to drive growth",
-    "summary": "Mondelēz is driving growth through market share gains, emerging market expansion, affordability-focused innovation and strategic distribution in confectionery.",
-    "category": "market",
-    "story_key": "mondelez-growth-strategy-market-share",
-    "month": "2026-10",
-    "image": "https://www.foodnavigator.com/resizer/v2/ADROHOX2AZGHXB3CM5RKG3ONBM.jpg?auth=d070f0cd1ad547f965281bd6b75c6ab70ce80c81a2f869458e8ae35226c45e5b&width=1200&height=630&smart=true"
-  },
   "fbb15a0da8": {
     "url": "https://www.foodnavigator.com/Article/2026/11/09/saffron-trade-impacted-by-iran-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Saffron squeeze: How the war in Iran is hitting 'red gold'",
@@ -2612,5 +2594,23 @@
     "story_key": "turpaz-wellness-supplements-acquisition",
     "month": "2026-12",
     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1752159808/direct/KAREN_COHEN_KHAZON_no_credit_iprb0u.jpg"
+  },
+  "76f1f8c5c4": {
+    "url": "https://en.globes.co.il/en/article-1001569412#utm_source=RSS",
+    "title": "Shufersal opens first two branches in revived Hyper Neto chain",
+    "summary": "Shufersal launched its revived Hyper Neto discount chain, opening its first two branches amid a sustained decline in sales and intensifying competition in Israel's food retail market.",
+    "category": "mna",
+    "story_key": "shufersal-hyper-neto-relaunch",
+    "month": "2026-12",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798548702/c53f89d1-eabd-4f31-86bc-2a6b2de07895.png"
+  },
+  "dc79872fa0": {
+    "url": "https://www.stockmarket.et/brazils-arabica-crop-forecast-to-fall-20-opening-a-door-for-ethiopian-coffee/",
+    "title": "Brazil's Arabica Crop Forecast to Fall 20%, Opening a Door for Ethiopian Coffee",
+    "summary": "Brazil's Arabica coffee crop is forecast to decline 20%, creating a potential opening for Ethiopian coffee exporters to gain market share.",
+    "category": "macro",
+    "story_key": "brazil-arabica-crop-fall-20pct-ethiopia",
+    "month": "2026-12",
+    "image": "https://www.stockmarket.et/media/2025/03/1200x800.jpg"
   }
 }
