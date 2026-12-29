@@ -7,7 +7,9 @@ on:
     # GitHub cron is UTC and has no time zones, so each Israel time has one cron
     # for summer (UTC+3) and one for winter (UTC+2); the "gate" job below lets only
     # the one that matches today's Israel offset through.
-    # GitHub may delay a scheduled run (lately by hours); it fires at or after these.
+    # GitHub may delay a scheduled run by hours, so the real trigger is the
+    # news-digest Cloudflare worker cron (workflow_dispatch at 09:00/17:00 Israel);
+    # these crons are a backup that runs only when on time and not already triggered.
     - cron: "0 6 * * *"    # 09:00 Israel in summer
     - cron: "0 7 * * *"    # 09:00 Israel in winter
     - cron: "0 14 * * *"   # 17:00 Israel in summer
@@ -29,12 +31,15 @@ permissions:
 jobs:
   gate:
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
       - id: check
         env:
           CRON: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           # Manual runs always go. A scheduled run goes only if its cron hour,
           # converted with TODAY's Israel offset, is 09:00 or 17:00.
@@ -44,7 +49,20 @@ jobs:
           local_hour=$(( (10#$utc_hour + offset) % 24 ))
           echo "cron=$CRON offset=+$offset israel_hour=$local_hour"
           if [ "$local_hour" = 9 ] || [ "$local_hour" = 17 ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
+            # The punctual trigger is the Cloudflare worker (workflow_dispatch).
+            # GitHub's own cron is only a backup: it goes ONLY if it is on time
+            # (still within the slot's hour) AND the worker didn't already run it.
+            now_hour=$(TZ=Asia/Jerusalem date +%-H)
+            since=$(date -u -d '-3 hours' +%Y-%m-%dT%H:%M:%SZ)
+            recent=$(gh api "repos/${{ github.repository }}/actions/workflows/fb-daily-brief.yml/runs?event=workflow_dispatch&created=>$since" --jq '.total_count' 2>/dev/null || echo 0)
+            echo "now_israel_hour=$now_hour recent_dispatch_runs=$recent"
+            if [ "$now_hour" != "$local_hour" ]; then
+              echo "run=false" >> "$GITHUB_OUTPUT"; echo "GitHub started this run late — skipping (the worker trigger covers the slot)."
+            elif [ "${recent:-0}" != "0" ]; then
+              echo "run=false" >> "$GITHUB_OUTPUT"; echo "Already triggered by the worker — skipping."
+            else
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            fi
           else
             echo "run=false" >> "$GITHUB_OUTPUT"; echo "Not this season's slot — skipping."
           fi
