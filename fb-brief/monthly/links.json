@@ -1,38 +1,4 @@
 {
-  "57b78969d3": {
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckNXMWw0N3Q0M0ZjZjJTU0FZZlRKY3luR0FkcHVaekNFVnFMc2lzM2N3OFVIM1poakRKMlcyOFJrc0ZSd2N4R2sxNE15RjlsM0J4bUFKZTBPT0JXS1Jxc0VMTEUycExmamV2Sll6RWltdUF3aEU0SDFia0M2bWhyNW03SHBHLXdNYjFmQXItb2F5QVA2aTJGbmg0RnpacXJWRnR2MzNjcF8yRl9OdjFDMTZSQko3YVNwd1E?oc=5",
-    "title": "Brazil coffee exports hit record in October, government data shows",
-    "summary": "Brazil's coffee exports reached a record level in October according to government data, putting downward pressure on arabica prices as supply expands.",
-    "category": "market",
-    "story_key": "brazil-coffee-exports-record-oct2026",
-    "month": "2026-10"
-  },
-  "35bba39eab": {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2pJcFhQYlo3QVRNWUdkd1pISDZhQTVaemRDRGpoTlQ5NnZ5SHRScE1XdkR4REtob0tJTVp1NVFjcmtZb2g5RV9UbzNaOHhVdEhwdldOeW9CTWV3NGFZLVZBaVNwbFNJeHNESFRadmJZaUdvMmNMczVsa21IYmFEbmxlVTlZa3ZMell4d2t0TC1QcjBSUFU5MUtNSmdCV3BoaUFRZmdyZDN2WTNRMVdBWlVlQnNEUktGRDlEaXRiZFlLd0xsUGFnNQ?oc=5",
-    "title": "Pladis targets GLP-1-friendly nutrition and climate-resilient ingredients with second accelerator programme",
-    "summary": "Pladis has launched a second accelerator programme focused on GLP-1-friendly nutrition products and climate-resilient ingredient sourcing.",
-    "category": "tech",
-    "story_key": "pladis-glp1-accelerator-program",
-    "month": "2026-10"
-  },
-  "965c083010": {
-    "url": "https://www.dairyreporter.com/Article/2026/11/05/danone-backed-research-reveals-health-and-digestion-as-key-plant-based-dairy-drivers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Danone: Health, taste and digestive comfort drive plant-based dairy alternative consumption",
-    "summary": "Danone-backed research finds that health benefits, taste and digestive comfort are the key drivers behind consumer uptake of plant-based dairy alternatives.",
-    "category": "tech",
-    "story_key": "danone-plant-based-dairy-drivers-research",
-    "month": "2026-10",
-    "image": "https://www.dairyreporter.com/resizer/v2/YMAE45XEAFA4HGH7A3IGVDNEBA.jpg?auth=8e8d3bf6702d7d9a28524e50a557fc5abea0960a0b7eaa3aaf0f253a6b1ad1d0&width=1200&height=630&smart=true"
-  },
-  "0c19d50a3b": {
-    "url": "https://www.ynet.co.il/economy/article/ryacvhaafx",
-    "title": "לילית רוכשת את חברת מדבקות הוויטמינים My Patch",
-    "summary": "קבוצת לילית, יבואנית נארס, אסנס וקטריס, רוכשת תמורת 4 מיליון שקל 51% מחברת My Patch, שמשווקת מדבקות וולנס שמעבירות ויטמינים, משככי כאבים ומדכאי תיאבון לדם. החברה צפויה להיכנס לרשתות הפארם.",
-    "category": "mna",
-    "story_key": "lilit-mypatch-vitamin-patches-acquisition",
-    "month": "2026-10",
-    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/08/BJgSs2a6Me/BJgSs2a6Me_0_723_1996_1124_0_large.jpg"
-  },
   "642d3c7c36": {
     "url": "https://www.themarker.com/consumer/2026-11-08/ty-article/.premium/000001a1-ba9f-d146-ada9-fabf774d0000",
     "title": "יאנגו דלי משתפת פעולה עם סיטי מרקט: תבצע משלוחים מסניפי הרשת",
@@ -2610,5 +2576,41 @@
     "story_key": "hain-celestial-forbearance-debt-january",
     "month": "2026-12",
     "image": "https://www.just-food.com/wp-content/uploads/sites/28/2021/04/JF.png"
+  },
+  "85f55a994f": {
+    "url": "https://g1.globo.com/mg/sul-de-minas/video/exportacoes-de-cafe-de-mg-caem-116-em-2026-mas-produto-segue-liderando-vendas-15368520.ghtml",
+    "title": "Coffee Exports From Minas Gerais Fall 11.6% in 2026, But Product Still Leads Sales",
+    "summary": "Coffee exports from Minas Gerais state fell 11.6% in 2026 compared to the previous year, though coffee remains the state's top export product.",
+    "category": "macro",
+    "story_key": "mg-brazil-coffee-exports-2026-decline",
+    "month": "2026-12",
+    "image": "https://s01.video.glbimg.com/x720/15368520.jpg"
+  },
+  "2de732ceee": {
+    "url": "https://www.canalrural.com.br/agricultura/exportacoes-de-cafe-disparam-com-alta-de-142-nas-compras-dos-eua/",
+    "title": "Coffee Exports Surge With 142% Increase in US Purchases",
+    "summary": "Brazilian coffee exports jumped sharply in 2026, driven by a 142% increase in purchases from the United States.",
+    "category": "macro",
+    "story_key": "brazil-coffee-exports-us-surge-142pct",
+    "month": "2026-12",
+    "image": "https://imagens-cdn.canalrural.com.br/2025/09/Cafe.jpg"
+  },
+  "87a464903d": {
+    "url": "https://www.zf.ro/business-international/razboiul-branzeturilor-ce-cadou-a-facut-trump-europei-de-craciun-23319710",
+    "title": "The Cheese War: What Gift Trump Gave Europe for Christmas",
+    "summary": "A new US trade/tariff move affecting cheese trade with Europe is described as a Christmas \"gift\" with implications for European cheese producers.",
+    "category": "macro",
+    "story_key": "us-eu-cheese-tariff-trade-dispute",
+    "month": "2026-12",
+    "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23319710/1/7-lactate-prods.jpg"
+  },
+  "5dba72ed13": {
+    "url": "https://en.globes.co.il/en/article-1001569211#utm_source=RSS",
+    "title": "תורפז רוכשת חברה ישראלית בתחום פעילות חדש לפי שווי של כ–93 מיליון שקל",
+    "summary": "חברת תמציות הטעם והריח תורפז רוכשת שליטה בחברת צמחי מרפא העוסקת בייצור תוספי תזונה, ויטמינים ומינרלים, בתמורה לכ-19.7 מיליון דולר עבור 70% מהחברה. הרכישה מהווה כניסה של תורפז לעולמות הבריאות, ה-Wellness וה-Longevity.",
+    "category": "mna",
+    "story_key": "turpaz-wellness-supplements-acquisition",
+    "month": "2026-12",
+    "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1752159808/direct/KAREN_COHEN_KHAZON_no_credit_iprb0u.jpg"
   }
 }

@@ -196,5 +196,60 @@
     "reason": "Brazil inflation still showing pressure despite weak economy - relevant macro but lacks specific data/food angle, too generic",
     "image": "",
     "seen_at": "2026-12-28T17:38:00.070706+00:00"
+  },
+  {
+    "url": "https://conexaomt.com/agronegocio/preco-do-cafe-despenca-em-2026-com-safra-recorde-mas-estoques-baixos-e-clima-mantem-mercado-volatil/",
+    "feed_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWJKcW1PY2xyMmpUdnBBSk1wYlNCblZkNFVwamdQRHc0OE4yLU9ZUzVMUE1iYVN0cTA1UWFuS3ljZEVXZ19aZFVsX1Q0Q0lRV0lfR3lkdklzalEyRGNFNjIzUTZINm9yRExZOHNjYXM3MmI2YUo1RldCS0lObTJ3NlJXdVNOMHdvMnNjSmRZS1F0eUp5dkNaWlphWXR5b3FNUnlTRE9RdGJBUUs1N2cxNEk2c1ltQ3pFbEpRX19pRndHMFQ1U0p5bHhyX1hkOFk?oc=5",
+    "title": "Preço do café despenca em 2026 com safra recorde, mas estoques baixos e clima mantêm mercado volátil - CONEXÃO MT",
+    "summary": "Preço do café despenca em 2026 com safra recorde, mas estoques baixos e clima mantêm mercado volátil CONEXÃO MT",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "macro",
+    "reason": "Same recap duplicate as above (different outlet, same story)",
+    "image": "",
+    "seen_at": "2026-12-29T00:02:54.190957+00:00"
+  },
+  {
+    "url": "https://www.olharalerta.com.br/noticia/94768/exportacoes-de-cafe-disparam-com-alta-de-142-nas-compras-dos-eua",
+    "feed_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFNweldhRDdMQ0tvenZPMlItOVZfZXJ3UWIzNnlkTFRHeG9mM3pJWUk5a19kRXJlWWZESmVPcFB2dkprOHU1ZHBsYzdUVk5DSlVBeFdCQk4tUmYwdExwMmlOSk1IbzN2WWxSU1FqX0pnaEZrbUVpSGtWVGEtTUxKYUpsckJib1JWLWVVdFFTeWxudW1Wam1Ba0lvUXByWkdnbEc3dS05RGFjMzBqREE?oc=5",
+    "title": "Exportações de café disparam com alta de 142% nas compras dos EUA - Olhar Alerta",
+    "summary": "Exportações de café disparam com alta de 142% nas compras dos EUA Olhar Alerta",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "macro",
+    "reason": "Duplicate of id 64 (same story, different outlet)",
+    "image": "https://www.olharalerta.com.br/imgsite/noticias/amp-Sem-Titulo-4-copiar.jpg",
+    "seen_at": "2026-12-29T00:02:57.195208+00:00"
+  },
+  {
+    "url": "https://www.themarker.com/markets/2026-12-28/ty-article/.premium/000001a2-bdcf-df37-aff6-bfff3e190000",
+    "feed_url": "https://www.themarker.com/markets/2026-12-28/ty-article/.premium/000001a2-bdcf-df37-aff6-bfff3e190000",
+    "title": "תורפז רוכשת חברה ישראלית בתחום פעילות חדש לפי שווי של כ–93 מיליון שקל",
+    "summary": "יצרנית תמציות הטעם והריח רוכשת את השליטה בחברת צמחי מרפא העוסקת בייצור תוספי תזונה, ויטמינים, מינרלים ומוצרים מבוססי צמחי מרפא ■ הרכישה מהווה כניסה של תורפז לעולמות הבריאות, ה–Wellness וה–Longevity",
+    "source": "TheMarker (Israel business, Hebrew)",
+    "category": "mna",
+    "reason": "Duplicate of id 30/id 30 Hebrew source, same deal story",
+    "image": "https://img.haarets.co.il/bs/000001a2-bdcf-df37-aff6-bfff3e190000/c5/19/129e66c64295b30714e547264d59/287333.jpg?precrop=2400,1395,x0,y0&width=1200&height=630&cmsprod",
+    "seen_at": "2026-12-29T00:02:57.421690+00:00"
+  },
+  {
+    "url": "https://www.foodbev.com/post301/beyond-the-bean-can-tea-and-coffee-alternatives-ease-supply-chain-pressure",
+    "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY1pQdkM1cWhGZXhOUG1ib1FrV28yMUFZdjVVNTVwVUZqNUhiY3FSWGY0SWFkYVh6di1SRFQxS1oyNzhJeFBtNkVkZnBFUzRRUUFxalFmVXY1V0VXUjRDNjZZY0tQZ2dCb1E4ZnNvb1NtXzkzMHNJYXBtQTBqa19vck1kS3ZiVDROMzVubXo5d01wWG5uamJyTlRnWXdHS3FEcE5zbEtYS0RzZw?oc=5",
+    "title": "Beyond the bean: Can tea and coffee alternatives ease supply chain pressure? - FoodBev Media",
+    "summary": "Beyond the bean: Can tea and coffee alternatives ease supply chain pressure? FoodBev Media",
+    "source": "FoodBev (via Google News)",
+    "category": "tech",
+    "reason": "Tea/coffee alternatives to ease supply chain pressure — generic trend piece without specific company action, reject per rules",
+    "image": "https://static.wixstatic.com/media/nsplsh_627546793964594a615467~mv2.jpg/v1/fill/w_5000,h_4000,al_c,q_90/nsplsh_627546793964594a615467~mv2.jpg",
+    "seen_at": "2026-12-29T00:02:58.978086+00:00"
+  },
+  {
+    "url": "https://www.beveragedaily.com/Article/2026/12/28/hojicha-the-next-matcha-but-with-a-twist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "feed_url": "https://www.beveragedaily.com/Article/2026/12/28/hojicha-the-next-matcha-but-with-a-twist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+    "title": "Hojicha: The next matcha, but with a twist?",
+    "summary": "Hojicha could be the next big Japanese tea trend. Discover what's driving interest in the roasted flavour and its potential for beverage innovation.",
+    "source": "BeverageDaily",
+    "category": "tech",
+    "reason": "Hojicha tea trend piece — routine beverage trend, not a strategic move, reject",
+    "image": "",
+    "seen_at": "2026-12-29T00:02:58.978113+00:00"
   }
 ]
