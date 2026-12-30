@@ -455,11 +455,12 @@ def taste_block(limit=45):
     )
 
 
-def judge(candidates, sent, api_key, attempts=3):
+def judge(candidates, sent, api_key, attempts=3, extra=""):
     already_sent = [{"story_key": s.get("story_key", ""), "title": s.get("title", "")} for s in sent]
     prompt = (
         RULES
         + catchup_block()
+        + extra
         + methodology_block()
         + taste_block()
         + skipped_block()
@@ -560,6 +561,14 @@ def _method_notes():
     data = load_json(METHODOLOGY_FILE, {})
     notes = data.get("notes", []) if isinstance(data, dict) else []
     return [n for n in notes if isinstance(n, dict) and n.get("guideline")][-MAX_METHOD_NOTES:]
+
+
+QUIET_DAY_BLOCK = (
+    "\n\nQUIET-DAY RUN: none of these shortlisted candidates met the normal bar, and the "
+    "group should not go a whole run without any update. Select EXACTLY ONE — the most "
+    "strategically useful — UNLESS every candidate repeats an ALREADY_SENT story, is out of "
+    "scope, or is a generic roundup/market-research report; then select none. Never pick a "
+    "repeat of an already-sent story. Same summary rules as always (no invented facts).\n")
 
 
 def catchup_block():
@@ -1036,6 +1045,19 @@ def main():
         log(f"   ⊘ dropped {len(deduped)} duplicate(s) (same story / already sent):")
         for a, why in deduped:
             log(f"      - {why}: {a.get('title', '')[:70]}  [{a.get('story_key', '')}]")
+    # Quiet day: nothing met the bar, so the group would see silence and think
+    # something broke. Ask once more, over the shortlist only, for the single
+    # strongest NEW story (never a repeat of something already sent).
+    if not selected and candidates and result.get("shortlist") and not DRY_RUN:
+        ids = {int(x.get("id")) for x in result["shortlist"] if str(x.get("id", "")).isdigit()}
+        pool = [c for c in candidates if c.get("id") in ids]
+        if pool:
+            log(f"② b Quiet day — asking for the single strongest new story among {len(pool)} shortlisted...")
+            r2 = judge(pool, sent, api_key, extra=QUIET_DAY_BLOCK)
+            sel2, dd2 = dedupe_selected(resolve_ids(r2["selected"], pool), sent)
+            for a, why in dd2:
+                log(f"      - quiet-day pick dropped ({why}): {a.get('title', '')[:70]}")
+            selected = sel2[:1]
     if len(selected) > MAX_ARTICLES:
         log(f"   ↳ capping {len(selected)} → {MAX_ARTICLES} (safety valve)")
         selected = selected[:MAX_ARTICLES]
