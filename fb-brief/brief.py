@@ -288,8 +288,11 @@ def collect_candidates(sources):
             if is_gn:
                 time.sleep(GN_PAUSE)
             resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
-            if is_gn and resp.status_code == 429:
-                time.sleep(GN_RETRY_WAIT)
+            for attempt in range(1, 4):            # up to 3 retries, growing pause
+                if not (is_gn and resp.status_code == 429):
+                    break
+                log(f"  ⏳ {name}: Google News 429 — retry {attempt}/3 in {GN_RETRY_WAIT * attempt}s")
+                time.sleep(GN_RETRY_WAIT * attempt)
                 resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
@@ -741,15 +744,19 @@ def publisher_url(url):
     anything else (or any failure) returns the URL unchanged."""
     if "news.google.com" not in (url or ""):
         return url
-    try:
-        from googlenewsdecoder import gnewsdecoder
-        r = gnewsdecoder(url, interval=1)
-        if (r.get("status") or r.get("success")) and r.get("decoded_url"):
-            return r["decoded_url"]
-        log(f"  ⚠️  could not decode Google News link: {r.get('message', '')}")
-    except Exception as e:  # noqa: BLE001
-        log(f"  ⚠️  Google News decode failed: {e}")
-    return url
+    for attempt in range(3):                       # Google throttles bursts: retry
+        try:
+            from googlenewsdecoder import gnewsdecoder
+            r = gnewsdecoder(url, interval=1)
+            if (r.get("status") or r.get("success")) and r.get("decoded_url"):
+                return r["decoded_url"]
+            log(f"  ⚠️  could not decode Google News link (try {attempt + 1}/3): {r.get('message', '')}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  ⚠️  Google News decode failed (try {attempt + 1}/3): {e}")
+        time.sleep(5 * (attempt + 1))
+    # Last resort: the /rss/ form often won't open on phones; the browser form
+    # (/articles/...) opens and redirects to the article.
+    return url.replace("news.google.com/rss/articles/", "news.google.com/articles/", 1)
 
 
 def build_add_payload(a, month, image=""):
