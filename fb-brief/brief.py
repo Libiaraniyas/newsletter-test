@@ -48,7 +48,7 @@ MSGMAP_FILE = MONTHLY_DIR / "msgmap.json"
 STATE_FILE = MONTHLY_DIR / "state.json"
 
 # ----- tunables ------------------------------------------------------------
-LOOKBACK_HOURS = 48          # only consider articles newer than this
+LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS") or 48)  # only consider articles newer than this
 MAX_PER_FEED = 15            # cap candidates per feed (protect against huge feeds)
 JUDGE_MAX_TOKENS = 16000     # selection output budget (long Google News URLs add up)
 GN_PAUSE = 2               # seconds between Google News requests
@@ -74,7 +74,7 @@ NO_SEND = os.environ.get("NO_SEND", "false").lower() == "true"
 
 # Hard safety cap on how many messages one run can send (a brief, not a feed dump).
 # Broadened single filter, so a bit higher than the old strict brief — tune freely.
-MAX_ARTICLES = 8
+MAX_ARTICLES = int(os.environ.get("MAX_ARTICLES") or 8)
 
 # "Add to monthly newsletter" link appended to each WhatsApp message. Tapping it
 # hits the Cloudflare Worker, which writes the article (starred) into the shared
@@ -288,8 +288,11 @@ def collect_candidates(sources):
             if is_gn:
                 time.sleep(GN_PAUSE)
             resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
-            if is_gn and resp.status_code == 429:
-                time.sleep(GN_RETRY_WAIT)
+            for attempt in range(1, 4):            # up to 3 retries, growing pause
+                if not (is_gn and resp.status_code == 429):
+                    break
+                log(f"  ⏳ {name}: Google News 429 — retry {attempt}/3 in {GN_RETRY_WAIT * attempt}s")
+                time.sleep(GN_RETRY_WAIT * attempt)
                 resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=FEED_TIMEOUT)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
@@ -452,10 +455,12 @@ def taste_block(limit=45):
     )
 
 
-def judge(candidates, sent, api_key, attempts=3):
+def judge(candidates, sent, api_key, attempts=3, extra=""):
     already_sent = [{"story_key": s.get("story_key", ""), "title": s.get("title", "")} for s in sent]
     prompt = (
         RULES
+        + catchup_block()
+        + extra
         + methodology_block()
         + taste_block()
         + skipped_block()
@@ -556,6 +561,23 @@ def _method_notes():
     data = load_json(METHODOLOGY_FILE, {})
     notes = data.get("notes", []) if isinstance(data, dict) else []
     return [n for n in notes if isinstance(n, dict) and n.get("guideline")][-MAX_METHOD_NOTES:]
+
+
+QUIET_DAY_BLOCK = (
+    "\n\nQUIET-DAY RUN: none of these shortlisted candidates met the normal bar, and the "
+    "group should not go a whole run without any update. Select EXACTLY ONE — the most "
+    "strategically useful — UNLESS every candidate repeats an ALREADY_SENT story, is out of "
+    "scope, or is a generic roundup/market-research report; then select none. Never pick a "
+    "repeat of an already-sent story. Same summary rules as always (no invented facts).\n")
+
+
+def catchup_block():
+    """Only on a manual catch-up run (MAX_ARTICLES set explicitly)."""
+    if not os.environ.get("MAX_ARTICLES"):
+        return ""
+    return (f"\n\nCATCH-UP RUN: the candidates cover the last {LOOKBACK_HOURS} hours, during which "
+            f"nothing was sent. Be extra strict: select AT MOST {MAX_ARTICLES} articles — only the "
+            f"{MAX_ARTICLES} most strategically important, one per story, best first.\n")
 
 
 def methodology_block():
@@ -731,15 +753,19 @@ def publisher_url(url):
     anything else (or any failure) returns the URL unchanged."""
     if "news.google.com" not in (url or ""):
         return url
-    try:
-        from googlenewsdecoder import gnewsdecoder
-        r = gnewsdecoder(url, interval=1)
-        if (r.get("status") or r.get("success")) and r.get("decoded_url"):
-            return r["decoded_url"]
-        log(f"  ⚠️  could not decode Google News link: {r.get('message', '')}")
-    except Exception as e:  # noqa: BLE001
-        log(f"  ⚠️  Google News decode failed: {e}")
-    return url
+    for attempt in range(3):                       # Google throttles bursts: retry
+        try:
+            from googlenewsdecoder import gnewsdecoder
+            r = gnewsdecoder(url, interval=1)
+            if (r.get("status") or r.get("success")) and r.get("decoded_url"):
+                return r["decoded_url"]
+            log(f"  ⚠️  could not decode Google News link (try {attempt + 1}/3): {r.get('message', '')}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  ⚠️  Google News decode failed (try {attempt + 1}/3): {e}")
+        time.sleep(5 * (attempt + 1))
+    # Last resort: the /rss/ form often won't open on phones; the browser form
+    # (/articles/...) opens and redirects to the article.
+    return url.replace("news.google.com/rss/articles/", "news.google.com/articles/", 1)
 
 
 def build_add_payload(a, month, image=""):
@@ -1019,6 +1045,19 @@ def main():
         log(f"   ⊘ dropped {len(deduped)} duplicate(s) (same story / already sent):")
         for a, why in deduped:
             log(f"      - {why}: {a.get('title', '')[:70]}  [{a.get('story_key', '')}]")
+    # Quiet day: nothing met the bar, so the group would see silence and think
+    # something broke. Ask once more, over the shortlist only, for the single
+    # strongest NEW story (never a repeat of something already sent).
+    if not selected and candidates and result.get("shortlist") and not DRY_RUN:
+        ids = {int(x.get("id")) for x in result["shortlist"] if str(x.get("id", "")).isdigit()}
+        pool = [c for c in candidates if c.get("id") in ids]
+        if pool:
+            log(f"② b Quiet day — asking for the single strongest new story among {len(pool)} shortlisted...")
+            r2 = judge(pool, sent, api_key, extra=QUIET_DAY_BLOCK)
+            sel2, dd2 = dedupe_selected(resolve_ids(r2["selected"], pool), sent)
+            for a, why in dd2:
+                log(f"      - quiet-day pick dropped ({why}): {a.get('title', '')[:70]}")
+            selected = sel2[:1]
     if len(selected) > MAX_ARTICLES:
         log(f"   ↳ capping {len(selected)} → {MAX_ARTICLES} (safety valve)")
         selected = selected[:MAX_ARTICLES]
