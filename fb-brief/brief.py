@@ -564,11 +564,13 @@ def _method_notes():
 
 
 QUIET_DAY_BLOCK = (
-    "\n\nQUIET-DAY RUN: none of these shortlisted candidates met the normal bar, and the "
-    "group should not go a whole run without any update. Select EXACTLY ONE — the most "
-    "strategically useful — UNLESS every candidate repeats an ALREADY_SENT story, is out of "
-    "scope, or is a generic roundup/market-research report; then select none. Never pick a "
-    "repeat of an already-sent story. Same summary rules as always (no invented facts).\n")
+    "\n\nQUIET-DAY RUN — OVERRIDES THE NORMAL BAR: none of these shortlisted candidates met "
+    "the usual bar, and the group must not go a whole run without an update. You MUST select "
+    "EXACTLY ONE: the most strategically useful of them, even if it is only moderately strong "
+    "or its source text is thin (summarise only what the candidate actually says — no invented "
+    "facts). Prefer concrete new developments (deals, regulation taking effect, competitor "
+    "moves, notable data) over generic price blips or roundups. Select none ONLY if every "
+    "single candidate repeats a story in ALREADY_SENT.\n")
 
 
 def catchup_block():
