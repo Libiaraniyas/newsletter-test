@@ -29,7 +29,10 @@ MONTH_BLOCK = (
 
 def month_sources(month_start):
     out = []
+    only = os.environ.get("ONLY_SOURCES", "").lower()
     for s in B.load_json(B.SOURCES_FILE, []) + B.methodology_sources():
+        if only and not any(w.strip() and w.strip() in s["name"].lower() for w in only.split(",")):
+            continue
         s = dict(s)
         url = s["url"]
         if "news.google.com/rss/search" in url and "after%3A" not in url:
@@ -48,6 +51,9 @@ def main():
     cands = B.drop_known_urls(cands, sent)
     cands = B.number_candidates(cands)
     B.log(f"   → {len(cands)} candidate(s) for the month\n")
+    if os.environ.get("ONLY_SOURCES"):
+        for c in cands:
+            B.log(f"     · [{c['source'][:22]}] {c['title'][:110]}")
 
     picks = []
     for i in range(0, len(cands), BATCH):
