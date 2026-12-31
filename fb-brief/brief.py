@@ -240,15 +240,18 @@ SUBMIT_TOOL = {
             "shortlist": {
                 "type": "array",
                 "description": ("FIRST, before deciding: the 5-10 candidates that come closest to the bar, "
-                                "each with a one-line reason and an explicit verdict. verdict='select' when it "
-                                "is a concrete, new (not the same EVENT as an ALREADY_SENT story), in-scope "
-                                "development; otherwise 'reject'. Fill this even if nothing qualifies."),
+                                "each with a one-line reason and an explicit verdict. Check ALREADY_SENT first: "
+                                "'repeat' = the same event as an ALREADY_SENT story (even reworded or from another "
+                                "outlet). 'select' = a concrete AND significant new development a senior strategist "
+                                "would genuinely want today (a deal, a regulation/reform taking effect, a major "
+                                "competitor or retailer move, a notable market data point). 'reject' = anything "
+                                "else (minor, generic, outlook/opinion, out of scope). Fill this even if nothing qualifies."),
                 "items": {
                     "type": "object",
                     "properties": {
                         "id": {"type": "integer"},
                         "reason": {"type": "string"},
-                        "verdict": {"type": "string", "enum": ["select", "reject"]},
+                        "verdict": {"type": "string", "enum": ["select", "repeat", "reject"]},
                         "category": _CATEGORY_PROP,
                     },
                     "required": ["id", "reason", "verdict"],
