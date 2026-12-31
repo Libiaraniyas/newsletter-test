@@ -109,6 +109,24 @@
       "story_key": "coway-berex-revenue-global-expansion",
       "image": "",
       "added_at": "2026-12-31T08:49:44.102817+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/yokra15006927",
+      "title": "\"קמנו בבוקר וגילינו שהאוצר תוקף אותנו\": החקלאים מאיימים לחזור לרחובות",
+      "summary": "החקלאים מאיימים לחזור לרחובות במחאה על תוכנית האוצר לרפורמה במכסים על מוצרי חלב ותוצרת חקלאית.",
+      "category": "macro",
+      "story_key": "israel-farmers-protest-dairy-tariff-reform",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/30/yk15006851/yk15006851_0_0_850_637_0_large.jpg",
+      "added_at": "2026-12-31T09:10:06.327008+00:00"
+    },
+    {
+      "url": "https://www.portalspozywczy.pl/handel/wiadomosci/ceny-zywnosci-przyspiesza-w-2027-r-szczyt-podwyzek-w-iii-kwartale,296624.html",
+      "title": "Food Prices to Accelerate in Poland in 2027, Peak Expected in Q3",
+      "summary": "Food price inflation in Poland is forecast to accelerate through 2027, with the sharpest increases expected in the third quarter.",
+      "category": "macro",
+      "story_key": "poland-food-prices-2027-acceleration",
+      "image": "https://pliki.portalspozywczy.pl/i/20/72/16/207216_r2_940.jpg",
+      "added_at": "2026-12-31T09:10:06.327008+00:00"
     }
   ],
   "starred": [
@@ -121,7 +139,9 @@
     "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml",
     "https://www.stockmarket.et/brazils-arabica-crop-forecast-to-fall-20-opening-a-door-for-ethiopian-coffee/",
-    "https://www.tradingview.com/news/tradingview:0c88ad7b5b82c:0-coway-co-ltd-reports-berex-revenue-of-krw-720-6b-expands-globally/"
+    "https://www.tradingview.com/news/tradingview:0c88ad7b5b82c:0-coway-co-ltd-reports-berex-revenue-of-krw-720-6b-expands-globally/",
+    "https://www.ynet.co.il/economy/article/yokra15006927",
+    "https://www.portalspozywczy.pl/handel/wiadomosci/ceny-zywnosci-przyspiesza-w-2027-r-szczyt-podwyzek-w-iii-kwartale,296624.html"
   ],
   "category_names": {},
   "category_overrides": {
@@ -137,5 +157,5 @@
   "hidden": [
     "https://www.ynet.co.il/economy/article/bkj0cjygqx"
   ],
-  "updated_at": "2026-12-31T08:49:44.102817+00:00"
+  "updated_at": "2026-12-31T09:10:06.327008+00:00"
 }
