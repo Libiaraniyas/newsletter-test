@@ -465,6 +465,15 @@ def taste_block(limit=45):
     )
 
 
+class CreditsExhausted(Exception):
+    """The Anthropic account ran out of prepaid credits."""
+
+
+CREDITS_MSG = ("⚠️ *עדכון מהאוטומציה*\n"
+               "נגמרו הקרדיטים בחשבון Anthropic של האוטומציה, ולכן הכתבות לא נשלחו בריצה הזו.\n"
+               "יש לטעון קרדיט ב-console.anthropic.com ← Billing.")
+
+
 def judge(candidates, sent, api_key, attempts=3, extra=""):
     already_sent = [{"story_key": s.get("story_key", ""), "title": s.get("title", "")} for s in sent]
     prompt = (
@@ -499,6 +508,8 @@ def judge(candidates, sent, api_key, attempts=3, extra=""):
         )
         if resp.status_code != 200:
             log(f"  ✗ Anthropic API error {resp.status_code}: {resp.text[:500]}")
+            if "credit balance" in resp.text.lower():
+                raise CreditsExhausted(resp.text[:300])
             resp.raise_for_status()
 
         data = resp.json()
@@ -1148,4 +1159,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except CreditsExhausted:
+        log("✗ Anthropic credits exhausted — telling the group so they can top up.")
+        if not DRY_RUN and not NO_SEND:
+            try:
+                send_whatsapp(CREDITS_MSG)
+            except Exception as e:  # noqa: BLE001
+                log(f"  ✗ could not send the credits notice: {e}")
+        sys.exit(1)
