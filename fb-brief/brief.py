@@ -240,21 +240,23 @@ SUBMIT_TOOL = {
             "shortlist": {
                 "type": "array",
                 "description": ("FIRST, before deciding: the 5-10 candidates that come closest to the bar, "
-                                "each with a one-line reason why it does or does not qualify (and whether it "
-                                "repeats an ALREADY_SENT story). Fill this even if nothing qualifies."),
+                                "each with a one-line reason and an explicit verdict. verdict='select' when it "
+                                "is a concrete, new (not the same EVENT as an ALREADY_SENT story), in-scope "
+                                "development; otherwise 'reject'. Fill this even if nothing qualifies."),
                 "items": {
                     "type": "object",
                     "properties": {
                         "id": {"type": "integer"},
                         "reason": {"type": "string"},
+                        "verdict": {"type": "string", "enum": ["select", "reject"]},
                         "category": _CATEGORY_PROP,
                     },
-                    "required": ["id", "reason"],
+                    "required": ["id", "reason", "verdict"],
                 },
             },
             "selected": {
                 "type": "array",
-                "description": "Every article that passes the strategic bar (categorized for the monthly newsletter).",
+                "description": "Every shortlisted article whose verdict is 'select' — each one, no more, no fewer (categorized for the monthly newsletter).",
                 "items": {
                     "type": "object",
                     "properties": dict(_ITEM_PROPS, category=_CATEGORY_PROP),
@@ -517,7 +519,7 @@ def judge(candidates, sent, api_key, attempts=3, extra=""):
                 by_id = {c.get("id"): c.get("title", "") for c in candidates}
                 for it in (block["input"].get("shortlist") or [])[:10]:
                     if isinstance(it, dict):
-                        log(f"    · #{it.get('id')} {str(by_id.get(it.get('id'), ''))[:70]} — {str(it.get('reason', ''))[:160]}")
+                        log(f"    · #{it.get('id')} [{it.get('verdict', '?')}] {str(by_id.get(it.get('id'), ''))[:70]} — {str(it.get('reason', ''))[:160]}")
         # An instant empty answer (no shortlist written, tiny output) means the
         # model skipped the review rather than judging every candidate — retry.
         if (result is not None and not result["selected"] and candidates
