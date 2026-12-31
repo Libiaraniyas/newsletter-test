@@ -99,7 +99,12 @@
   },
   {
     "name": "Water bars & purifiers — business news (Google News)",
-    "url": "https://news.google.com/rss/search?q=%28%22water%20purifier%22%20OR%20%22water%20dispenser%22%20OR%20%22water%20filtration%22%20OR%20%22point-of-use%20water%22%20OR%20%22bottleless%20water%20cooler%22%29%20%28acquisition%20OR%20acquires%20OR%20merger%20OR%20revenue%20OR%20sales%20OR%20%22market%20share%22%20OR%20IPO%20OR%20investment%20OR%20expands%20OR%20partnership%29%20-%22market%20size%22%20-%22market%20research%22%20-CAGR%20-%22market%20report%22%20-forecast%20-review%20-obituary&hl=en-US&gl=US&ceid=US:en",
-    "max": 5
+    "url": "https://news.google.com/rss/search?q=%28Coway%20OR%20Brita%20OR%20Tami4%20OR%20Culligan%20OR%20Waterlogic%20OR%20%22water%20purifier%22%20OR%20%22water%20dispenser%22%20OR%20%22point-of-use%20water%22%20OR%20%22bottleless%20water%20cooler%22%29%20%28acquisition%20OR%20acquires%20OR%20merger%20OR%20revenue%20OR%20sales%20OR%20%22market%20share%22%20OR%20IPO%20OR%20investment%20OR%20expands%20OR%20partnership%20OR%20launches%29%20-%22market%20size%22%20-%22market%20research%22%20-CAGR%20-%22market%20report%22%20-forecast%20-review%20-obituary&hl=en-US&gl=US&ceid=US:en",
+    "max": 6
+  },
+  {
+    "name": "Water bars — Israel (Google News, Hebrew)",
+    "url": "https://news.google.com/rss/search?q=%28%22%D7%AA%D7%9E%D7%994%22%20OR%20%22%D7%91%D7%A8%20%D7%9E%D7%99%D7%9D%22%20OR%20%22%D7%91%D7%A8%D7%99%20%D7%9E%D7%99%D7%9D%22%20OR%20%22%D7%9E%D7%98%D7%94%D7%A8%20%D7%9E%D7%99%D7%9D%22%20OR%20%22%D7%9E%D7%AA%D7%A7%D7%9F%20%D7%9E%D7%99%D7%9D%22%20OR%20%22%D7%9E%D7%AA%D7%A7%D7%A0%D7%99%20%D7%9E%D7%99%D7%9D%22%29%20%28%D7%A8%D7%9B%D7%99%D7%A9%D7%94%20OR%20%D7%A8%D7%95%D7%9B%D7%A9%D7%AA%20OR%20%D7%94%D7%A9%D7%A7%D7%94%20OR%20%D7%9E%D7%A9%D7%99%D7%A7%D7%94%20OR%20%22%D7%A0%D7%AA%D7%97%20%D7%A9%D7%95%D7%A7%22%20OR%20%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA%20OR%20%D7%94%D7%9B%D7%A0%D7%A1%D7%95%D7%AA%20OR%20%D7%94%D7%A9%D7%A7%D7%A2%D7%94%20OR%20%D7%9E%D7%99%D7%96%D7%95%D7%92%20OR%20%D7%AA%D7%97%D7%A8%D7%95%D7%AA%29&hl=he&gl=IL&ceid=IL:he",
+    "max": 4
   }
 ]
