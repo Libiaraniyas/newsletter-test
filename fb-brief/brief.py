@@ -175,12 +175,20 @@ REJECT (noise — do not send):
     PR / awards / sponsorships / conferences, generic industry roundups without a
     specific company action, listicles ("Top 10..."), market-research reports
     without actual news, low-quality aggregator sites.
+  - JUDGE THE EVENT, NOT THE SNIPPET: most candidates arrive via Google News with a
+    one-line summary. A short snippet or a regional/aggregator outlet is NOT by
+    itself a reason to reject a CONCRETE development (a deal, a regulation taking
+    effect or a reform advancing, a competitor/retailer move, a notable data point).
+    Reject only if the item has no concrete event (opinion, roundup, price blip).
 
 DEDUP — NO REPEATS (by STORY, not by URL):
   - If several candidates cover the SAME event, keep only ONE, from the best source.
   - If a story appears in ALREADY_SENT below, DROP it — even from a different
     source or with different wording. The ONLY exception is a MAJOR new
     development. A new angle, a reworded headline, or a minor update does NOT qualify.
+  - "Same story" means the SAME EVENT, not the same topic. A different event in an
+    already-covered topic (e.g. a new regulation hitting coffee after earlier
+    coffee-price stories; a new step in a reform already reported) is NOT a repeat.
 
 The Strauss perspective above is ONLY for deciding WHICH articles to select.
 It must NOT appear in the summary text.
