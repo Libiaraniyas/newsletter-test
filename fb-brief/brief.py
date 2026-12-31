@@ -579,7 +579,7 @@ QUIET_DAY_BLOCK = (
     "EXACTLY ONE: the most strategically useful of them, even if it is only moderately strong "
     "or its source text is thin (summarise only what the candidate actually says — no invented "
     "facts). Prefer concrete new developments (deals, regulation taking effect, competitor "
-    "moves, notable data) over generic price blips or roundups. Select none ONLY if every "
+    "moves, notable data) over outlook/forecast pieces, generic price blips or roundups. Select none ONLY if every "
     "single candidate repeats a story in ALREADY_SENT.\n")
 
 
