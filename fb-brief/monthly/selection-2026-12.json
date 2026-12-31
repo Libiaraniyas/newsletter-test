@@ -100,6 +100,15 @@
       "image": "https://www.stockmarket.et/media/2025/03/1200x800.jpg",
       "month": "2026-12",
       "added_at": "2026-12-31T08:27:04.396Z"
+    },
+    {
+      "url": "https://www.tradingview.com/news/tradingview:0c88ad7b5b82c:0-coway-co-ltd-reports-berex-revenue-of-krw-720-6b-expands-globally/",
+      "title": "Coway Reports BEREX Revenue of KRW 720.6B, Expands Globally",
+      "summary": "Coway reported KRW 720.6 billion in revenue for its BEREX brand and is expanding the brand to global markets.",
+      "category": "market",
+      "story_key": "coway-berex-revenue-global-expansion",
+      "image": "",
+      "added_at": "2026-12-31T08:49:44.102817+00:00"
     }
   ],
   "starred": [
@@ -111,7 +120,8 @@
     "https://www.foodnavigator.com/Article/2026/12/21/nestle-danone-and-lactalis-infant-formula-crisis-uk-investigation-findings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://www.foodnavigator.com/Article/2026/12/21/beyond-meat-ceo-ousted/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "https://cbn.globo.com/belo-horizonte/noticia/2026/12/16/excesso-de-chuvas-e-granizo-ameacam-safra-de-cafe-em-minas-gerais-em-2027.ghtml",
-    "https://www.stockmarket.et/brazils-arabica-crop-forecast-to-fall-20-opening-a-door-for-ethiopian-coffee/"
+    "https://www.stockmarket.et/brazils-arabica-crop-forecast-to-fall-20-opening-a-door-for-ethiopian-coffee/",
+    "https://www.tradingview.com/news/tradingview:0c88ad7b5b82c:0-coway-co-ltd-reports-berex-revenue-of-krw-720-6b-expands-globally/"
   ],
   "category_names": {},
   "category_overrides": {
@@ -127,5 +137,5 @@
   "hidden": [
     "https://www.ynet.co.il/economy/article/bkj0cjygqx"
   ],
-  "updated_at": "2026-12-28T10:13:19.358Z"
+  "updated_at": "2026-12-31T08:49:44.102817+00:00"
 }
