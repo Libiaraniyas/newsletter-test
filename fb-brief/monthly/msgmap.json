@@ -1,12 +1,4 @@
 {
-  "3EB01A714AB936C969D864": {
-    "url": "https://www.ynet.co.il/economy/article/sqm15han4",
-    "title": "מדד אוקטובר הפתיע והאינפלציה השנתית צנחה ל-1.1%; ירידה גם במחירי הדירות",
-    "summary": "מדד המחירים לצרכן של חודש אוקטובר ירד ב-0.1%, בניגוד לתחזיות שצפו עלייה. קצב האינפלציה השנתי נקבע על 1.1%, הנמוך ביותר מאז אפריל 2021.",
-    "story_key": "israel-october-cpi-inflation-drop-1-1pct",
-    "category": "macro",
-    "sent_at": "2026-11-15T16:46:44.581418+00:00"
-  },
   "3EB05DA1D32D46501F81AE": {
     "url": "https://www.foodnavigator.com/Article/2026/11/16/private-label-sales-2026-store-brands-gain-unit-share/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Private-label unit sales edge up as national brands decline",
@@ -1966,5 +1958,13 @@
     "story_key": "brazil-arabica-crop-fall-20pct-ethiopia",
     "category": "macro",
     "sent_at": "2026-12-29T15:47:49.508694+00:00"
+  },
+  "3EB0AD5D4AB6966D04FC0D": {
+    "url": "https://valor.globo.com/empresas/noticia/2026/12/30/heineken-conclui-compra-da-better-drinks-por-cerca-de-r-400-mi-e-diversifica-portfolio-premium.ghtml",
+    "title": "Heineken Completes Acquisition of Better Drinks for About R$400 Million, Diversifying Premium Portfolio",
+    "summary": "Heineken has completed the acquisition of Better Drinks for approximately R$400 million, expanding its premium beverage portfolio in Brazil.",
+    "story_key": "heineken-better-drinks-acquisition-brazil",
+    "category": "mna",
+    "sent_at": "2026-12-31T07:09:47.282521+00:00"
   }
 }

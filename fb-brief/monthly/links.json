@@ -1,13 +1,4 @@
 {
-  "fbb15a0da8": {
-    "url": "https://www.foodnavigator.com/Article/2026/11/09/saffron-trade-impacted-by-iran-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Saffron squeeze: How the war in Iran is hitting 'red gold'",
-    "summary": "Saffron prices are being pushed up by the war in Iran, a country where around 90% of global saffron production is concentrated.",
-    "category": "macro",
-    "story_key": "saffron-iran-war-price-impact",
-    "month": "2026-10",
-    "image": "https://www.foodnavigator.com/resizer/v2/NXMEGUAETBEABH7YWUJY2A2YWI.jpg?auth=0b7d75ea3e1bd8bea8c550bed184e21f488630fdb56287717bbef174fd86ffc6&width=1200&height=630&smart=true"
-  },
   "d0ce81ee4d": {
     "url": "https://www.foodnavigator.com/Article/2026/11/09/food-companies-should-prepare-for-scrutiny-of-price-hikes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Democrats' midterm victory could bring new scrutiny to tariff-driven food price hikes",
@@ -2612,5 +2603,14 @@
     "story_key": "brazil-arabica-crop-fall-20pct-ethiopia",
     "month": "2026-12",
     "image": "https://www.stockmarket.et/media/2025/03/1200x800.jpg"
+  },
+  "8cc892f941": {
+    "url": "https://valor.globo.com/empresas/noticia/2026/12/30/heineken-conclui-compra-da-better-drinks-por-cerca-de-r-400-mi-e-diversifica-portfolio-premium.ghtml",
+    "title": "Heineken Completes Acquisition of Better Drinks for About R$400 Million, Diversifying Premium Portfolio",
+    "summary": "Heineken has completed the acquisition of Better Drinks for approximately R$400 million, expanding its premium beverage portfolio in Brazil.",
+    "category": "mna",
+    "story_key": "heineken-better-drinks-acquisition-brazil",
+    "month": "2026-12",
+    "image": "https://s2-valor.glbimg.com/kwICN6Ckeknc7EFE0u4nTZw6qME=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/V/8NTs25QfilaJfqIpIARA/inside-180522-35-1-.jpg"
   }
 }
