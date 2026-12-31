@@ -106,8 +106,10 @@ would genuinely want to see — items that make you ask "what does this mean for
 OUR strategy?". Keep a high, strategic bar (quality over quantity), but this is a
 SINGLE selection that is broader than a deals-only brief: it should ALSO capture
 the macro, commodity and consumer-trend stories that matter to an F&B strategist.
-A quiet run with zero selected items is a perfectly valid outcome — NEVER pad the
-list to reach a number.
+NEVER pad the list to reach a number — but do not drop a candidate you yourself
+judge to be a CONCRETE, NEW, IN-SCOPE event (one of the six angles below) just
+because the run is quiet or the snippet is short: such items ARE selected. Zero is
+right only when no candidate is like that.
 
 WHAT QUALIFIES — six strategic angles:
 
