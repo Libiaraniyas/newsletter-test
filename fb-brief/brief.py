@@ -240,26 +240,21 @@ SUBMIT_TOOL = {
             "shortlist": {
                 "type": "array",
                 "description": ("FIRST, before deciding: the 5-10 candidates that come closest to the bar, "
-                                "each with a one-line reason and an explicit verdict. Check ALREADY_SENT first: "
-                                "'repeat' = the same event as an ALREADY_SENT story (even reworded or from another "
-                                "outlet). 'select' = a concrete AND significant new development a senior strategist "
-                                "would genuinely want today (a deal, a regulation/reform taking effect, a major "
-                                "competitor or retailer move, a notable market data point). 'reject' = anything "
-                                "else (minor, generic, outlook/opinion, out of scope). Fill this even if nothing qualifies."),
+                                "each with a one-line reason why it does or does not qualify (and whether it "
+                                "repeats an ALREADY_SENT story). Fill this even if nothing qualifies."),
                 "items": {
                     "type": "object",
                     "properties": {
                         "id": {"type": "integer"},
                         "reason": {"type": "string"},
-                        "verdict": {"type": "string", "enum": ["select", "repeat", "reject"]},
                         "category": _CATEGORY_PROP,
                     },
-                    "required": ["id", "reason", "verdict"],
+                    "required": ["id", "reason"],
                 },
             },
             "selected": {
                 "type": "array",
-                "description": "Every shortlisted article whose verdict is 'select' — each one, no more, no fewer (categorized for the monthly newsletter).",
+                "description": "Every article that passes the strategic bar (categorized for the monthly newsletter).",
                 "items": {
                     "type": "object",
                     "properties": dict(_ITEM_PROPS, category=_CATEGORY_PROP),
@@ -522,7 +517,7 @@ def judge(candidates, sent, api_key, attempts=3, extra=""):
                 by_id = {c.get("id"): c.get("title", "") for c in candidates}
                 for it in (block["input"].get("shortlist") or [])[:10]:
                     if isinstance(it, dict):
-                        log(f"    · #{it.get('id')} [{it.get('verdict', '?')}] {str(by_id.get(it.get('id'), ''))[:70]} — {str(it.get('reason', ''))[:160]}")
+                        log(f"    · #{it.get('id')} {str(by_id.get(it.get('id'), ''))[:70]} — {str(it.get('reason', ''))[:160]}")
         # An instant empty answer (no shortlist written, tiny output) means the
         # model skipped the review rather than judging every candidate — retry.
         if (result is not None and not result["selected"] and candidates
