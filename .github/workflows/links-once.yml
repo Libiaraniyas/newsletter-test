@@ -1,0 +1,29 @@
+name: Water links (one-off)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/links-once.yml"]
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r fb-brief/requirements.txt
+      - name: Print decoded links
+        run: |
+          python - <<'PY'
+          import json, re, sys, requests, feedparser
+          sys.path.insert(0, "fb-brief")
+          import brief as B
+          for s in json.load(open("fb-brief/sources.json", encoding="utf-8")):
+              if not s["name"].startswith("Water bars"):
+                  continue
+              u = re.sub(r"(\?q=[^&]*)", lambda m: m.group(1) + "%20after%3A2026-12-01", s["url"], count=1)
+              f = feedparser.parse(requests.get(u, headers={"User-Agent": B.USER_AGENT}, timeout=20).content)
+              for e in f.entries:
+                  if re.search(r"Coway|סאנאקי", e.title):
+                      print("ITEM|" + e.title[:100] + "|" + B.publisher_url(e.link))
+          PY
