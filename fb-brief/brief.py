@@ -628,7 +628,7 @@ def skipped_block(limit=25):
             "priority unless clearly stronger; never a hard ban):\n" + "\n".join(lines))
 
 
-def save_near_misses(shortlist, candidates, selected, per_run=6):
+def save_near_misses(shortlist, candidates, selected, per_run=10):
     """Keep the filter's strongest non-selected candidates as suggestions for the
     newsletter site's 'Suggest articles' button."""
     by_id = {c.get("id"): c for c in candidates}
