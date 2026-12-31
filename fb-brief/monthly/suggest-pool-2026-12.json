@@ -438,5 +438,60 @@
     "reason": "Romania food retail 2026 retrospective roundup - generic industry summary, reject",
     "image": "",
     "seen_at": "2026-12-30T15:03:10.356201+00:00"
+  },
+  {
+    "url": "https://www.barchart.com/story/news/9483683/arabica-coffee-rebounds-as-pending-brazil-coffee-gradings-fall",
+    "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmZTS1lXTWh0R20yREl5S0s3bGw3OHFMS2FrYjE2NGFmMXJvVkM2V1IxTDl2WmxyOFJYOWFZaUdmelhfeVdNNjc2ZTFXeUFWVXhoYWlBX1E4Rno4bGEtMmIwRGNqY3VkWDlUeUZEVzY2RjM0MmFQSDJYWEIwSzRRSGxGakEtZ0d0dng0LV9weF9KZnpzNmVadUJOU25KcU5uUUtaYjVHTzIzZw?oc=5",
+    "title": "Arabica Coffee Rebounds as Pending Brazil Coffee Gradings Fall - Barchart.com",
+    "summary": "Arabica Coffee Rebounds as Pending Brazil Coffee Gradings Fall Barchart.com",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "Generic daily arabica price blip, no real news - skip",
+    "image": "",
+    "seen_at": "2026-12-31T07:02:16.180151+00:00"
+  },
+  {
+    "url": "https://www.noticiasagricolas.com.br/videos/cafe/433710-cafeicultura-brasileira-fecha-2026-com-fortes-resultados-na-exportacao-mas-atento-aos-desafios-globais-de-2027.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbXR1OUJXVkR2QkMyYVk2TERVaEo1NUhUYU40S1JHQ3FubXJyM09DT0steC1sNnU1cG92LVBOVHdKNHFwMmZFdDdFQXlOWlpEbzhrSFJrQUxDNzc2RnRud0hGVTBLVXZHZVIzRDFYZWVyRFpNbkN4aXlkUngzTUVyQ18yWTRJcVl5RTFFYjhmX1p5TmZDV1FjU2MzczJwOTFlb05hX1ZQUjVkek1Sb2FqMVYtTTAyYjV0d0Zncl81UnlsWkNpS2F3cmtLVXlxemhtam96ZUtwRkdKY2ZYcVZxaHltRTdRZFlreWRDSzAyVklYbXlVaEl5ZW5BdTA3RVpv0gGGAkFVX3lxTE13dWJGN2oybDBWM2dvLUMtdkpLU3JnUDFvaVUtMHdmTkFkc1Z6OU5BYTFGdWtpaHpELThqS3VHRVdObjMyTHRmRFdTR2tGQW83bGdPMm5iUGRUR3V2SHRWNVd3NnRsV2pDT3pQeWk1OWM5TjVXc0I0d2k2VFZOU3ZfTlhwTGluYm9XVkEwZE8xN3M1QnhLc0FZb3NBc0JEUmtaNm9GdWNuM001cURaNVRobm1WdE9CSkF3dnhvNTFwdEg2UGlaazFFQ21JT0FuUDhUUmdsTU5hRDd1MXd4cGNGQUdzUnRhMWZyMnNka0NGZ0gtR2NnT2pDSDhUWjREdjZCc1VIVlE?oc=5",
+    "title": "Cafeicultura brasileira fecha 2026 com fortes resultados na exportação, mas atento aos desafios globais de 2027 - Notícias Agrícolas",
+    "summary": "Cafeicultura brasileira fecha 2026 com fortes resultados na exportação, mas atento aos desafios globais de 2027 Notícias Agrícolas",
+    "source": "Coffee Brazil (Portuguese, via Google News)",
+    "category": "market",
+    "reason": "Brazil coffee export results for 2026 - overlaps with already-sent MG export story, not a major new development",
+    "image": "",
+    "seen_at": "2026-12-31T07:02:24.051832+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-w-grudniu-nieznacznie-wzrosla-prad-i-zywnosc-podbily-ceny,297326.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVjdfbE1UY1BJZENGTWVBczVKS3hjdGtYR0Z5WXppLVlZOERIQ0htZGk0NmVhOE5zbWNhVTJNOXlfWmg2MjRmby1vTTBSN1YwcFh5ODFMYnJoWDF4enM5M0d3NU03WDRwMHF2a0VHODgwRXhGQ3gyeFdsQnY5YjJHNDhldndvN25YaFF3Y2drS0hkYlFqbHJkdTB0c3NjNkd4VmZZblFHVXdreHhyc0VzZWJLeGF4RDFLTFJ4TFZmYm4zdmZxUlpiWDE2aHk?oc=5",
+    "title": "Inflacja w grudniu nieznacznie wzrosła. Prąd i żywność podbiły ceny - Portal spożywczy",
+    "summary": "Inflacja w grudniu nieznacznie wzrosła. Prąd i żywność podbiły ceny Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "macro",
+    "reason": "Poland December inflation uptick with food/electricity driving it - relevant macro but very thin one-line content, duplicates already-sent Poland CPI story territory",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/20/208020_r2_940.jpg",
+    "seen_at": "2026-12-31T07:02:26.896237+00:00"
+  },
+  {
+    "url": "https://www.ynet.co.il/economy/article/yokra15006927",
+    "feed_url": "https://www.ynet.co.il/economy/article/yokra15006927",
+    "title": "\"קמנו בבוקר וגילינו שהאוצר תוקף אותנו\": החקלאים מאיימים לחזור לרחובות",
+    "summary": "האם החקלאים ישובו להפגין? שרת האוצר הבהירה לראשי הענף כי היא שוקלת להחזיר את רפורמות החלב והמכסים על פירות וירקות לחוק ההסדרים. היום צפויים להיפגש בכירי הענף עם שר החקלאות במטרה לגייסו לצידם: \"רפתות ולולים ייסגרו, זו מלחמה עלינו\"",
+    "source": "Ynet Economy (Hebrew)",
+    "category": "macro",
+    "reason": "Israeli farmers threaten protests over dairy/produce tariff reforms - relevant to local agriculture/dairy but needs more concrete development; already covered similar ground previously",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/30/yk15006851/yk15006851_0_0_850_637_0_large.jpg",
+    "seen_at": "2026-12-31T07:02:27.156772+00:00"
+  },
+  {
+    "url": "https://valor.globo.com/empresas/noticia/2026/12/30/heineken-conclui-compra-da-better-drinks-por-cerca-de-r-400-mi-e-diversifica-portfolio-premium.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNzB3Mlh4TnNYYkU2dXdmR2R3dVhMUGhrTnZ1U3diTXdVaG1GbkV0djhaYXhzLUduaWNoZ3E2UExvNmJUUzYzRWRKMnNJdzYyQUV6R0JxbmUtNFNMLWlNSnVLbUtSX2psblFnMFg0ZHJ3bUMzeXZESUEtYkZ0S0ZRelptSnFHMUZUOVlZQllYekRwMHVnYVNlWXl0UGx4X0pzdFRXZnBZNGV2T0pRcHYtYmxSbXltMS15WU45dGo2N2R3MF9VaHN5eXNaN290NGVtUGZtUkwtS010SzRHZ3lOR2VnMjlhZE3SAfYBQVVfeXFMTXgyQkFKNHQ1d0V1aVJUcEJWWDcxd0ZSYUQxdUg1RXc3TmxwaWZBUlFWeWRwbkdmVWRCWDd2aFQyTXFjcFFOaEN6MkJzSWZsLWtYSk8xdG5GUXJKc1JfSVI5MmhoX0hXLW0wLVpsSVd5dzZ3ZER1X284M3VRam5wY3I1eEoxY01LQ3ZwbmFrM2VaWk02UF9lRVJ1WHA0TmNfVDJZQVYxVXZMVTNYSlV6bzNCaTY4WnMyYzRwdG0xN1pMSVFZdVQwbndOeDRGUHIxSGJPN1Ywa25TSGs0d3p1ZnF0NDJNS3dlWnZ3U1U1MUlLVDJ1cVZ3?oc=5",
+    "title": "Heineken conclui compra da Better Drinks por cerca de R$ 400 mi e diversifica portfólio premium - Valor Econômico",
+    "summary": "Heineken conclui compra da Better Drinks por cerca de R$ 400 mi e diversifica portfólio premium Valor Econômico",
+    "source": "Valor Econômico (Brazil business daily — food, retail, consumer)",
+    "category": "mna",
+    "reason": "Heineken completes acquisition of Better Drinks premium portfolio in Brazil - beverage M&A but Heineken not a priority player and deal is modest, borderline skip",
+    "image": "",
+    "seen_at": "2026-12-31T07:02:28.349915+00:00"
   }
 ]
