@@ -471,7 +471,7 @@ class CreditsExhausted(Exception):
 
 CREDITS_MSG = ("⚠️ *עדכון מהאוטומציה*\n"
                "נגמרו הקרדיטים בחשבון Anthropic של האוטומציה, ולכן הכתבות לא נשלחו בריצה הזו.\n"
-               "יש לטעון קרדיט ב-console.anthropic.com ← Billing.")
+               "לטעינת קרדיט:\nhttps://console.anthropic.com/settings/billing")
 
 
 def judge(candidates, sent, api_key, attempts=3, extra=""):
