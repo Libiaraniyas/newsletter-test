@@ -803,5 +803,60 @@
     "image": "https://www.portalspozywczy.pl/images/logo_portalspozywczy_pl.png",
     "seen_at": "2026-12-31T08:10:00.103057+00:00",
     "origin": "month-scan"
+  },
+  {
+    "url": "https://www.marketplace.org/story/2026/12/29/how-brazil-is-working-on-the-coffee-of-the-future",
+    "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNai1SV2F0MTVGdmhFMk9SUFBlOE5peDBPQjUyWFJpSjRTLUpxOHdrUU5Ed1g2V19Yb2NidTVURFI3ZzdKUU9ZTnVGZzlBTjhHb1FCX3lDRVdmSXIzYjY0VEphaTczOFRzdTFMaktGMHR0SmdWazE4b2tUWXFZQVhtNmo3V1ZNdG1NWHhPTG5pMElnN000aklVV2h3?oc=5",
+    "title": "How Brazil is working on the coffee of the future - Marketplace.org",
+    "summary": "How Brazil is working on the coffee of the future Marketplace.org",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "Generic 'coffee of the future' feature piece, no concrete event - reject",
+    "image": "https://img.apmcdn.org/b374e71bcd8b9ecde74e4b627f2411f6428165f5/widescreen/65f063-20261218-a-woman-stands-next-to-a-row-of-coffee-plants-2000.jpg",
+    "seen_at": "2026-12-31T15:03:00.495666+00:00"
+  },
+  {
+    "url": "https://en.vietnamplus.vn/weather-risks-tight-supply-support-coffee-price-recovery-post358135.vnp",
+    "feed_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXJ0VHlJUW11VmR5T1pUSzAyTjNSRUxYUl9jUmxmTHpEQ3A1RVF4X1FPeFNuNC14bGtIdHNTc0NRWHh0TjdJbUNGbXRkN2xhVVpSSGE5dzJoMS1KYTVMMzhBTVVhSDh2U0wyT1NoLW5KVVAwamV6eVZNcEQzdGgxajg5VWlrWF9TVTFneHBzd1cyR1ljNnhIc3VJYWViUQ?oc=5",
+    "title": "Weather risks, tight supply support coffee price recovery - Vietnam+ (VietnamPlus)",
+    "summary": "Weather risks, tight supply support coffee price recovery Vietnam+ (VietnamPlus)",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "Routine price-movement blip, no new concrete development - reject",
+    "image": "https://mediaen.vietnamplus.vn/images/9XmmeM-ekIeVQXUgc8JgBbDRqgfu8ZOfKNw204f8ZXBEFm6NB8JBmxu_WVLvkf9q/vnanet-cf.jpg.webp",
+    "seen_at": "2026-12-31T15:03:02.866046+00:00"
+  },
+  {
+    "url": "https://coffeetalk.com/from-origin/researchers-in-brazil-explore-hybridizing-arabica-to-develop-more-climate-resistant-coffee/",
+    "feed_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjIyYU1SOTA5NG9lV1I1SnpRX1lQSm5uZGc3bFB1a3hiOHp4aU94RDNEMWNnQmNMVzVZSmwyaGhCNkZjOS1ZeDFDN3RsYXdQa0lVam1IUG5RcVlkdlNJbUgxdy1NX1VLUUtiNWVpZjVNWlVwb1JCUlJtODQzaXJkMHM2VWJJWkE5UnhMM21yWDJldUdYZWxnZ1NXcWdHNHBRTVhENUxqLVFYR2FwcUpsMjJpbno2VVZ1NmltSlh5aEtZSnJa?oc=5",
+    "title": "Researchers in Brazil Explore Hybridizing Arabica to Develop More Climate Resistant Coffee - CoffeeTalk Magazine",
+    "summary": "Researchers in Brazil Explore Hybridizing Arabica to Develop More Climate Resistant Coffee CoffeeTalk Magazine",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "Early-stage research on arabica hybridization, interesting but no concrete business event - borderline reject",
+    "image": "https://coffeetalk.com/wp-content/uploads/michael-starkie-vn1H1PbNDkA-unsplash-scaled.jpg",
+    "seen_at": "2026-12-31T15:03:04.373295+00:00"
+  },
+  {
+    "url": "https://www.wiadomoscihandlowe.pl/branza-po-godzinach/lidl-zaprezentowal-masazer-lechtaczki-marki-wlasnej-lidl-pleasure-czy-to-zart/",
+    "feed_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHlqb1QtQTVSbEtpem5Cd3g1V3NmUk42QmpsUVRYaGJUQ2R2dVdVY1dwREt5WDlxVzAySm5tZFU3UTFuNHlsQ1RKaURMWEV0OWpaTEpwd2JSbVlwVzdNU3N3Q1pZVTRTNURpc2pFM1ZSQW5LbUh0dlo5RkZadURFT3VWWmZxZTVUQWRNX09sNGdibU9wR2d0b0NyVG1uQzRucEY2Z1d3c2dXeFpicnZWQUtHT1JtdEJIRlhRaXlvVnJ4bDdQcHhfbVFYNDU?oc=5",
+    "title": "Lidl zaprezentował… masażer łechtaczki marki własnej Lidl Pleasure. Czy to żart? - Wiadomości handlowe",
+    "summary": "Lidl zaprezentował… masażer łechtaczki marki własnej Lidl Pleasure. Czy to żart? Wiadomości handlowe",
+    "source": "Wiadomości Handlowe (Poland retail & consumer)",
+    "category": "market",
+    "reason": "Lidl novelty product (massager) - not food/beverage relevant, noise - reject",
+    "image": "https://www.wiadomoscihandlowe.pl/wp-content/uploads/2026/12/lidl-pleasure-masazer.jpg",
+    "seen_at": "2026-12-31T15:03:06.235304+00:00"
+  },
+  {
+    "url": "https://www.zf.ro/companii/retail-agrobusiness/importa-romania-mere-pere-120-mil-euro-an-daniel-gross-ceo-penny-avem-productie-mere-n-avem-depozite-le-tina-12-luni-capitolul-acesta-republica-moldova-inaintea-romaniei-23322273",
+    "feed_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcFcyc0dwa1ZKUlBnbHVnTDNwVDFNOEluVmZGWkNxS2JOZzRlYVJNWFhqdm95UTloWWlRRUdKR21DbDBQNUpJUHFEUU1rVDVnRU9UOTNVbGtFaWNLQjBSVFJOdWRseWw4X0JycGoyNm81UDFfZnZ5dlBoeWpRdU4wXzI5Z0c5Yk1Sb3BkakpfMUFsNTFKX1laS0VsUFJ3VnZlVlgxTHBSYmEtOUx5bEVOMnE5ZzU0X2JmVzdqMy0yTmowT3dDcVlJaGRrSk85UEVOenVjOWMzNmFQMGpBeGdYYzlFb1dmN2hEUXNqNmRWTnJQZEt5ZUdEc2xZRHBtcUNWOVFMWDNPVzctNGowdjVZSXhFWDRfbXEzM2NMR1ZwSVdka0RBcFo4WElnekgwYy1DZjNYZllaOHZ0NXhId3NQUFltRUR3TTN40gHLAkFVX3lxTFBVbUFPc0JEcGxjSTh5b0NNdlVIR2tYLUQ4UnV0ODZqeWtWeFVvLTZVZkpINmRDVHZOZXg0dUVpNVhWSjlRNlFOTzFNcUxrVllTYWRHRGlrZlVXWXdhV0pvclBNeUdFTk1na05lT1BXWmJsQ1NtSWFzeFpyXy1yb3lqVVgtTFc1eG5aS3dnV3dXQkpCQWNibVdHXzJDTnB1d3JiWjVxZlQ5Ukx0Y2VOYXRQOWdOakdJVUM3bGJJNlkybXN2SnZFNnhpMi1SS084YkpsdXh1YmZPNGZLT1RmSWVIamwtWWRpbXJIWE5lbzh4TmhnVEZ5Wmo0Z19fWkhqOFI3MjlqRGJjN3V4RGNLeE50SkozOWRGTjUxMEJDal9ua1loZXR1UEYzQ2VlX0lpM1Ntd2hXZkxSYVlYbWJHSFdHbmNLU2ItZ0ItcEU?oc=5",
+    "title": "De ce importă România mere şi pere de 120 mil. euro pe an? Daniel Gross, CEO Penny: „Noi avem producţie - Ziarul Financiar",
+    "summary": "De ce importă România mere şi pere de 120 mil. euro pe an? Daniel Gross, CEO Penny: „Noi avem producţie Ziarul Financiar",
+    "source": "Ziarul Financiar (Romania retail & agribusiness)",
+    "category": "market",
+    "reason": "Romania apple/pear import commentary from retailer CEO - interesting but more like an interview/opinion than concrete new event - reject",
+    "image": "",
+    "seen_at": "2026-12-31T15:03:07.393873+00:00"
   }
 ]
