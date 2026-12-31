@@ -127,6 +127,15 @@
       "story_key": "poland-food-prices-2027-acceleration",
       "image": "https://pliki.portalspozywczy.pl/i/20/72/16/207216_r2_940.jpg",
       "added_at": "2026-12-31T09:10:06.327008+00:00"
+    },
+    {
+      "url": "https://press.aboutamazon.com/2026/10/whole-foods-market-reveals-its-top-food-and-beverage-trend-predictions-for-2027",
+      "title": "Whole Foods Market Reveals Its Top Food and Beverage Trend Predictions for 2027",
+      "summary": "Whole Foods Market's 2027 trend forecast highlights terroir, Japanese comfort food, food as skincare and a rise in bitter flavors.",
+      "category": "tech",
+      "story_key": "whole-foods-2027-trend-predictions",
+      "image": "",
+      "added_at": "2026-12-31T09:12:54.081959+00:00"
     }
   ],
   "starred": [
@@ -141,7 +150,8 @@
     "https://www.stockmarket.et/brazils-arabica-crop-forecast-to-fall-20-opening-a-door-for-ethiopian-coffee/",
     "https://www.tradingview.com/news/tradingview:0c88ad7b5b82c:0-coway-co-ltd-reports-berex-revenue-of-krw-720-6b-expands-globally/",
     "https://www.ynet.co.il/economy/article/yokra15006927",
-    "https://www.portalspozywczy.pl/handel/wiadomosci/ceny-zywnosci-przyspiesza-w-2027-r-szczyt-podwyzek-w-iii-kwartale,296624.html"
+    "https://www.portalspozywczy.pl/handel/wiadomosci/ceny-zywnosci-przyspiesza-w-2027-r-szczyt-podwyzek-w-iii-kwartale,296624.html",
+    "https://press.aboutamazon.com/2026/10/whole-foods-market-reveals-its-top-food-and-beverage-trend-predictions-for-2027"
   ],
   "category_names": {},
   "category_overrides": {
@@ -157,5 +167,5 @@
   "hidden": [
     "https://www.ynet.co.il/economy/article/bkj0cjygqx"
   ],
-  "updated_at": "2026-12-31T09:10:06.327008+00:00"
+  "updated_at": "2026-12-31T09:12:54.081959+00:00"
 }
