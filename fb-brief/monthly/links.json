@@ -1,38 +1,4 @@
 {
-  "026e83b352": {
-    "url": "https://www.fooddive.com/news/utz-ceo-merger-snacking/874104/",
-    "title": "Utz names new CEO ahead of $2.9B go-private deal",
-    "summary": "John Lindeman will become CEO of Utz, replacing Howard Friedman, who plans to step down after the pretzel and potato chip maker is acquired in a $2.9B go-private deal.",
-    "category": "mna",
-    "story_key": "utz-go-private-ceo-change",
-    "month": "2026-10"
-  },
-  "65155a588b": {
-    "url": "https://www.fooddive.com/news/kraft-heinz-adds-nordstrom-cfo-kroger-board-kellanova-investment/874100/",
-    "title": "Kraft Heinz adds Nordstrom CFO, ex-Kroger finance chief to board",
-    "summary": "Kraft Heinz has appointed new board members including a Nordstrom CFO and an ex-Kroger finance chief, as the company sells off its North American coffee business to pay down debt.",
-    "category": "mna",
-    "story_key": "kraft-heinz-coffee-business-sale-onerock",
-    "month": "2026-10"
-  },
-  "ea6ea68725": {
-    "url": "https://www.dairyreporter.com/Article/2026/11/09/cream-cheese-losing-to-cottage-cheese-as-protein-trend-reshapes-us-dairy-market/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Cream cheese 'losing' to cottage cheese as protein trend reshapes US dairy market",
-    "summary": "Cottage cheese sales are outpacing cream cheese in the US as consumers increasingly seek out high-protein dairy products, reshaping category dynamics in the dairy aisle.",
-    "category": "market",
-    "story_key": "cottage-cheese-protein-trend-us-dairy",
-    "month": "2026-10",
-    "image": "https://www.dairyreporter.com/resizer/v2/EECGWHVKUJCHRDXX52GA3VBIHY.jpg?auth=c404a56a24f64d6455176e35cc9f7b2bba2bea9df35eecb776a267f7d57c01e0&width=1200&height=630&smart=true"
-  },
-  "d4b4eaf8a2": {
-    "url": "https://www.dairyreporter.com/Article/2026/11/09/climate-change-poses-growing-threat-to-competitiveness-of-europes-dairy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "Climate change poses growing threat to competitiveness of Europe's dairy sector",
-    "summary": "A new report warns that climate change is increasingly threatening the competitiveness of Europe's dairy sector, affecting production costs and output.",
-    "category": "macro",
-    "story_key": "europe-dairy-climate-competitiveness",
-    "month": "2026-10",
-    "image": "https://www.dairyreporter.com/resizer/v2/LIKP5QAEM5F5RA3QFMSZQM4EWA.jpg?auth=c886ac838c0165d697e13d70850b9aca51730de627f073adf5eaa8f198457239&width=1200&height=630&smart=true"
-  },
   "0ec494edf6": {
     "url": "https://www.ynet.co.il/economy/article/rknx8rk0fl",
     "title": "קראנץ' וטילון אקסטרים מתייקרים: גלידות נסטלה מעלה מחירים",
@@ -2614,5 +2580,40 @@
     "story_key": "strauss-china-water-purification-plant-2",
     "month": "2026-12",
     "image": "https://www.israelhayom.co.il/wp-content/uploads/2026/09/03/61899_170516-AG-1151_2017-05-17-1280x853.jpg"
+  },
+  "575c3fafd7": {
+    "url": "https://coffeetalk.com/for-roasters-retailers/dr-pepper-will-unwind-merger-with-keurig-after-18-billion-peets-acquisition/",
+    "title": "Dr Pepper Will Unwind Merger with Keurig After $18 Billion Peet's Acquisition",
+    "summary": "Keurig Dr Pepper plans to split apart its coffee and beverage businesses following its $18 billion acquisition of JDE Peet's. The move reverses the earlier merger structure between Dr Pepper and Keurig.",
+    "category": "mna",
+    "story_key": "keurig-drpepper-peets-unwind-merger",
+    "month": "2026-12",
+    "image": "https://coffeetalk.com/wp-content/uploads/yana-smetana-CQk19Ru-Aac-unsplash-scaled.jpg"
+  },
+  "f4339a4af1": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/cyberataki-uderzaja-w-sprzedaz-sieci-traca-tez-producenci-zywnosci,297339.html",
+    "title": "Cyberattacks Hit Retail Sales — Food Producers Also Losing Out",
+    "summary": "Recent cyberattacks on retail chains have caused sales losses, with food producers also reporting negative effects from disrupted operations.",
+    "category": "macro",
+    "story_key": "poland-cyberattack-retail-food-producers",
+    "month": "2026-12",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/27/208027_r2_940.jpg"
+  },
+  "aa930d99f7": {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-w-grudniu-nieznacznie-wzrosla-prad-i-zywnosc-podbily-ceny,297326.html",
+    "title": "December Inflation Rose Slightly — Electricity and Food Pushed Prices Up",
+    "summary": "Poland's December CPI ticked up slightly month-on-month, with electricity and food prices cited as the main drivers of the increase.",
+    "category": "macro",
+    "story_key": "poland-december-2026-inflation-food-electricity",
+    "month": "2026-12",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/20/208020_r2_940.jpg"
+  },
+  "c7161e613e": {
+    "url": "https://cccmg.com.br/destaque/consumo-de-cafe-volta-a-crescer-no-brasil-em-2026-diz-abic/",
+    "title": "Coffee Consumption Grows Again in Brazil in 2026, Says Abic",
+    "summary": "According to Brazil's coffee industry association Abic, domestic coffee consumption resumed growth in 2026 after previous declines.",
+    "category": "macro",
+    "story_key": "brazil-coffee-consumption-growth-2026",
+    "month": "2026-12"
   }
 }

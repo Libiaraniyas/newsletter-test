@@ -1,20 +1,4 @@
 {
-  "3EB09B04450AEB64D4F170": {
-    "url": "https://www.fooddive.com/news/oobli-acquired-amyris-sweet-proteins-sugar-clean-label/874765/",
-    "title": "Sugar replacement maker Oobli acquired by biotech firm Amyris",
-    "summary": "Biotech firm Amyris has acquired sweet protein maker Oobli, a deal expected to expand manufacturing scale for clean-label sweeteners.",
-    "story_key": "amyris-oobli-sweet-protein-acquisition",
-    "category": "mna",
-    "sent_at": "2026-11-16T19:59:09.220613+00:00"
-  },
-  "3EB0F957E1309961664C68": {
-    "url": "https://www.themarker.com/consumer/2026-11-16/ty-article/.premium/000001a1-e4e9-dd09-a3a9-feed6a8e0000",
-    "title": "שמנת מפוקחת אינה לבישול? תביעה ייצוגית אושרה נגד שטראוס ותנובה",
-    "summary": "בית המשפט אישר תביעה ייצוגית נגד שטראוס ותנובה בטענה ששמנת מפוקחת המשווקת \"להקצפה\" מתאימה גם לבישול, בעוד מוצר יקר יותר משווק כ\"שמנת לבישול\".",
-    "story_key": "strauss-tnuva-cream-labeling-lawsuit",
-    "category": "mna",
-    "sent_at": "2026-11-16T19:59:09.220613+00:00"
-  },
   "3EB0089F63F2F7828E2B51": {
     "url": "https://www.foodnavigator.com/Article/2026/11/17/california-approves-new-cultures-animal-free-mozzarella/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "New Culture lands California approval for precision fermentation-derived mozzarella",
@@ -1942,5 +1926,37 @@
     "story_key": "strauss-china-water-purification-plant-2",
     "category": "market",
     "sent_at": "2026-12-31T15:03:07.395677+00:00"
+  },
+  "3EB09815D2151A5465478E": {
+    "url": "https://coffeetalk.com/for-roasters-retailers/dr-pepper-will-unwind-merger-with-keurig-after-18-billion-peets-acquisition/",
+    "title": "Dr Pepper Will Unwind Merger with Keurig After $18 Billion Peet's Acquisition",
+    "summary": "Keurig Dr Pepper plans to split apart its coffee and beverage businesses following its $18 billion acquisition of JDE Peet's. The move reverses the earlier merger structure between Dr Pepper and Keurig.",
+    "story_key": "keurig-drpepper-peets-unwind-merger",
+    "category": "mna",
+    "sent_at": "2027-01-01T07:02:40.171957+00:00"
+  },
+  "3EB00E16BE96921449ADEC": {
+    "url": "https://www.portalspozywczy.pl/handel/wiadomosci/cyberataki-uderzaja-w-sprzedaz-sieci-traca-tez-producenci-zywnosci,297339.html",
+    "title": "Cyberattacks Hit Retail Sales — Food Producers Also Losing Out",
+    "summary": "Recent cyberattacks on retail chains have caused sales losses, with food producers also reporting negative effects from disrupted operations.",
+    "story_key": "poland-cyberattack-retail-food-producers",
+    "category": "macro",
+    "sent_at": "2027-01-01T07:02:40.171957+00:00"
+  },
+  "3EB054DF23F87481F3B765": {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-w-grudniu-nieznacznie-wzrosla-prad-i-zywnosc-podbily-ceny,297326.html",
+    "title": "December Inflation Rose Slightly — Electricity and Food Pushed Prices Up",
+    "summary": "Poland's December CPI ticked up slightly month-on-month, with electricity and food prices cited as the main drivers of the increase.",
+    "story_key": "poland-december-2026-inflation-food-electricity",
+    "category": "macro",
+    "sent_at": "2027-01-01T07:02:40.171957+00:00"
+  },
+  "3EB0E1A6D4B40499E499C2": {
+    "url": "https://cccmg.com.br/destaque/consumo-de-cafe-volta-a-crescer-no-brasil-em-2026-diz-abic/",
+    "title": "Coffee Consumption Grows Again in Brazil in 2026, Says Abic",
+    "summary": "According to Brazil's coffee industry association Abic, domestic coffee consumption resumed growth in 2026 after previous declines.",
+    "story_key": "brazil-coffee-consumption-growth-2026",
+    "category": "macro",
+    "sent_at": "2027-01-01T07:02:40.171957+00:00"
   }
 }

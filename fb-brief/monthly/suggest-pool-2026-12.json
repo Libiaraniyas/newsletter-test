@@ -858,5 +858,38 @@
     "reason": "Romania apple/pear import commentary from retailer CEO - interesting but more like an interview/opinion than concrete new event - reject",
     "image": "",
     "seen_at": "2026-12-31T15:03:07.393873+00:00"
+  },
+  {
+    "url": "https://www.zf.ro/companii/consumul-in-scadere-si-economia-anemica-nu-au-tinut-brandurile-noi-la-distanta-de-romania-ce-nume-internationale-mari-si-au-pus-piata-locala-pe-harta-si-de-ce-au-venit-23322197",
+    "feed_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNUV9DSnIwTndzdEM2NnJoYXVpdEUyZi1Ncl82bDhpQlc4RXBmam5KMnRkVy1fbWFZQUoxQko1T3M3SnJkMlRYMnhLOHQyaWFQcUNPSG5WbGE0RHRtYjRkcUNFLWNmNWdfZGROOG0zaHBYc2tmaHlpcnhPU0dMbG9UUUhCQ3VSLTVLVDd6clBKSWhINlBFOVU3MTJNeUJyVkpuTjFzMFQzNnVPbm9MMXBMN0hMVlptUHM4cXJQR2pCZkdxUHhDTW5nM1cxd0FaVjhCT2xoNTM2X1oxeHVMVlg2ajBWaVJockQyVUZfMnRtV1BNOWhibUh4VWxrbUpMc0NJOG1NWnNOSGJYdl9OQ3JQc21rSm44TTgyeG5GLTNvdHJpRUZLVHdLM092a9IBrgJBVV95cUxQTElicUkwNUZveUtDOVNWZm92RnNKVlk2dTROaThBUmxhRFZmdEVyWlMzZVBWR0RhTkJHam1zb2kzTW13QU0xcFZaMV9PXzVJeGxJWW1CaFlnSjZIR2hWcTlkTFpoVjl6cjBkaVZvSG00RE9mZ3ZJNmhBd0ZrVUR3bmZwUzhma2VGMHZQNEZabVAwd0t0Vzd3QlM1UXhwSUMxaU9PQWMwdjBoTVFuVW1rTG5GcFdyZnRndUE4QjV0aEJjRUp5SWJ1TjB2TG5PZXExV2ZJLVNGRWhWNmQ5S1hmajloOUw2bW50UGQ3MWtEQTA4YXRHM3dWOWRuYldqcEVIZ1NRUFlJMDRqUTFLWHhCRlZuc1pyUjVaNDhMOWN4a1pHaWVtMEZzb2ViaG1wUQ?oc=5",
+    "title": "Consumul în scădere şi economia anemică nu au ţinut brandurile noi la distanţă de România. Ce nume in - Ziarul Financiar",
+    "summary": "Consumul în scădere şi economia anemică nu au ţinut brandurile noi la distanţă de România. Ce nume in Ziarul Financiar",
+    "source": "Ziarul Financiar (Romania retail & agribusiness)",
+    "category": "macro",
+    "reason": "Romania: new brands entering despite declining consumption - consumer trend in focus market but quite generic/vague, borderline",
+    "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23322197/1/golden-goose-bun.jpg",
+    "seen_at": "2027-01-01T07:02:23.445766+00:00"
+  },
+  {
+    "url": "https://tradersunion.com/news/stocks/show/4911556-hain-celestial-slides-3-97percent-today/",
+    "feed_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ28xU05jclk4bmZSb1F6MF9JbjhqNDQwVWNMWF9QRGxSU0ljZzdNVms2ZmVyalJKNzgtVFV3aVAyYnItUTVnWVNNc3B5S18zLVRrb0VCRHJhQjZ0UGgzLXBVSEFpWGd0dVk3Vi1sMW1SYWZoZ3g3NjNVWHBHU0I3bl9zbmY3eGpDZHFNTG1tUFdUOEFh?oc=5",
+    "title": "Hain Celestial shares drop almost 4% amid negative MACD and strong ADX readings - Traders Union",
+    "summary": "Hain Celestial shares drop almost 4% amid negative MACD and strong ADX readings Traders Union",
+    "source": "Priority companies: Bel, Hain Celestial, Culligan, Xiaomi/Haier water & coffee appliances (Google News)",
+    "category": "market",
+    "reason": "Hain Celestial stock technical analysis (MACD/ADX) - not a concrete business event, just trading signals, reject",
+    "image": "",
+    "seen_at": "2027-01-01T07:02:27.211350+00:00"
+  },
+  {
+    "url": "https://www.thetimes.com/travel/destinations/south-america-travel/brazil/brazils-coffee-road-tour-qg2s20l77",
+    "feed_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXVnT2FkRXBVVlNiWk1IWVRoMkh3OEI1OWExOWhGMlA3bnd4VnR5MUhQOXhlWHFrd1lnQ1ktQTQtNGZMVEduRG0ycldRRUdERkJyNzdkNXFTc2NtckRjcDhlU25hbkd6V3NodzI0b2F1NFdXbkJudkFhaW5PYVdiUnJqVGtDUWxJNWI0RU93SThMejk0S2hHalBIajV1Z1NTSWN0b1JYNm9waDQ?oc=5",
+    "title": "The enchanting, little-known coffee trail through Brazil’s mountains - The Times",
+    "summary": "The enchanting, little-known coffee trail through Brazil’s mountains The Times",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "Generic travel/lifestyle piece on Brazil coffee trail - not a business event, reject",
+    "image": "https://www.thetimes.com/imageserver/image/90adb43d-576f-492a-9831-fc19963e004b.jpg?strip=all&format=webp&crop=4000px%2C2250px%2C0px%2C0px&resize=2360",
+    "seen_at": "2027-01-01T07:02:40.169949+00:00"
   }
 ]
