@@ -891,5 +891,93 @@
     "reason": "Generic travel/lifestyle piece on Brazil coffee trail - not a business event, reject",
     "image": "https://www.thetimes.com/imageserver/image/90adb43d-576f-492a-9831-fc19963e004b.jpg?strip=all&format=webp&crop=4000px%2C2250px%2C0px%2C0px&resize=2360",
     "seen_at": "2027-01-01T07:02:40.169949+00:00"
+  },
+  {
+    "url": "https://coffeetalk.com/top-news/brazils-conab-launches-plataforma-parque-cafeeiro-coffee-park-platform-to-track-real-time-traceability-and-compliance-with-eudr/",
+    "feed_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYXF6SHZfQml5MnNUMlZ3d05ma1FMNXhQUlJNSFBLem0tdG1xczZvYVlwOGZpWTFHSWVvSUtldXF4aXhaRklmZTFQbEx1QXdKRFFFN3BiMFB5VjhYWUl2NmxjWFlCSDZoSmRSVzAxamxGelQya19KNTV4aVc0TlBsVlhqclJpZ0tFaGNJZ1doZVY1V2ZlU24tWVNmS2ZhVGlPbWd5cUU3R1IwNFh2NW5vakFkZm5JQ05mUEpmSVU4OElxZGJ0QTBFR3dpZk51ZFhmdHdjc0tsZm9JT0J6VFc1MzcxOV9yVHdSWmpkeDdwMVcyQQ?oc=5",
+    "title": "Brazil's CONAB Launches Plataforma Parque Cafeeiro (Coffee Park Platform) to Track Real-Time Traceability and Compliance with EUDR - CoffeeTalk Magazine",
+    "summary": "Brazil's CONAB Launches Plataforma Parque Cafeeiro (Coffee Park Platform) to Track Real-Time Traceability and Compliance with EUDR CoffeeTalk Magazine",
+    "source": "Coffee (global, via Google News)",
+    "category": "market",
+    "reason": "CONAB traceability platform is EUDR-adjacent but about a new tracking tool, not a new price/market event; marginal and mostly procedural - not strategically new enough, reject",
+    "image": "https://coffeetalk.com/wp-content/uploads/kelsen-fernandes-M5EnPWrSbj0-unsplash-scaled.jpg",
+    "seen_at": "2027-01-01T15:02:38.785037+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-cpi-w-grudniu-wyniosla-mdm-0-1-proc-flash-szacunek-gus-konsensus-pap-0-0-proc-miesiac-wczesniej-0-2-proc-pap-biznes,297334.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOemNpaU9yejRwcUVpNkV3eGFyWDNpNzQ4NVdaTGEwT2NXV3RfUVFHZjdKTzV4R1FjQzEzMkEtMm9NbkN0UWJldUo0WllaSjFaN0I4WmU2ZHVzQUF5dTdnWEFOQjZneUdvdDFqS2ZFNGVocEREdEdqR3hjbkZOUXVqZE1ySzd2M2p3amFpY3JTWGYzZ05zN3Rja25yR0VkS09LRWhOYm1hd2g1LW12Y2lfSkdkSU4wNGFGNTBIbHFIby1pNHI2S3Bzb1UwcmU2WDFBY2I1YTdYa0RGbmkyTEZDb19GSkFSZHJCdVk1OEtLUk5jX0xuemVjVDdERWVUVG1nLW50X2pacG90NG04eFgxc0g3M0JaUFRpTVE?oc=5",
+    "title": "Inflacja CPI w grudniu wyniosła mdm 0,1 proc. - flash szacunek GUS. Konsensus PAP: 0,0 proc. Miesiąc wcześniej: -0,2 proc. (PAP Biznes) - Portal spożywczy",
+    "summary": "Inflacja CPI w grudniu wyniosła mdm 0,1 proc. - flash szacunek GUS. Konsensus PAP: 0,0 proc. Miesiąc wcześniej: -0,2 proc. (PAP Biznes) Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "market",
+    "reason": "Duplicate of Polish Dec CPI flash estimate, same as id 69/70, keep best one only",
+    "image": "https://pliki.portalspozywczy.pl/i/16/22/04/162204_r2_940.jpg",
+    "seen_at": "2027-01-01T15:02:41.949834+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/inflacja-cpi-w-grudniu-wyniosla-3-2-proc-rdr-flash-szacunek-gus-konsensus-pap-3-2-proc-rdr-miesiac-wczesniej-3-1-proc-rdr-pap-bi,297333.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPV1IxV1o4LU1KZFhCbVdMQWtVc3dzMnFnSmtENVVkeC1GSG00VmtHQmd6LUxWR01XaVd1NUcxMFRXdDZQNEZzUW9ZS1ZRQXJMYzJBaDJuOHBSU3ZvWFVVTjFpRi1XTGJtUVFINnNCUGNHMF9YSHNwdDRjSXl0WUxtWndHUTZCX0hIcDRyWXdrLTZRNXNwRTRoa0laYk5yMExHNFVHWUM3WFRyWUJJWkQ5VTUwZ1M0aDlEc3F1UFAyaWs0anIwdnpEekxOWFFheXB1VDNsSXBSSUpKTDNUWVp3dEpHbVQ4NDAwekRZdV80dlZVc0VnbG84OUNYX3RkdU14WmV6UGM4Z0M5U0VBbENLTDhxa0l2U2c2LWl3em1jcw?oc=5",
+    "title": "Inflacja CPI w grudniu wyniosła 3,2 proc. rdr - flash szacunek GUS. Konsensus PAP: 3,2 proc. rdr. Miesiąc wcześniej: 3,1 proc. rdr. (PAP Biznes) - Portal spożywczy",
+    "summary": "Inflacja CPI w grudniu wyniosła 3,2 proc. rdr - flash szacunek GUS. Konsensus PAP: 3,2 proc. rdr. Miesiąc wcześniej: 3,1 proc. rdr. (PAP Biznes) Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "market",
+    "reason": "Duplicate of Polish CPI flash estimate, same story as 69, drop as duplicate",
+    "image": "https://pliki.portalspozywczy.pl/i/16/21/99/162199_r2_940.jpg",
+    "seen_at": "2027-01-01T15:02:44.028216+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/pko-bp-inflacja-w-grudniu-nieznacznie-wzrosla,297326.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHVsY0JaNjFMNWdZWmllMENnRnlSSDlXLVdVOGNCWVVQcjQ0SmRJUTAzXzJFYV9rLUlMRWdRZTFqUjFIY2lqY1FNN0IwdzJ0aW1rSzNFR0xBWGI1M0NGZnFHZHFtV2RkeHl6T0ZTbDVpZDlQZFRfamJIRU5vSHlxa0Fkek5CVFFja0FlcEVaRjJGREp2NDVuc2tzUjVKVTFnaEw5Uk5ENWhNTEluY2d3QQ?oc=5",
+    "title": "PKO BP: inflacja w grudniu nieznacznie wzrosła - Portal spożywczy",
+    "summary": "PKO BP: inflacja w grudniu nieznacznie wzrosła Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "market",
+    "reason": "Duplicate PKO BP commentary on same Polish CPI data, drop as duplicate",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/20/208020_r2_940.jpg",
+    "seen_at": "2027-01-01T15:02:46.017611+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/alkohole-uzywki/wiadomosci/rynek-alkoholi-0-proc-dynamicznie-rosnie-polacy-coraz-czesciej-wybieraja-takie-trunki,297332.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcnFoTkhBdEF1RjB3SWdhZlU1UXlDeEI1ZVNfVHl0YlBjU1BVR2ZzdTRRRHNuczFOanFQS190VncwNEMyNGt0dFlwcDZZWGhWTGtEWUgxdkpUSUZma2ZxcVU5WVdsYlVKTl9iY0NCWGxXLXpJYktyUWZiNWs1ekhSSldVZ2drS2MzdlJYSUF5LXgtWV83WjA2bUhNSFQ4eVItVUpKU1FjcEpOTnV3UTdFQzJzVWlyVUd0TmtpcmlzYVpVSGFZa2F6R1VqWnBCanZ4VnM1WEdUalhuek0tV1VXRFhvaHRoQlhTMzIw?oc=5",
+    "title": "Rynek alkoholi 0 proc. dynamicznie rośnie. Polacy coraz częściej wybierają takie trunki - Portal spożywczy",
+    "summary": "Rynek alkoholi 0 proc. dynamicznie rośnie. Polacy coraz częściej wybierają takie trunki Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "market",
+    "reason": "Polish no/low-alcohol drinks market growth - consumer trend but not in core F&B strategic categories, borderline, reject as minor trend piece without concrete company action",
+    "image": "",
+    "seen_at": "2027-01-01T15:02:47.159076+00:00"
+  },
+  {
+    "url": "https://en.globes.co.il/en/article-1001569932#utm_source=RSS",
+    "feed_url": "https://en.globes.co.il/en/article-1001569932#utm_source=RSS",
+    "title": "Israeli companies bridging Europe's power production gaps",
+    "summary": "Doral unit Zephyrus plans a server farm in northern Poland adjacent to its production plant, while Enlight is acquiring a wind project in Romania combining production and storage.",
+    "source": "Globes (Israel business)",
+    "category": "market",
+    "reason": "Israeli companies in Poland/Romania energy sector, not food related, reject",
+    "image": "",
+    "seen_at": "2027-01-01T15:02:47.159090+00:00"
+  },
+  {
+    "url": "https://www.ynet.co.il/economy/article/yokra15006747",
+    "feed_url": "https://www.ynet.co.il/economy/article/yokra15006747",
+    "title": "\"לא קניתי מוצר מעלי אקספרס ושמתי את הפרצוף שלי\": העסק החדש של רותם סלע",
+    "summary": "אחת הפרזנטוריות המרוויחות בישראל החליטה לעבור לצד השני ולהשקיע מכספה במותג משלה - Better. יחד עם שותפה יהונתן גל היא מספרת על הכניסה לשוק הצפוף של תוספי התזונה, הפגישות העסקיות בסלון ביתה, המחירים הגבוהים והשאיפה להקים אימפריית וולנס כמו גווינת' פאלטרו",
+    "source": "Ynet Economy (Hebrew)",
+    "category": "market",
+    "reason": "Israeli celebrity wellness/supplement brand launch, more lifestyle/PR than strategic, reject",
+    "image": "",
+    "seen_at": "2027-01-01T15:02:47.159097+00:00"
+  },
+  {
+    "url": "https://www.themarker.com/markets/2027-01-01/ty-article/.highlight/000001a2-d086-de77-a7e7-f2b79da60000",
+    "feed_url": "https://www.themarker.com/markets/2027-01-01/ty-article/.highlight/000001a2-d086-de77-a7e7-f2b79da60000",
+    "title": "הימור של 170 מיליון דולר: מור נכנסת לחברת משחקי הקזינו סאנפלאוור - לפי שווי של 3 מיליארד",
+    "summary": "לאחר שהמייסדים ובעלי מניות גדולים העדיפו לא למכור, נכנסת מור גמל ופנסיה כשותפה בפלטפורמת חיזוי ומשחקי מזל של רם מזרחי ובן גופר ■ החברה מייצרת רווח תפעולי של כ-100 מיליון דולר בחודש וחילקה באחרונה דיווידנד של עד 300 מיליון דולר — אך מתמודדת עם רגולציה מחריפה בארה\"ב",
+    "source": "TheMarker (Israel business, Hebrew)",
+    "category": "market",
+    "reason": "Israeli casino gaming investment, not F&B related, reject",
+    "image": "",
+    "seen_at": "2027-01-01T15:02:47.159102+00:00"
   }
 ]
