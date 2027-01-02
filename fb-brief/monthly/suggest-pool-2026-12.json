@@ -1034,5 +1034,71 @@
     "reason": "Israeli Regulations Law includes removal of tariffs on cheese/dairy products - concrete new regulatory development, overlaps with already_sent israel-dairy-cheese-tariff-removal but this is the filing/broader bill with more details, could b",
     "image": "",
     "seen_at": "2027-01-02T07:01:55.968264+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/owoce-warzywa/wiadomosci/pomidory-drozsze-o-33-proc-eksperci-prognozuja-ceny-warzyw-na-2027-rok,297373.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU2ttWGxEV3JxUnRPX0RGZDRpOVMtc0pqb2JpT3BtWTllX2NaX29wZVZreTA1cFhrSFZka0pxM0pTTXNLVzFDMWpoOUR3aGlLOE84bjJ2RTZvZlZJZWVRVG5ubnprZkI0bU94UEU0QTNiN0hLR2ZGNzZqX3EyR3V6OEJRZ2ZvQUFDazVOM3MtR3JFaFNPTWNmWmtHTHVXZmstMlFHMFpkb3RJbUNxYm9ybzZEM0ZpaDR6ckhCQlhEVGhsbkVCX1hjbVZvelVadTdSNXU1cA?oc=5",
+    "title": "Pomidory droższe o 33 proc. Eksperci prognozują ceny warzyw na 2027 rok - Portal spożywczy",
+    "summary": "Pomidory droższe o 33 proc. Eksperci prognozują ceny warzyw na 2027 rok Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "macro",
+    "reason": "Polish vegetable price forecast (tomatoes +33%) is food inflation relevant but very thin aggregator snippet with no concrete new data beyond a headline number already covered by similar grocery inflation stories; borderline, reject for lack",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/64/208064_r2_940.jpg",
+    "seen_at": "2027-01-02T15:02:49.145614+00:00"
+  },
+  {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/slabszy-wzrost-i-silniejsza-presja-cenowa-pko-bp-kresli-scenariusz-na-2027-rok,297367.html",
+    "feed_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaFBWU3N4OWtiY1M0Q3ZZTUR2MU9UUWZpMkR6RFZrTGxndGlsX3puNEJqckpuSk5KaE01YWFndEFZelVXUmFBNVo4VktJS2cxc2syV2o0OXFwamhib3dTeC1pNk9kbTVUdUlaZ2JoRmdyMV85bjhHUlUwS2RNcGxiVk5HMnNkNFBOQzN2anBvdldncU1WWDVpM1RKOUhQOWRaVU93dllfMmVXZzhfZjJ6UmJBTXFWTjNBNHF5OVpYckI1NUY1d3JEbkZkUDFwWURVT25FT05tNlhXTl9Q?oc=5",
+    "title": "Słabszy wzrost i silniejsza presja cenowa. PKO BP kreśli scenariusz na 2027 rok - Portal spożywczy",
+    "summary": "Słabszy wzrost i silniejsza presja cenowa. PKO BP kreśli scenariusz na 2027 rok Portal spożywczy",
+    "source": "portalspozywczy.pl (Poland food industry)",
+    "category": "macro",
+    "reason": "Duplicate of 59, generic Polish macro forecast, reject",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/59/208059_r2_940.jpg",
+    "seen_at": "2027-01-02T15:02:51.141129+00:00"
+  },
+  {
+    "url": "https://www.wiadomoscihandlowe.pl/fuzje-i-przejecia/wlasciciel-castoramy-pozbywa-sie-aktywow-i-wychodzi-z-duzego-rynku/",
+    "feed_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSV96RTYwT0UzcDhRUTVYeHVGOUNkNWZHd1A3Yjh0NFdjbGExT2FrU1JtcFJvRWZNTDdCd0RMNjhQTHNGVVBlTVlEXzNidWU2R3hmZ2szV1VZcTBZU3dGRjQ3MWptb1dxVDF6ck8xSFNZc2NGZEFCa1MtZXR2Wng1TmFSYU16X1RxS29zUVZVWmE1VE9DWlU3OVpseE5HNXBSZklIMlpLWXR2eDh3ZjQzSUltQ0J4N2hRNHVv?oc=5",
+    "title": "Właściciel Castoramy pozbywa się aktywów i wychodzi z dużego rynku - Wiadomości handlowe",
+    "summary": "Właściciel Castoramy pozbywa się aktywów i wychodzi z dużego rynku Wiadomości handlowe",
+    "source": "Wiadomości Handlowe (Poland retail & consumer)",
+    "category": "mna",
+    "reason": "Castorama owner divesting assets - DIY retail, not food/F&B relevant, reject",
+    "image": "https://www.wiadomoscihandlowe.pl/wp-content/uploads/2026/11/033A7248.jpg",
+    "seen_at": "2027-01-02T15:02:53.478706+00:00"
+  },
+  {
+    "url": "https://www.zf.ro/business-hi-tech/animax-una-dintre-cele-mai-importante-retele-de-magazine-destinate-animalelor-de-companie-victima-unui-atac-cibernetic-atacatorii-au-putut-afla-multe-date-personale-despre-clienti-23324255",
+    "feed_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb2M5eHJ6bXNfWWgtTWdQY2kzMXRKMVQ0c3RuWXVxSGZVUjN4R3o0aFJManZ0VHI0MzdxT2hTT05KRHlpdUNnU1FBb3ExbUxIbmxmV183enJsel9TRFhCTmtfS1JWSjQ2ZlNGSXN4MWlsTGJwOThWQkk1eE5XVERzR2lkM2hidGxWMXdWdTRPNEZtTGJxcXZtejJ3bDA1YU1IQktBelNXWTdtVWNMeFpYR1NIUTBqYkhfMFh1ZGt4UHh0dVIzVnBsUGpIYWFtZXRVaDd5VHlISXFLV0ctMUswc21Ud29udzFIblJaUVc2LUluNzRrTUVXSDhrZk11dEZTT0NhRUNQeW9QLTZOVm1kVkZNTFhfMnJrN0pKOVZTSDZNNVJxRVMtUmg4TTdMZ1daZGYzbWlTbm9DWDBhSEZpNVo2dWtVUdIByAJBVV95cUxPMDIyOGdCUVFjUlRGRkRmR0QtTEFEamdWMlNhTFA3Sm9PUVMxVURsRE0ybDhjSGpMeldjZUVSaGpKdV9qRmJzYkVlT3gwT0IwaTdYbjVSMkF1Y1FEZU1Rcno4b2JqYkVRT1JkbWJVMXg1MWJDSzBBaEg4V3U5ZjNqckRWRXZUYW5mRXRQbXRoQlhMSkxBeWNPY0x3ZFB4Z2Yyd2hSN0RSbzF3ZjJtYlB1T2dTeThmT0J1VmtzUXZCd09MTWxNYWd0a1pwQjlFemtxUkxhNGRfdkR6X1J3RGsyajZGLWxudDgzMnFBNFZyd2R4V2RoM055eDA4VXRPWUhKeF9XSDFTVlVEcEhINEFMOUZNaTV0Y0VVd3cxV0JGblI3ZVV2RmVGR1J4NHdyQkdNQXFZbjJTNWRhMGh1Y1ZyOE05UjZyM2JG?oc=5",
+    "title": "Animax, una dintre cele mai importante reţele de magazine destinate animalelor de companie, victima unui ata - Ziarul Financiar",
+    "summary": "Animax, una dintre cele mai importante reţele de magazine destinate animalelor de companie, victima unui ata Ziarul Financiar",
+    "source": "Ziarul Financiar (Romania retail & agribusiness)",
+    "category": "tech",
+    "reason": "Romanian pet store chain cyberattack victim - not F&B, reject",
+    "image": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21332/23324255/2/animax-magazin0.jpg",
+    "seen_at": "2027-01-02T15:02:55.864946+00:00"
+  },
+  {
+    "url": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+    "feed_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk5zd3pVbW9Wenprc0FnYXlkYl9ybjVURWNBRWdCQjlVejB0alV1TWY2T3F2bFhCVDdQUFNlQ05SakVURmVBYURSbHlSYzMyaW5TN3hSSDFteERQUzJuNnpBd1A1UHhDRFhEMUlPRmpCa3hxT2ROTU9PZ0pNc0xwLTVVRVRIQU1teXFyTHZWTy1zenloWXFVcHlDRmNxc2MxTmJ2ZlJUbDRPRWYyMl9XbEhzUVFBekpaNUpGMXgtR0N5aWJGbmQwbGlISlR2NnN5WGFpaFN1ZW04UDEtejJJY252X0hVZ9IB9AFBVV95cUxQVkV4T3hadUw4X1FYYThPODl3YjNSeWt5N2Z5UGJ2SFRVSUNjMEMzUVBzNmI5RDhrUjdqd0JDRXBrYzIxRGNjVDctRFhZblJfUHYwMG9xSVRxRWlGT1JmY0JNc1V0cU1YUmZ0emg3bFZRQjQtMmFjMWhEaXF1eUhiQlIxUC1EWFFrUDRJRzBkcW11NngwSmpOeXdWMmZVN2JjM1NSRURaWTNDWW44RFI0Q3pMNFoxZVhGeHpsOTQwR0ZmTWJxOUItRnFEWUhobDJEeVJWdFRoN094RDdyQWwzaGM1VDJxMDdXYnVNTHg1aF81VHNN?oc=5",
+    "title": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros - Valor Econômico",
+    "summary": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros Valor Econômico",
+    "source": "Valor Econômico (Brazil business daily — food, retail, consumer)",
+    "category": "market",
+    "reason": "Brazil home appliance industry growth forecast - general appliances not water/coffee machines specifically, reject",
+    "image": "",
+    "seen_at": "2027-01-02T15:02:56.995180+00:00"
+  },
+  {
+    "url": "https://www.kamazeole.co.il/water/bars/company/90/afikim/afikim-rio",
+    "feed_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNWhPRXAxRV9vdWNvNFdheXNweFNYMDB3dl9KWC1velVCRThfNUZnVVZ2MVVRM0lBLUZCQXotM3VZZXVJR3R0SFZRNmhPU2kwZjdtWGNMSzlTbDN4MVk5M2dOajJpMS1BaFNVY25qSkZpQjBQQWc?oc=5",
+    "title": "בר מים RIO של אפיקים: מחיר, חיפוי ומידות - כמה זה עולה",
+    "summary": "בר מים RIO של אפיקים: מחיר, חיפוי ומידות כמה זה עולה",
+    "source": "Water bars — Israel (Google News, Hebrew)",
+    "category": "market",
+    "reason": "Israeli water bar product page/pricing listing, not news event, reject",
+    "image": "",
+    "seen_at": "2027-01-02T15:02:58.153326+00:00"
   }
 ]

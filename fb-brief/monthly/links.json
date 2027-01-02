@@ -1,13 +1,4 @@
 {
-  "d9fd398ff8": {
-    "url": "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-    "title": "PepsiCo to cut 1,000 jobs as North America woes continue",
-    "summary": "PepsiCo is cutting around 1,000 jobs in North America as part of a restructuring effort amid ongoing struggles in the region.",
-    "category": "mna",
-    "story_key": "pepsico-na-layoffs-1000-restructuring",
-    "month": "2026-10",
-    "image": "https://www.foodmanufacture.co.uk/resizer/v2/DDVNQWCP5NA6NCTORTXJWOV2QM.jpg?auth=e9739e023da72cc0ee552da632ded698f862d82ff8231d062f33f74a6a9d89d8&width=1200&height=630&smart=true"
-  },
   "659f245c9b": {
     "url": "https://www.foodnavigator.com/Article/2026/11/10/us-grocery-prices-jump-as-october-food-inflation-rises/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "Grocery prices jump in October as food affordability remains political flashpoint",
@@ -2617,5 +2608,14 @@
     "story_key": "israel-fresh-food-reform-kibbutz-dairy-eggs-produce",
     "month": "2026-12",
     "image": "https://img.haarets.co.il/bs/000001a2-d1bc-de77-a7e7-f3bd8a570000/1f/f5/2112bfb848ee96431ba7988a307f/465594.jpg?precrop=2400,1395,x0,y65&width=1200&height=630&cmsprod"
+  },
+  "9a7e71d2ac": {
+    "url": "https://www.portalspozywczy.pl/technologie/wiadomosci/ekonomista-pko-bp-w-2027-r-wzrost-pkb-spowolni-podskoczyc-moze-inflacja,297367.html",
+    "title": "PKO BP Economist: GDP Growth to Slow in 2027, Inflation May Rise",
+    "summary": "A PKO BP economist forecasts that Poland's GDP growth will slow down in 2027 while inflation could pick up again.",
+    "category": "macro",
+    "story_key": "poland-pko-bp-2027-gdp-inflation-outlook",
+    "month": "2026-12",
+    "image": "https://pliki.portalspozywczy.pl/i/20/80/59/208059_r2_940.jpg"
   }
 }
