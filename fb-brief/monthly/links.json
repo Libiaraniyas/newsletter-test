@@ -1,13 +1,4 @@
 {
-  "832550a9e6": {
-    "url": "https://www.ynet.co.il/economy/article/rklxligazl",
-    "title": "האינפלציה בארה\"ב מסרבת לרדת: העלאת ריבית בדצמבר כמעט ודאית",
-    "summary": "מדד המחירים לצרכן בארה\"ב עלה באוקטובר ב-0.4%, מעל התחזיות, ומדד הליבה עלה ב-0.3% זה החודש השלישי ברציפות. הנתונים מחזקים את הציפיות שהפדרל ריזרב יעלה את הריבית בדצמבר.",
-    "category": "macro",
-    "story_key": "us-cpi-october-rate-hike-expectations",
-    "month": "2026-10",
-    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/29/HJUHQ3edze/HJUHQ3edze_0_20_800_451_0_large.jpg"
-  },
   "d9fd398ff8": {
     "url": "https://www.foodmanufacture.co.uk/Article/2026/11/10/pepsico-to-cut-1000-amid-north-america-struggles/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
     "title": "PepsiCo to cut 1,000 jobs as North America woes continue",
@@ -2617,5 +2608,14 @@
     "story_key": "israel-dairy-cheese-tariff-removal-regulations",
     "month": "2026-12",
     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/07/29/10853442/10853442_0_0_979_551_0_large.jpg"
+  },
+  "ad317eb147": {
+    "url": "https://www.themarker.com/consumer/2027-01-01/ty-article/.premium/000001a2-d1bc-de77-a7e7-f3bd8a570000",
+    "title": "בדרך להוזלת המזון, באוצר פותחים חזית עם הקיבוצים",
+    "summary": "טיוטת חוק ההסדרים מציעה רפורמות בענפי החלב, הביצים והירקות והפירות, שצפויות לפגוע בקיבוצים ובמכוני התערובת שלהם. ההנחות שמעניקה תנובה לרשתות השיווק על מוצרים בפיקוח נמצאות גם הן על הכוונת, וארגוני החקלאים מזהירים מפני \"חיסול החקלאות הישראלית\".",
+    "category": "macro",
+    "story_key": "israel-fresh-food-reform-kibbutz-dairy-eggs-produce",
+    "month": "2026-12",
+    "image": "https://img.haarets.co.il/bs/000001a2-d1bc-de77-a7e7-f3bd8a570000/1f/f5/2112bfb848ee96431ba7988a307f/465594.jpg?precrop=2400,1395,x0,y65&width=1200&height=630&cmsprod"
   }
 }
